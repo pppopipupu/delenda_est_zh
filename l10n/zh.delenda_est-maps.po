@@ -1,0 +1,1702 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-maps).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 19:12+0000\n"
+"PO-Revision-Date: 2026-12-16 19:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: maps/random/persian_highlands.json
+msgid "Persian Highlands"
+msgstr "波斯高地"
+
+#: maps/random/persian_highlands.json
+msgid ""
+"A dry central plateau rich in minerals surrounded by rocky hills\n"
+"\n"
+"The southern parts of Zagros Mountains were the heart of the Persian empires and population. Although the altitude is high, the southern parts are drier that the northern Zagros, leading to a semi-arid climate. Still there are some sparse oak forests in the higher grounds."
+msgstr ""
+"气候干燥的中部高原，富含矿物，为岩石丘陵所包围。\n"
+"\n"
+"扎格罗斯山脉的南部是波斯帝国的心脏地带。 尽管海拔很高，但南部地区比北部干燥，形成了半干旱气候。 高地上也有一些稀疏的橡树林。"
+
+#: maps/random/the_nile.json
+msgid "The Nile"
+msgstr "尼罗河"
+
+#: maps/random/the_nile.json
+msgid "A calm wide river, representing the Nile River in Egypt, divides the map into western and eastern parts."
+msgstr "平静宽广，代表着非洲的尼罗河，将地图分隔东西两方。"
+
+#: maps/scenarios/cinema_demo.js:6
+msgid "Cutscene starts after 5 seconds"
+msgstr "剧情画面 5 秒钟后开始"
+
+#: maps/scripts/CaptureMercenaryCamps.js:5
+#: maps/scripts/ConquestCivicCenters.js:5
+#, javascript-format
+msgid "%(player)s has been defeated (lost all Civic Centers)."
+msgstr "%(player)s 已被击败（失去了所有市政中心）。"
+
+#: maps/scripts/CaptureMercenaryCamps.js:9
+#: maps/scripts/ConquestCivicCenters.js:9
+#, javascript-format
+msgid "%(player)s has been defeated (lost all Civic Centers and critical units and structures)."
+msgstr "%(player)s 已被击败（失去了所有市政中心及关键单位和建筑）。"
+
+#: maps/scenarios/Battle_Simulation_001.xml
+msgid "A battle simulation between 2 Ptolemaic armies."
+msgstr "两支托勒密军队之间的战斗模拟。"
+
+#: maps/scenarios/Battle_Simulation_001.xml
+msgid "Battle Scenario"
+msgstr "战斗场景"
+
+#: maps/scenarios/POGs - Desert Stuff.xml
+msgid "Eyecandy for desert maps"
+msgstr "沙漠地图装饰景物"
+
+#: maps/scenarios/POGs - Desert Stuff.xml
+msgid "POGs - Desert Stuff"
+msgstr "预设对象组 - 沙漠景物"
+
+#: maps/scenarios/POGs - Eyecandy.xml maps/scenarios/POGs - Proof of
+#: Concept.xml maps/scenarios/_default.xml maps/scenarios/albian.xml
+#: maps/scenarios/color.xml maps/scenarios/geology.xml
+#: maps/scenarios/giza_screenshot.xml maps/scenarios/noba_village.xml
+#: maps/scenarios/peloponnesian_wars_scn.xml maps/scenarios/roman_eyecandy.xml
+#: maps/scenarios/skirmish_objects.xml maps/scenarios/tartarus.xml
+#: maps/scenarios/unit_portraits.xml maps/scenarios/vale_of_tempe.xml
+#: maps/skirmishes/mediterranean_islands_2p.xml
+#: maps/skirmishes/noba_islands_2p.xml maps/skirmishes/numidia_3p.xml
+#: maps/skirmishes/pannonian_basin_2p.xml
+#: maps/skirmishes/skirmish_starting_units.xml
+msgid "Give an interesting description of your map."
+msgstr "给地图一个有趣的说明。"
+
+#: maps/scenarios/POGs - Eyecandy.xml
+msgid "POGs - Eyecandy"
+msgstr "预设对象组 - 装饰景物"
+
+#: maps/scenarios/POGs - Proof of Concept.xml
+msgid "POGs - Proof of Concept"
+msgstr "预设对象组 - 概念验证"
+
+#: maps/scenarios/POGs - Trees and Foliage.xml
+msgid "Pre-made object groups of Tree and Foliage objects for scenarios and skirmishes."
+msgstr "用于场景和遭遇战的树木与植被预设对象组。"
+
+#: maps/scenarios/POGs - Trees and Foliage.xml
+msgid "POGs - Trees and Foliage"
+msgstr "预设对象组 - 树木与植被"
+
+#: maps/scenarios/_default.xml maps/scenarios/color.xml
+#: maps/scenarios/geology.xml
+msgid "Unnamed map"
+msgstr "未命名地图"
+
+#: maps/scenarios/actors_demo.xml
+msgid "Units Demo"
+msgstr "单位演示"
+
+#: maps/scenarios/actors_demo.xml
+msgid "Every unit in the game."
+msgstr "游戏中的所有单位。"
+
+#: maps/scenarios/albian.xml
+msgid "Albian"
+msgstr "阿尔比恩人"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "A test map for potential Strategic Campaigns."
+msgstr "一个测试战略性战役的地图。"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Strategic Campaign Proof of Concept"
+msgstr "验证战略性战役的想法"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Delian League"
+msgstr "提洛同盟"
+
+#: maps/scenarios/campaign_test_map.xml maps/scenarios/egypt_3pv3p.xml
+msgid "Thebes"
+msgstr "底比斯"
+
+#: maps/scenarios/campaign_test_map.xml
+#: maps/scenarios/peloponnesian_wars_scn.xml
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Thessaly"
+msgstr "色萨利"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Megara"
+msgstr "墨伽拉"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Eretria"
+msgstr "埃雷特里亚"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Chalcis"
+msgstr "卡尔基斯"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Peloponnesian League"
+msgstr "伯罗奔尼撒同盟"
+
+#: maps/scenarios/campaign_test_map.xml
+msgid "Religious Institutions"
+msgstr "宗教机构"
+
+#: maps/scenarios/campaign_test_map_2_heightmap.xml
+msgid "Campaign Map - Test"
+msgstr "战役地图 - 测试"
+
+#: maps/scenarios/cinema_demo.xml
+msgid "Demo map for cinematic camera movements."
+msgstr "用作演示地图"
+
+#: maps/scenarios/cinema_demo.xml
+msgid "Cinema Demo"
+msgstr "浏览演示"
+
+#: maps/scenarios/cinema_demo.xml
+msgid "Xerxes I"
+msgstr "薛西斯一世"
+
+#: maps/scenarios/cinema_demo.xml
+msgid "You"
+msgstr "你"
+
+#: maps/scenarios/combat_arena.xml
+msgid "Playtest different types of troops from all civilizations in an arena setting."
+msgstr "在竞技场环境中测试各文明不同类型的部队。"
+
+#: maps/scenarios/combat_arena.xml
+msgid "Combat Arena"
+msgstr "战斗竞技场"
+
+#: maps/scenarios/combat_demo.xml
+msgid "A combat demonstration between a small number of ranged and melee units."
+msgstr "少量远程和近战单位之间的战斗演示。"
+
+#: maps/scenarios/combat_demo.xml
+msgid "Combat Demo (2)"
+msgstr "战斗演示 (2)"
+
+#: maps/scenarios/combat_demo_huge.xml
+msgid "Combat Demo (Huge)"
+msgstr "战斗演示 (大型)"
+
+#: maps/scenarios/combat_demo_huge.xml
+msgid "1296 units per player. Extremely slow (we need more optimisation)."
+msgstr "每名玩家 1296 个单位。运行极慢（我们需要更多优化）。"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid ""
+"Fight for the remains of ancient Egypt!\n"
+"\n"
+"Players start with full grown cities and small armies, each having distinct advantages and drawbacks. Take care, there are 7 mighty forts and marauding bandids!\n"
+"\n"
+"It is the last century before 0 A.D. Egypt is internally divided between hellenistic (Alexandria, represented by Seleucids) and traditional influences (Memphis, represented by Ptolemies). Thebes in the southern clime of river Nile has already been taken over by the Kush. In the north western Al-Dschabal al-Achdar, where the mediterranean city of Cyrene is located the Romans are preparing their invasion. From the eastern desert at-Tih and mount Sinai enemies (represented by Persians) are pushing forward and the oasis Siwa. Charga (represented by Carthage) in the south western desert are trying to get a share of the pie as well.\n"
+"Locations:\n"
+"- Alexandria: library, harbor\n"
+"- Memphis: Necropolis, pyramids, Apis shrine\n"
+"- Thebes: temple district, Valley of the Kings \n"
+"- Cyrene: mediterranean Macchie, olive groves\n"
+"- Fayyum: crocodile shrine, nile dam\n"
+"- Eastern desert: mount Sinai, deep Wadi, Red Sea reefs\n"
+"- Western desert: Oasis Charga and Siwa, Qattara Depression\n"
+msgstr ""
+"为争夺古埃及的遗产而战！\n"
+"\n"
+"玩家开局即拥有成熟的城邦与小型军队，各方皆有独特优劣势。请小心 7 座坚固堡垒与四处劫掠的匪徒！\n"
+"\n"
+"此时正值公元前最后一个世纪。埃及内部分裂为希腊化势力（亚历山大里亚，由塞琉古代表）与传统势力（孟菲斯，由托勒密代表）。尼罗河上游南部的底比斯已被库施占领。在西北部的绿山高地（Al-Dschabal al-Achdar），地中海名城昔兰尼所在的地区，罗马人正准备大举入侵。来自东部提赫沙漠与西奈山的敌人（由波斯代表）正向锡瓦绿洲推进。西南沙漠中的哈尔加（由迦太基代表）也企图分一杯羹。\n"
+"地点：\n"
+"- 亚历山大里亚：图书馆、海港\n"
+"- 孟菲斯：墓地、金字塔、阿匹斯圣祠\n"
+"- 底比斯：神庙区、帝王谷\n"
+"- 昔兰尼：地中海灌木林、橄榄园\n"
+"- 法尤姆：鳄鱼神祠、尼罗河水坝\n"
+"- 东部沙漠：西奈山、深谷干河、红海珊瑚礁\n"
+"- 西部沙漠：哈尔加绿洲与锡瓦绿洲、盖塔拉洼地\n"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid "Egypt (3v3)"
+msgstr "埃及 (3v3)"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid "Alexandria"
+msgstr "亚历山大港"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid "Siwa"
+msgstr "锡瓦"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid "Sinai"
+msgstr "西奈"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid "Memphis"
+msgstr "孟斐斯"
+
+#: maps/scenarios/egypt_3pv3p.xml
+msgid "Cyrene"
+msgstr "昔兰尼"
+
+#: maps/scenarios/formation_testing.xml
+msgid "Formation Testing"
+msgstr "阵型测试"
+
+#: maps/scenarios/giza_screenshot.xml
+msgid "Giza Screenshot"
+msgstr "吉萨截图"
+
+#: maps/scenarios/hero_testing.xml
+msgid "Testing Hero auras"
+msgstr "测试英雄光环"
+
+#: maps/scenarios/hero_testing.xml
+msgid "Hero Testing"
+msgstr "英雄测试"
+
+#: maps/scenarios/napata_reconstruction.xml
+msgid "Napata Reconstruction"
+msgstr "重建那帕塔"
+
+#: maps/scenarios/napata_reconstruction.xml
+msgid "This map displays a reconstruction of the ancient city Napata. [color=\"red\"]Note:[/color] The map is not intended to be playable."
+msgstr "该地图显示了重建后的古代城市那帕塔。[color=\"red\"] 注：[/color]该地图不可玩。"
+
+#: maps/scenarios/noba_village.xml
+msgid "Noba Village"
+msgstr "努巴部落同盟"
+
+#: maps/scenarios/peloponnesian_wars_scn.xml
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Peloponnesian Wars (6 players)"
+msgstr "伯罗奔尼撒战争 (6 人)"
+
+#: maps/scenarios/peloponnesian_wars_scn.xml
+msgid "Athenians"
+msgstr "雅典"
+
+#: maps/scenarios/peloponnesian_wars_scn.xml
+msgid "Spartans"
+msgstr "斯巴达"
+
+#: maps/scenarios/peloponnesian_wars_scn.xml
+msgid "Corinth"
+msgstr "科林斯"
+
+#: maps/scenarios/peloponnesian_wars_scn.xml
+msgid "Thebans"
+msgstr "底比斯"
+
+#: maps/scenarios/peloponnesian_wars_scn.xml
+msgid "Elisians"
+msgstr "厄利斯人"
+
+#: maps/scenarios/roman_eyecandy.xml
+msgid "Roman Eyecandy"
+msgstr "罗马装饰景物"
+
+#: maps/scenarios/sandbox_han.xml
+msgid "Sandbox - The Han Chinese"
+msgstr "沙盒 - 汉朝"
+
+#: maps/scenarios/ship_combat_demo.xml
+msgid "Ship Combat Demo."
+msgstr "船只战斗演示。"
+
+#: maps/scenarios/ship_combat_demo.xml
+msgid "Ship Combat Demo"
+msgstr "船只战斗演示"
+
+#: maps/scenarios/skirmish_objects.xml
+msgid "Skirmish Objects"
+msgstr "遭遇战物件"
+
+#: maps/scenarios/tartarus.xml
+msgid "tartarus"
+msgstr "塔耳塔洛斯"
+
+#: maps/scenarios/unit_portraits.xml
+msgid "Unit Portraits"
+msgstr "单位肖像"
+
+#: maps/scenarios/vale_of_tempe.xml
+msgid "Vale of Tempe"
+msgstr "坦佩谷"
+
+#: maps/skirmishes/acropolis_bay_2p.xml maps/skirmishes/acropolis_bay_4p.xml
+msgid ""
+"Each player starts the match atop a large flat plateau, otherwise known as an acropolis.\n"
+"\n"
+"To the East lies a large bay with fishing opportunities. To the West is a rugged hinterland with an unclaimed acropolis commanding the valley below."
+msgstr ""
+"每个玩家都在一个大型平台，又称卫城，之上开始游戏。\n"
+"\n"
+"东部是一个大型的海湾，可能会有一些渔获。西边则是一片崎岖的腹地及一个控制底下的山谷的无主卫城。"
+
+#: maps/skirmishes/acropolis_bay_2p.xml
+msgid "Acropolis Bays (2 players)"
+msgstr "卫城海湾 (2 人)"
+
+#: maps/skirmishes/acropolis_bay_2p.xml maps/skirmishes/acropolis_bay_4p.xml
+#: maps/skirmishes/alpine_valleys_2p.xml maps/skirmishes/arabian_oases_2p.xml
+#: maps/skirmishes/autumn_fields_3p.xml maps/skirmishes/bactria_2p.xml
+#: maps/skirmishes/belgian_bog_2p.xml maps/skirmishes/blue_nile_6p.xml
+#: maps/skirmishes/britannic_road_2p.xml maps/skirmishes/caldera_3p.xml
+#: maps/skirmishes/cisalpine_winter_2p.xml
+#: maps/skirmishes/corinthian_isthmus_8p.xml
+#: maps/skirmishes/corsica_and_sardinia_4p.xml
+#: maps/skirmishes/crocodilopolis_4p.xml
+#: maps/skirmishes/cycladic_archipelago_2p.xml
+#: maps/skirmishes/cycladic_archipelago_3p.xml
+#: maps/skirmishes/death_canyon_2p.xml maps/skirmishes/deccan_plateau_2p.xml
+#: maps/skirmishes/eurotas_valley_2p.xml maps/skirmishes/eurotas_valley_4p.xml
+#: maps/skirmishes/gallic_fields_3p.xml maps/skirmishes/gambia_river_3p.xml
+#: maps/skirmishes/golden_oasis_2p.xml maps/skirmishes/great_lakes_2p.xml
+#: maps/skirmishes/greek_acropolis_night_2p.xml
+#: maps/skirmishes/hindu_kush_2p.xml maps/skirmishes/illyrian_coast_2p.xml
+#: maps/skirmishes/kalinga_2p.xml maps/skirmishes/libyan_oases_4p.xml
+#: maps/skirmishes/libyan_oasis_2p.xml maps/skirmishes/lorraine_plain_2p.xml
+#: maps/skirmishes/magadha_2p.xml maps/skirmishes/median_oasis_2p.xml
+#: maps/skirmishes/median_oasis_4p.xml
+#: maps/skirmishes/mediterranean_cove_2p.xml
+#: maps/skirmishes/miletus_peninsula_2p.xml maps/skirmishes/moesia_2p.xml
+#: maps/skirmishes/neareastern_badlands_2p.xml
+#: maps/skirmishes/neareastern_badlands_4p.xml
+#: maps/skirmishes/nile_river_4p.xml maps/skirmishes/nuba_mountains_4p.xml
+#: maps/skirmishes/nubian_frontier_2p.xml maps/skirmishes/numidia_3p.xml
+#: maps/skirmishes/oaxaca_2p.xml maps/skirmishes/palmyra_4p.xml
+#: maps/skirmishes/persian_highlands_4p.xml maps/skirmishes/punjab_2p.xml
+#: maps/skirmishes/punjab_3p.xml maps/skirmishes/saharan_oases_2p.xml
+#: maps/skirmishes/saharan_oases_4p.xml maps/skirmishes/sahel_4p.xml
+#: maps/skirmishes/savanna_river_2p.xml maps/skirmishes/scythia_4p.xml
+#: maps/skirmishes/sicilia_2p.xml maps/skirmishes/siwa_oasis_2p.xml
+#: maps/skirmishes/siwa_oasis_4p.xml maps/skirmishes/sporades_islands_2p.xml
+#: maps/skirmishes/team_oasis_2pv2p.xml maps/skirmishes/the_sudd_2p.xml
+#: maps/skirmishes/thessalian_plains_4p.xml
+#: maps/skirmishes/tuscan_acropolis_4p.xml maps/skirmishes/yangtze_2p.xml
+#: maps/skirmishes/zagros_mountains_2p.xml
+msgid "Player 1"
+msgstr "玩家 1"
+
+#: maps/skirmishes/acropolis_bay_2p.xml maps/skirmishes/acropolis_bay_4p.xml
+#: maps/skirmishes/alpine_valleys_2p.xml maps/skirmishes/arabian_oases_2p.xml
+#: maps/skirmishes/autumn_fields_3p.xml maps/skirmishes/bactria_2p.xml
+#: maps/skirmishes/belgian_bog_2p.xml maps/skirmishes/blue_nile_6p.xml
+#: maps/skirmishes/britannic_road_2p.xml maps/skirmishes/caldera_3p.xml
+#: maps/skirmishes/cisalpine_winter_2p.xml
+#: maps/skirmishes/corinthian_isthmus_8p.xml
+#: maps/skirmishes/corsica_and_sardinia_4p.xml
+#: maps/skirmishes/crocodilopolis_4p.xml
+#: maps/skirmishes/cycladic_archipelago_2p.xml
+#: maps/skirmishes/cycladic_archipelago_3p.xml
+#: maps/skirmishes/death_canyon_2p.xml maps/skirmishes/deccan_plateau_2p.xml
+#: maps/skirmishes/eurotas_valley_2p.xml maps/skirmishes/eurotas_valley_4p.xml
+#: maps/skirmishes/gallic_fields_3p.xml maps/skirmishes/gambia_river_3p.xml
+#: maps/skirmishes/golden_oasis_2p.xml maps/skirmishes/great_lakes_2p.xml
+#: maps/skirmishes/greek_acropolis_night_2p.xml
+#: maps/skirmishes/hindu_kush_2p.xml maps/skirmishes/illyrian_coast_2p.xml
+#: maps/skirmishes/kalinga_2p.xml maps/skirmishes/libyan_oases_4p.xml
+#: maps/skirmishes/libyan_oasis_2p.xml maps/skirmishes/lorraine_plain_2p.xml
+#: maps/skirmishes/magadha_2p.xml maps/skirmishes/median_oasis_2p.xml
+#: maps/skirmishes/median_oasis_4p.xml
+#: maps/skirmishes/mediterranean_cove_2p.xml
+#: maps/skirmishes/miletus_peninsula_2p.xml maps/skirmishes/moesia_2p.xml
+#: maps/skirmishes/neareastern_badlands_2p.xml
+#: maps/skirmishes/neareastern_badlands_4p.xml
+#: maps/skirmishes/nile_river_4p.xml maps/skirmishes/nuba_mountains_4p.xml
+#: maps/skirmishes/nubian_frontier_2p.xml maps/skirmishes/numidia_3p.xml
+#: maps/skirmishes/oaxaca_2p.xml maps/skirmishes/palmyra_4p.xml
+#: maps/skirmishes/persian_highlands_4p.xml maps/skirmishes/punjab_2p.xml
+#: maps/skirmishes/punjab_3p.xml maps/skirmishes/saharan_oases_2p.xml
+#: maps/skirmishes/saharan_oases_4p.xml maps/skirmishes/sahel_4p.xml
+#: maps/skirmishes/savanna_river_2p.xml maps/skirmishes/scythia_4p.xml
+#: maps/skirmishes/sicilia_2p.xml maps/skirmishes/siwa_oasis_2p.xml
+#: maps/skirmishes/siwa_oasis_4p.xml maps/skirmishes/sporades_islands_2p.xml
+#: maps/skirmishes/team_oasis_2pv2p.xml maps/skirmishes/the_sudd_2p.xml
+#: maps/skirmishes/thessalian_plains_4p.xml
+#: maps/skirmishes/tuscan_acropolis_4p.xml maps/skirmishes/yangtze_2p.xml
+#: maps/skirmishes/zagros_mountains_2p.xml
+msgid "Player 2"
+msgstr "玩家 2"
+
+#: maps/skirmishes/acropolis_bay_4p.xml
+msgid "Acropolis Bays (4 players)"
+msgstr "卫城海湾 (4 人)"
+
+#: maps/skirmishes/alpine_mountains_3p.xml
+msgid "A map filled with impassable mountains and a great number of natural resources."
+msgstr "山脉众多，资源丰富。"
+
+#: maps/skirmishes/alpine_mountains_3p.xml
+msgid "Alpine Mountains (3 players)"
+msgstr "阿尔卑斯山脉 (3 人)"
+
+#: maps/skirmishes/alpine_valleys_2p.xml
+msgid ""
+"The high peaks and valleys of the Alps.\n"
+"\n"
+"Each player starts the match nestled in a safe green valley. Between lies the treacherous Alps mountain range."
+msgstr ""
+"阿尔卑斯山脉。\n"
+"\n"
+"玩家开局位于一方安全的绿色山谷，其间是变幻莫测的阿尔卑斯山脉。"
+
+#: maps/skirmishes/alpine_valleys_2p.xml
+msgid "Alpine Valleys (2 players)"
+msgstr "阿尔卑斯山谷 (2 人)"
+
+#: maps/skirmishes/aquitania_2p.xml maps/skirmishes/aquitania_4p.xml
+msgid "The Highlands of Western Gaul."
+msgstr "高卢西部的高地。"
+
+#: maps/skirmishes/aquitania_2p.xml
+msgid "Aquitania (2 players)"
+msgstr "阿基坦 (2 人)"
+
+#: maps/skirmishes/aquitania_4p.xml
+msgid "Aquitania (4 players)"
+msgstr "阿基坦 (4 人)"
+
+#: maps/skirmishes/arabian_oases_2p.xml
+msgid ""
+"An old favorite. An otherwise wide-open, flat desert map is pierced in the center by two lush oases.\n"
+"\n"
+"This represents the Arabian Desert, South of Mesopotamia."
+msgstr ""
+"备受好评的老地图。开阔、平坦的沙漠，中心连绵两片郁郁葱葱的绿洲。\n"
+"\n"
+"呈现出美索不达米亚南边的阿拉伯沙漠地貌。"
+
+#: maps/skirmishes/arabian_oases_2p.xml
+msgid "Arabian Oases (2 players)"
+msgstr "阿拉伯绿洲 (2 人)"
+
+#: maps/skirmishes/atlas_valleys_8p.xml
+msgid "Skirmish high in the Atlas mountains, where snowcapped mountains loom over desert oases. A wild landscape awaits; every player will experience different advantages and challenges based on their location."
+msgstr "阿特拉斯山脉，白雪皑皑的山脉笼罩着沙漠里的绿洲。不同位置的玩家，对应不同的优势和挑战。"
+
+#: maps/skirmishes/atlas_valleys_8p.xml
+msgid "Atlas Valleys (8 players)"
+msgstr "阿特拉斯山谷 (8 人)"
+
+#: maps/skirmishes/autumn_fields_3p.xml
+msgid ""
+"Defend your Gallic outpost against attacks from your treacherous neighbors!\n"
+"\n"
+"Each player begins the match with a wooden palisade and some guard towers atop a low embankment."
+msgstr ""
+"抵御背信弃义的邻居，守卫你的高卢前哨！\n"
+"\n"
+"每名玩家开局都在低矮土堤上拥有一圈木制栅栏和几座哨塔。"
+
+#: maps/skirmishes/autumn_fields_3p.xml
+msgid "Autumn Fields (3 players)"
+msgstr "秋日原野 (3 人)"
+
+#: maps/skirmishes/autumn_fields_3p.xml maps/skirmishes/blue_nile_6p.xml
+#: maps/skirmishes/caldera_3p.xml maps/skirmishes/corinthian_isthmus_8p.xml
+#: maps/skirmishes/corsica_and_sardinia_4p.xml
+#: maps/skirmishes/crocodilopolis_4p.xml
+#: maps/skirmishes/cycladic_archipelago_3p.xml
+#: maps/skirmishes/eurotas_valley_4p.xml maps/skirmishes/gallic_fields_3p.xml
+#: maps/skirmishes/gambia_river_3p.xml maps/skirmishes/libyan_oases_4p.xml
+#: maps/skirmishes/median_oasis_4p.xml
+#: maps/skirmishes/neareastern_badlands_4p.xml
+#: maps/skirmishes/nile_river_4p.xml maps/skirmishes/nuba_mountains_4p.xml
+#: maps/skirmishes/numidia_3p.xml maps/skirmishes/palmyra_4p.xml
+#: maps/skirmishes/persian_highlands_4p.xml maps/skirmishes/punjab_3p.xml
+#: maps/skirmishes/saharan_oases_4p.xml maps/skirmishes/sahel_4p.xml
+#: maps/skirmishes/scythia_4p.xml maps/skirmishes/siwa_oasis_4p.xml
+#: maps/skirmishes/team_oasis_2pv2p.xml
+#: maps/skirmishes/thessalian_plains_4p.xml
+#: maps/skirmishes/tuscan_acropolis_4p.xml
+msgid "Player 3"
+msgstr "玩家 3"
+
+#: maps/skirmishes/bactria_2p.xml
+msgid ""
+"In the Eastern land of Bactria lies the rich valley carved by the Oxus River.\n"
+"\n"
+"South of the river are rich arable lands and plentiful wood and forage. North of the river lie a mountain range pierced by wide mountain passes and guarded by natural defensive positions.\n"
+"\n"
+"Within the mountains can be found riches as well as danger. The player who can exploit the mountainous area the best will have a significant advantage over their adversary."
+msgstr ""
+"奥克苏斯河侵蚀而成的富饶山谷，位于巴克特里亚东部。\n"
+"\n"
+"河流以南有肥沃的耕地，木材和饲料丰富。 以北是山脉，被宽阔的山口贯穿，有天然防御阵地把守。\n"
+"\n"
+"山中财富与危险并存。利用好山区地势的玩家，会获得显著的优势。"
+
+#: maps/skirmishes/bactria_2p.xml
+msgid "Bactriana (2 players)"
+msgstr "巴克特里亚 (2 人)"
+
+#: maps/skirmishes/baltic_hinterlands_4p.xml
+msgid "The Northern reaches of continental Europe have a stark beauty. "
+msgstr "欧洲大陆的北部边缘有着冷峻肃穆之美。"
+
+#: maps/skirmishes/baltic_hinterlands_4p.xml
+msgid "Baltic Hinterlands (4 players)"
+msgstr "波罗的海腹地 (4 人)"
+
+#: maps/skirmishes/belgian_bog_2p.xml
+msgid ""
+"Two players face off across a large bog somewhere in the Rhine lowlands.\n"
+"\n"
+"Wood is abundant, but Metal and Stone are hard to find and extract. Hunting and foraging is plentiful."
+msgstr ""
+"两名玩家在莱茵河低地的沼泽隔岸对峙。\n"
+"\n"
+"木材很丰富，但金属和石料难以寻找和开采。狩猎与采集资源丰富。"
+
+#: maps/skirmishes/belgian_bog_2p.xml
+msgid "Belgian Bog (2 players)"
+msgstr "比利时沼泽 (2 人)"
+
+#: maps/skirmishes/blue_nile_6p.xml
+msgid ""
+"In the land of the Kushites, near the Blue Nile in Africa...\n"
+"\n"
+"Your attempt at colonizing the area has been a disaster. On the brink of starvation, your colonists find themselves stranded with meager supplies in the middle of a salt flat. Pack up what you can and try to find a suitable place to colonize closer to fresh water and natural resources before it's too late.\n"
+"\n"
+"But beware of the local Nubian and Kushite tribesmen, who do not suffer invaders willingly. They will offer constant harrassment and a challenge to your early colonizing efforts.\n"
+"\n"
+"Notes for Game Host: Start the map on a low resource setting and with some kind of ceasefire."
+msgstr ""
+"在非洲青尼罗河畔的库施之地……\n"
+"\n"
+"你的殖民尝试已沦为一场灾难。在饥饿边缘，你的殖民者被困在一片盐碱地中央，补给匮乏。趁还来得及，收拾行装，寻找靠近淡水与自然资源的合适地点建立殖民地吧。\n"
+"\n"
+"但要提防当地的努比亚与库施部族，他们绝不会轻易容忍入侵者，会不断骚扰并考验你早期的殖民行动。\n"
+"\n"
+"房主提示：开局请将地图设置为低资源并开启一定时间的停火协议。"
+
+#: maps/skirmishes/blue_nile_6p.xml
+msgid "Blue Nile Nomads (6 players)"
+msgstr "青尼罗河游牧民 (6 人)"
+
+#: maps/skirmishes/blue_nile_6p.xml maps/skirmishes/corinthian_isthmus_8p.xml
+#: maps/skirmishes/corsica_and_sardinia_4p.xml
+#: maps/skirmishes/crocodilopolis_4p.xml maps/skirmishes/eurotas_valley_4p.xml
+#: maps/skirmishes/libyan_oases_4p.xml maps/skirmishes/median_oasis_4p.xml
+#: maps/skirmishes/neareastern_badlands_4p.xml
+#: maps/skirmishes/nile_river_4p.xml maps/skirmishes/nuba_mountains_4p.xml
+#: maps/skirmishes/palmyra_4p.xml maps/skirmishes/persian_highlands_4p.xml
+#: maps/skirmishes/saharan_oases_4p.xml maps/skirmishes/sahel_4p.xml
+#: maps/skirmishes/scythia_4p.xml maps/skirmishes/siwa_oasis_4p.xml
+#: maps/skirmishes/team_oasis_2pv2p.xml
+#: maps/skirmishes/thessalian_plains_4p.xml
+#: maps/skirmishes/tuscan_acropolis_4p.xml
+msgid "Player 4"
+msgstr "玩家 4"
+
+#: maps/skirmishes/blue_nile_6p.xml maps/skirmishes/corinthian_isthmus_8p.xml
+msgid "Player 5"
+msgstr "玩家 5"
+
+#: maps/skirmishes/blue_nile_6p.xml maps/skirmishes/corinthian_isthmus_8p.xml
+msgid "Player 6"
+msgstr "玩家 6"
+
+#: maps/skirmishes/britannic_road_2p.xml
+msgid ""
+"In Central Britannia a Roman road bisects the plain, while oak forests and placid ponds dominate the landscape.\n"
+"\n"
+"Like the rest of the temperate biome, this map has a good balance of plentiful resources, with an abundance of trees, berry bushes, and farmlands. \n"
+"\n"
+"Though tranquil and inviting, the ponds can be treacherous, guarded by Brythonic Celts angry at intruders encroaching on their idyllic homeland."
+msgstr ""
+"在不列颠尼亚中部，一条罗马大道横贯平原，橡树林与宁静的池塘点缀其间。\n"
+"\n"
+"与温带生态区的其他地图一样，本地图资源均衡丰富，拥有大量树木、浆果丛和农田。\n"
+"\n"
+"尽管景色宁静诱人，池塘周围却暗藏杀机——愤怒的不列颠凯尔特人正守卫着这片被入侵者踏足的田园故土。"
+
+#: maps/skirmishes/britannic_road_2p.xml
+msgid "Britannic Road (2 players)"
+msgstr "不列颠大道 (2 人)"
+
+#: maps/skirmishes/butana_steppe_2p.xml
+msgid "Southeast of Egypt near Kush lies a semi-arid region today known as the Butana Steppe."
+msgstr "埃及东南方靠近库施的地方有一片半干旱地区，如今被称为布塔纳草原。"
+
+#: maps/skirmishes/butana_steppe_2p.xml
+msgid "Butana Steppe (2 players)"
+msgstr "布塔纳草原 (2 人)"
+
+#: maps/skirmishes/butana_steppe_2p.xml maps/skirmishes/dacian_lowlands_2p.xml
+msgid "West Player"
+msgstr "西部玩家"
+
+#: maps/skirmishes/butana_steppe_2p.xml maps/skirmishes/dacian_lowlands_2p.xml
+msgid "East Player"
+msgstr "东部玩家"
+
+#: maps/skirmishes/caldera_3p.xml
+msgid "A caldera is a large cauldron-like volcanic depression, a type of volcanic crater (from one to dozens of kilometers in diameter), formed by the collapse of an emptied magma chamber. The depression often originates in very big explosive eruptions. The emptying of this magma chamber may also be accomplished more gradually by a series of effusive eruptions from the volcanic system, even kilometers away from the magma chamber itself."
+msgstr "破火山口是一种巨大的锅状火山洼地，属于火山口的一种（直径从一公里到数十公里不等），由排空的岩浆房坍塌形成。这种洼地通常源于剧烈的爆发性喷发，但也可能由火山系统的一系列溢流喷发逐渐排空岩浆房而形成，甚至发生在距离岩浆房数公里之外。"
+
+#: maps/skirmishes/caldera_3p.xml
+msgid "African Caldera (3 players)"
+msgstr "非洲破火山口 (3 人)"
+
+#: maps/skirmishes/caspian_sea_2pv2p.xml
+msgid ""
+"Two teams face off across a long, very large saltwater lake.\n"
+"\n"
+"Fishing can be had in the central lake. The map is also well-endowed with Stone and Metal deposits."
+msgstr ""
+"两支队伍分列在一座既长且大的咸水湖两边。\n"
+"\n"
+"本土富含石料与金属，湖中央可捕鱼。"
+
+#: maps/skirmishes/caspian_sea_2pv2p.xml
+msgid "Caspian Sea (2v2)"
+msgstr "里海 (2v2)"
+
+#: maps/skirmishes/cisalpine_winter_2p.xml
+msgid "Northern Italy near the Alps is called Cisalpine Gaul by the Romans. It's a fertile area contested by the Gauls, Etruscans, and Romans alike. "
+msgstr "阿尔卑斯山附近的意大利北部被罗马人称为山南高卢。这是一片肥沃的土地，高卢人、伊特鲁里亚人和罗马人都曾在此争夺。"
+
+#: maps/skirmishes/cisalpine_winter_2p.xml
+msgid "Cisalpine Winter (2 players)"
+msgstr "山南高卢之冬 (2 人)"
+
+#: maps/skirmishes/corinthian_isthmus_2p.xml
+msgid "Capture the \"Colossus of Rhodes\" to win by Wonder victory."
+msgstr "占领“罗德岛太阳神巨像”以赢得奇观胜利。"
+
+#: maps/skirmishes/corinthian_isthmus_2p.xml
+msgid "Capture the Colossus (2 players)"
+msgstr "争夺太阳神巨像 (2 人)"
+
+#: maps/skirmishes/corinthian_isthmus_4p.xml
+msgid "Two Mediterranean land masses connected by a narrow spit of land, called an 'Isthmus'."
+msgstr "由狭长的陆地连接的两个地中海陆地，称为“地峡”。"
+
+#: maps/skirmishes/corinthian_isthmus_4p.xml
+msgid "Corinthian Isthmus (4)"
+msgstr "科林斯地峡 (4 人)"
+
+#: maps/skirmishes/corinthian_isthmus_8p.xml
+msgid ""
+"Two Mediterranean land masses connected by a narrow spit of land called an isthmus. On one land mass are players 1,3,5, and 7. The others (2,4,6, and 8) start on the other side.\n"
+"\n"
+"These are settled lands, with unclaimed Civic Centers up for grabs, guarded by locals who value their independence. The land is also rather mountainous, with territories separated by crags and cliffs, accessible through choke points."
+msgstr ""
+"两片地中海陆地由一条被称为地峡的狭长地带相连。其中一侧是玩家 1、3、5、7，另一侧则是玩家 2、4、6、8。\n"
+"\n"
+"这里是已开垦的土地，散落着可供争夺的无主市政中心，由珍视独立的当地民兵守卫。地形也颇为多山，领土被峭壁与悬崖分隔，仅能通过咽喉要道通行。"
+
+#: maps/skirmishes/corinthian_isthmus_8p.xml
+msgid "<Unfinished> Corinthian Isthmus (8 players)"
+msgstr "<未完成> 科林斯地峡 (8 人)"
+
+#: maps/skirmishes/corsica_and_sardinia_4p.xml
+msgid ""
+"The players start on two opposing islands, both with a very jagged relief that will make landing difficult.\n"
+"\n"
+"Originally occupied by the Torreans, then marginally settled by Etruscans, Phocaeans and Syracusans. Rome conquered these two islands from Carthage during the First Punic War and in 238 BC created the \"Corsica et Sardinia\" province. The Corsicans regularly revolted and over the course of a century, the island lost two thirds of its Corsican population."
+msgstr ""
+"玩家分列两座岛屿上，皆有茂密的丛林，登陆作战难度不少。\n"
+"\n"
+"最初被托雷亚占领，尔后被伊特鲁里亚、福西亚及叙拉古殖民。第一次布匿战争中，罗马从迦太基手中夺取了两岛，前 238 年设立科西嘉与萨丁尼亚省。在长达一世纪中，科西嘉起义此起彼伏，损失了岛上 2/3 的人口。"
+
+#: maps/skirmishes/corsica_and_sardinia_4p.xml
+msgid "Corsica and Sardinia (4 players)"
+msgstr "科西嘉与撒丁岛 (4 人)"
+
+#: maps/skirmishes/crocodilopolis_4p.xml
+msgid ""
+"The ancient lake of Moeris near the Nile River in the Libyan Desert has been settled and used by the Egyptians since prehistoric times. \n"
+"\n"
+"The surrounding lands are dotted with ancient and new monuments and temples, while the lake itself is stocked full of tuna, ready for fishing.  "
+msgstr ""
+"利比亚沙漠中靠近尼罗河的古老莫里斯湖自史前时代起就有人类定居与利用。\n"
+"\n"
+"周边土地点缀着古今纪念碑与神庙，而湖泊本身盛产金枪鱼，随时可供捕捞。"
+
+#: maps/skirmishes/crocodilopolis_4p.xml
+msgid "Crocodilopolis (4 players)"
+msgstr "鳄鱼城 (4 人)"
+
+#: maps/skirmishes/cycladic_archipelago_2p.xml
+msgid "A \"small islands\"-style map set in the Aegean Sea between Greece and Asia Minor."
+msgstr "一张设定在希腊与小亚细亚之间爱琴海上的“小岛”风格地图。"
+
+#: maps/skirmishes/cycladic_archipelago_2p.xml
+msgid "Cycladic Archipelago (2 players)"
+msgstr "希腊基克拉泽斯群岛（2 人）"
+
+#: maps/skirmishes/cycladic_archipelago_3p.xml
+msgid "A \"small island\"-style map set in the Aegean Sea."
+msgstr "一个在爱琴海的“岛屿风格”地图集。"
+
+#: maps/skirmishes/cycladic_archipelago_3p.xml
+msgid "Cycladic Archipelago (3 players)"
+msgstr "希腊基克拉泽斯群岛（3 人）"
+
+#: maps/skirmishes/dacian_lowlands_2p.xml
+msgid "Temperate zone map with plentiful resources. Map Size: Small"
+msgstr "资源丰富的温带区域。地图尺寸：小型。"
+
+#: maps/skirmishes/dacian_lowlands_2p.xml
+msgid "Dacian Lowlands (2 players)"
+msgstr "达契亚低地 (2 人)"
+
+#: maps/skirmishes/death_canyon_2p.xml
+msgid ""
+"A deep rocky canyon slicing through the desert.\n"
+"\n"
+"Each player starts their colony on a plateau on either side of the ravine."
+msgstr ""
+"沙漠中陡峭的岩石深谷。\n"
+"\n"
+"玩家在峡谷两边的高地上建立各自的殖民地。"
+
+#: maps/skirmishes/death_canyon_2p.xml
+msgid "Valley of the Kings (2 players)"
+msgstr "帝王谷 (2 人)"
+
+#: maps/skirmishes/deccan_plateau_2p.xml
+msgid ""
+"Two players square off across the heavily forested Deccan Plateau of central India.\n"
+"\n"
+"Each player starts the match with a free farmstead and free storehouse.\n"
+"\n"
+"Virgin resources lie to the lowlands on either side of the plateau. The lowlands also offer opportunity for expansion and strategic maneuvering."
+msgstr ""
+"两名玩家开局位于印度中部的德干高原密林中。\n"
+"\n"
+"开局时玩家有一座粮仓，一座仓库。\n"
+"\n"
+"高原两侧的低地有资源。 两块低地可供扩展及战略协调。"
+
+#: maps/skirmishes/deccan_plateau_2p.xml
+msgid "Deccan Plateau (2 players)"
+msgstr "德干高原 (2 人)"
+
+#: maps/skirmishes/dueling_cliffs_3pv3p.xml
+msgid "A foggy alpine landscape becomes a battleground as each team has an ally squashed precariously between two enemies. Two forest cliffs overlook the center lake, accessible from the sides of the map."
+msgstr "雾气萦绕的高山变成了战场。两方都有一个盟友，而它们的态度摇摆不定。森林悬崖守护着地图中央的湖泊，可从地图两边进入。"
+
+#: maps/skirmishes/dueling_cliffs_3pv3p.xml
+msgid "Dueling Cliffs (3v3)"
+msgstr "峭壁决斗 (3v3)"
+
+#: maps/skirmishes/egyptian_oases_4p.xml
+msgid ""
+"An otherwise wide-open, hilly desert map is pierced in the center by two lush oases.\n"
+"\n"
+"This represents the Egyptian Desert, West of the Nile River."
+msgstr ""
+"一片开阔起伏的沙漠地图，中央被两片郁郁葱葱的绿洲贯穿。\n"
+"\n"
+"这里象征着尼罗河以西的埃及沙漠。"
+
+#: maps/skirmishes/egyptian_oases_4p.xml
+msgid "Egyptian Oases (4 players)"
+msgstr "埃及绿洲 (4 人)"
+
+#: maps/skirmishes/eurotas_valley_2p.xml
+msgid ""
+"Two factions find themselves perched safely atop large rocky plateaus, or acropolises at either end of the Eurotas Valley - the homeland of the Lacedaemonians.\n"
+"\n"
+"Scout the lands to find free treasures and to secure new resources."
+msgstr ""
+"两个派系各自稳踞在拉科尼亚人故乡——欧罗塔斯河谷两端的大型岩石高原（卫城）之上。\n"
+"\n"
+"派出侦察兵探索土地，寻找免费宝藏并抢占新资源。"
+
+#: maps/skirmishes/eurotas_valley_2p.xml
+msgid "Eurotas Valley (2 players)"
+msgstr "欧罗塔斯河谷 (2 人)"
+
+#: maps/skirmishes/eurotas_valley_4p.xml
+msgid "Neutral settlements dot the map and are ripe for claim, but are guarded by independant local militias. A well-forested map, wood will be abundant, but animals for hunting are rare. Luckily there are many farmlands located around the map for efficient farming."
+msgstr "中立聚落点缀在地图上等待占领，但由独立的当地民兵把守。这是一张森林茂密的地图，木材丰富，但可供狩猎的动物稀少。所幸地图各处分布着许多农田，便于高效耕作。"
+
+#: maps/skirmishes/eurotas_valley_4p.xml
+msgid "Eurotas Valley (4 players)"
+msgstr "欧罗塔斯河谷 (4 人)"
+
+#: maps/skirmishes/fujiyama_4p.xml
+msgid "The famous Mt. Fuji on the Japanese island of Honshu."
+msgstr "日本本州岛上著名的富士山。"
+
+#: maps/skirmishes/fujiyama_4p.xml
+msgid "Fujiyama (4 players)"
+msgstr "富士山 (4 人)"
+
+#: maps/skirmishes/gallic_fields_3p.xml
+msgid ""
+"Defend your Gallic outpost against attacks from your treacherous neighbors!\n"
+"\n"
+"Each player begins the match with a wooden palisade and some guard towers atop a low embankment.\n"
+"\n"
+"Watch out for Romans passing by!"
+msgstr ""
+"守护你的前哨据点，防止背信叛徒的袭击！\n"
+"\n"
+"玩家开局时拥有一道木质栅栏，以及筑于低矮堤岸上的瞭望塔。\n"
+"\n"
+"当心路过的罗马人！"
+
+#: maps/skirmishes/gallic_fields_3p.xml
+msgid "Gallic Fields (3 players)"
+msgstr "高卢原野 (3 人)"
+
+#: maps/skirmishes/gambia_river_3p.xml
+msgid ""
+"All players start on one bank of the river, with minimal harvestable metal. Across the Gambia River is a savanna with many deposits of metal to be claimed. \n"
+"\n"
+"(Warning: Large map. Good computer specs recommended)"
+msgstr ""
+"所有玩家开局位于河岸，有少量金属。冈比亚流域为热带稀树草原地形，富含金属矿床。\n"
+"\n"
+"(警告：大地图，要求较高电脑配置。)"
+
+#: maps/skirmishes/gambia_river_3p.xml
+msgid "Gambia River (3 players)"
+msgstr "冈比亚河 (3 人)"
+
+#: maps/skirmishes/golden_oasis_2p.xml
+msgid ""
+"Players start around a small oasis in the center of the map which holds much of the available wood on the map.\n"
+"\n"
+"Elsewhere, in the hinterlands, lies great riches, in the form of large deposits of gold and other metals."
+msgstr ""
+"地图中心有一片小的绿洲，地图上大部分木材资源都集中于此。\n"
+"\n"
+"另外在腹地，还有大量金属矿床。"
+
+#: maps/skirmishes/golden_oasis_2p.xml
+msgid "Gold Oasis (2 players)"
+msgstr "黄金绿洲 (2 人)"
+
+#: maps/skirmishes/great_lakes_2p.xml
+msgid "Based off of a classic Age of Empires 2 map, \"Four Lakes,\" each of the four \"corners\" of the map have a lake stocked with fish. The rest of the map is of the temperate \"Mainland\" type with a good mix of available land and resources."
+msgstr "灵感源自《帝国时代 2》经典地图“四湖”，地图的四个“角落”各有一座盛产鱼类的湖泊。其余区域为温带“大陆”地形，陆地与资源分布均衡。"
+
+#: maps/skirmishes/great_lakes_2p.xml
+msgid "Great Lakes (2 players)"
+msgstr "四大湖 (2 人)"
+
+#: maps/skirmishes/greek_acropolis_night_2p.xml
+msgid ""
+"Two factions find themselves perched safely atop large rocky plateaus, or acropolises.\n"
+"\n"
+"Scout the lands to find free treasures and to secure new resources."
+msgstr ""
+"两个派系各自稳踞在大型岩石高原（卫城）之上。\n"
+"\n"
+"派出侦察兵探索土地，寻找免费宝藏并抢占新资源。"
+
+#: maps/skirmishes/greek_acropolis_night_2p.xml
+msgid "Eurotas Valley Night (2 players)"
+msgstr "欧罗塔斯河谷之夜 (2 人)"
+
+#: maps/skirmishes/hercynian_forest_4p.xml
+msgid ""
+"The Hercynian Forest is the name of the ancient forest that stretched from Eastern Gaul, through southern Germania, to the Carpathian Mountains in Dacia. The modern Black Forest and Ardennes Forest are very reduced relict tracts of the once vast Hercynian Forest.\n"
+"\n"
+"This map is covered in trees, for easy access to the wood resource. Animals are also relatively abundant, for good hunting, and stone is also easy to find. Metal, on the other hand, will be the most difficult resource to gather.\n"
+"\n"
+"WARNING: This map has many tree objects that may affect performance on older computer hardware."
+msgstr ""
+"海西尼亚森林是古代从高卢东部延伸、穿过日耳曼尼亚南部直达达契亚喀尔巴阡山脉的广袤森林之名。如今的黑森林和阿登森林只是曾经浩瀚的海西尼亚森林大幅萎缩后的遗存。\n"
+"\n"
+"本地图树木繁茂，木材获取极为便利；动物也相对丰富，适合狩猎；石料同样容易找到。唯独金属将是最难采集的资源。\n"
+"\n"
+"警告：本地图包含大量树木对象，在较旧的电脑硬件上可能影响性能。"
+
+#: maps/skirmishes/hercynian_forest_4p.xml
+msgid "Hercynian Forest (4 players)"
+msgstr "海西尼亚森林 (4 人)"
+
+#: maps/skirmishes/hindu_kush_2p.xml
+msgid ""
+"The Hindu Kush mountains separate India from Bactria (modern day Afghanistan) and form a frontier between the Seleucid and Mauryan realms. This area was later under the control of the Greco-Bactrian and Indo-Greek kingdoms of the later Hellenistic period. \n"
+"\n"
+"The area is low on wood resources, but high on stone and metal. A trade route runs through the center of the map with Trade Depots that can be captured and used to gather coin via trade. "
+msgstr ""
+"兴都库什山脉将印度与巴克特里亚（今阿富汗）分隔开来，构成了塞琉古与孔雀王朝之间的疆界。该地区后来在希腊化晚期由希腊-巴克特里亚王国和印度-希腊王国统治。\n"
+"\n"
+"此地木材资源匮乏，但石料和金属丰富。一条商路贯穿地图中央，沿途设有可占领的贸易站，可用于通过贸易获取钱币。"
+
+#: maps/skirmishes/hindu_kush_2p.xml
+msgid "Hindu Kush (2 players)"
+msgstr "兴都库什 (2 人)"
+
+#: maps/skirmishes/hydaspes_river_2p.xml maps/skirmishes/hydaspes_river_4p.xml
+msgid ""
+"The Hydaspes, aka Jhelum, River in the Punjab of India. Here was the site of the great battle between the Macedonian forces under Alexander the Great and the Indian forces of the king Porus of Paurava, who pitted his force of two-hundred war elephants against Alexander’s phalanx. Other battles and campaigns were waged here, including the Seleucid-Mauryan War, the conquests of the Greco-Bactrians, and the invasions of the White Huns. \n"
+"\n"
+"The map features a deep and broad river down the middle, bisecting the map into two equal halves. The river itself is fordable in two places, but can also be easily crossed via boat, due to all players receiving a free dock upon its riverine banks. Wood and hunt are abundant, as well as the stone resource, but metal is harder to come by and the map is chock full of dangerous elephants and tigers. There are no trading posts, but there are many capturable mercenary camps and cultural artifacts in the form of small Buddhist stupas."
+msgstr ""
+"希达斯佩斯河（即印度旁遮普的杰赫勒姆河）。亚历山大大帝率领的马其顿军队曾在此与波鲁斯王的印度军队展开大决战，波鲁斯出动两百头战象对抗亚历山大的方阵。此后这里还爆发过塞琉古-孔雀战争、希腊-巴克特里亚的征服以及白匈奴的入侵。\n"
+"\n"
+"地图中央有一条深阔的大河将其平分为两半。河流有两处浅滩可供涉渡，但由于所有玩家开局都会在河岸获得一座免费船坞，也可轻松乘船渡河。木材、猎物与石料丰富，但金属较为稀缺，且地图上遍布危险的大象与老虎。没有贸易站，但有许多可占领的雇佣兵营地和以小型佛塔形式存在的文化遗物。"
+
+#: maps/skirmishes/hydaspes_river_2p.xml
+msgid "Hydaspes River (2 players)"
+msgstr "希达斯佩斯河 (2 人)"
+
+#: maps/skirmishes/hydaspes_river_2p.xml maps/skirmishes/hydaspes_river_4p.xml
+msgid "Macedonian Position"
+msgstr "马其顿阵地"
+
+#: maps/skirmishes/hydaspes_river_2p.xml maps/skirmishes/hydaspes_river_4p.xml
+msgid "Pauravan Position"
+msgstr "波鲁斯阵地"
+
+#: maps/skirmishes/hydaspes_river_4p.xml
+msgid "Hydaspes River (4 players)"
+msgstr "希达斯佩斯河 (4 人)"
+
+#: maps/skirmishes/iberian_skirmish_walls.xml
+msgid "A map to help copy and paste Iberian Skirmish Walls."
+msgstr "用于辅助复制粘贴伊比利亚遭遇战城墙的地图。"
+
+#: maps/skirmishes/iberian_skirmish_walls.xml
+msgid "Iberian Skirmish Walls"
+msgstr "伊比利亚遭遇战城墙"
+
+#: maps/skirmishes/illyrian_coast_2p.xml
+msgid "A lush temperate biome along the Adriatic Sea."
+msgstr "亚得里亚海沿岸郁郁葱葱的温带生态区。"
+
+#: maps/skirmishes/illyrian_coast_2p.xml
+msgid "Illyrian Coast (2 players)"
+msgstr "伊利里亚海岸 (2 人)"
+
+#: maps/skirmishes/ionian_revolt_4p.xml
+msgid ""
+"Humongous map size (3.6km diameter). \n"
+"\n"
+"The flame of revolution has spread across the Eastern Aegean as the Ionian Greeks attempt to gain freedom from the Persian Empire. Take control of your peninsula, then fend off challenges from the other peninsula to go capture player 5's Wonder of the World."
+msgstr ""
+"超大型地图（直径 3.6 公里）。\n"
+"\n"
+"反抗的烈焰已席卷东爱琴海，爱奥尼亚希腊人正试图摆脱波斯帝国的统治赢得自由。控制你的半岛，击退来自另一座半岛的挑战，进而夺取玩家 5 的世界奇观。"
+
+#: maps/skirmishes/ionian_revolt_4p.xml
+msgid "Ionian Revolt (4 players)"
+msgstr "爱奥尼亚起义 (4 人)"
+
+#: maps/skirmishes/ionian_revolt_4p.xml
+msgid "Defender"
+msgstr "防守方"
+
+#: maps/skirmishes/isthmus_of_corinth_2p.xml
+msgid ""
+"isth·mus\n"
+"/ˈis(TH)məs/\n"
+"noun\n"
+"a narrow strip of land with sea on either side, forming a link between two larger areas of land.\n"
+"\n"
+"This is the Ithmus at Corinth in Greece. The land is rich in raw resources and treasure, and the seas on either side of the isthmus are stocked with fish. Mercenary Camps can be found as well as large Metal Mine deposits.\n"
+"\n"
+"Watch out for pirate ships and brigands, though, as war-torn Greece is not without its share of dangers. And the enemy, marshalling their forces across the isthmus on the opposing landmass, will be looking for opportunities to invade your lands and take the strategic Corinthian Isthmus for themselves!"
+msgstr ""
+"地峡（isth·mus）\n"
+"/ˈis(TH)məs/\n"
+"名词\n"
+"两侧濒海、连接两块较大陆地的狭长地带。\n"
+"\n"
+"这里是希腊的科林斯地峡。这片土地蕴藏丰富的原始资源与宝藏，地峡两侧的海域也盛产鱼群。此外还有雇佣兵营地和大型金属矿脉。\n"
+"\n"
+"但要当心海盗船与匪徒——饱经战火的希腊从不缺乏危险。而正在对岸集结兵力的敌人，也时刻伺机入侵你的领地，夺取战略地位至关重要的科林斯地峡！"
+
+#: maps/skirmishes/isthmus_of_corinth_2p.xml
+msgid "Isthmus of Corinth (2 Players)"
+msgstr "科林斯地峡 (2 人)"
+
+#: maps/skirmishes/kalinga_2p.xml
+msgid "Eastern India."
+msgstr "印度东部。"
+
+#: maps/skirmishes/kalinga_2p.xml
+msgid "Kalinga (2 players)"
+msgstr "羯陵伽 (2 人)"
+
+#: maps/skirmishes/kalinga_3p.xml
+msgid "Kalinga (Sanskrit: Kaliṅga), is a historical region of India. It is generally defined as the eastern coastal region between the Mahanadi and the Godavari rivers, although its boundaries have fluctuated with the territory of its rulers. The core territory of Kalinga now encompasses Odisha and some part of Northern Andhra Pradesh. At its widest extent, the Kalinga region also included parts of present-day Chhattisgarh, extending up to Amarkantak in the west."
+msgstr "羯陵伽（梵语：Kalinga）是印度的历史地区，通常指马哈纳迪河与戈达瓦里河之间的东海岸地带，尽管其边界随统治者疆域而变化。核心区域现属奥里萨邦及安得拉邦北部部分地区，最盛时期也曾包括今恰蒂斯加尔邦西至阿马尔坎塔克的部分区域。"
+
+#: maps/skirmishes/kalinga_3p.xml
+msgid "Kalinga (3 players)"
+msgstr "羯陵伽 (3 人)"
+
+#: maps/skirmishes/libyan_oases_4p.xml
+msgid ""
+"An otherwise wide-open, flat desert map is pierced in the center by two lush oases.\n"
+"\n"
+"This represents the Libyan Desert, part of the Saharan Desert, West of the Nile River in Egypt."
+msgstr ""
+"开阔平坦的沙漠地图，中心有两块苍翠繁茂的绿洲。\n"
+"\n"
+"利比亚沙漠，位于尼罗河的西边，为撒哈拉沙漠的一部分。"
+
+#: maps/skirmishes/libyan_oases_4p.xml
+msgid "Libyan Oases (4 players)"
+msgstr "利比亚绿洲 (4 人)"
+
+#: maps/skirmishes/libyan_oasis_2p.xml
+msgid ""
+"An old favorite. An otherwise wide-open, flat desert map is pierced in the center by a lush oasis.\n"
+"\n"
+"This represents the Libyan Desert, part of the Saharan Desert, West of the Nile River in Egypt."
+msgstr ""
+"备受好评的地图。开阔平坦的沙漠地图，中心有两块苍翠繁茂的绿洲。\n"
+"\n"
+"模拟了利比亚沙漠，为撒哈拉沙漠的一部分，位于尼罗河的西边。"
+
+#: maps/skirmishes/libyan_oasis_2p.xml
+msgid "Libyan Oasis (2 players)"
+msgstr "利比亚绿洲（2 人）"
+
+#: maps/skirmishes/lorraine_plain_2p.xml
+msgid ""
+"Lorraine is a cultural and historical region in north-eastern France, now located in the administrative region of Grand Est. Lorraine's name stems from the medieval kingdom of Lotharingia, which in turn was named for either Emperor Lothair I or King Lothair II. It later was ruled as the Duchy of Lorraine before the Kingdom of France annexed it in 1766.\n"
+"\n"
+"In ancient times, this area straddled the regions of Gaul and Germania and saw centuries of invasion, occupation, and resettlement by the Gauls, Romans, and Germans. "
+msgstr ""
+"洛林是法国东北部的一个文化历史地区，现属大东部大区。洛林之名源于中世纪的洛泰林吉亚王国，该王国又得名于皇帝洛泰尔一世或国王洛泰尔二世；此后它作为洛林公国存在，直至 1766 年被法兰西王国吞并。\n"
+"\n"
+"在古代，这片土地横跨高卢与日耳曼尼亚，见证了高卢人、罗马人和日耳曼人数百年的入侵、占领与迁徙。"
+
+#: maps/skirmishes/lorraine_plain_2p.xml
+msgid "Lorraine Plain (2 players)"
+msgstr "洛林平原 (2 人)"
+
+#: maps/skirmishes/magadha_2p.xml
+msgid ""
+"Two of India's greatest empires, the Maurya Empire and Gupta Empire, originated in Magadha, a region in Northern India near the sacred River Ganges. \n"
+"\n"
+"This map was designed as a 1v1 map suitable for rated and tournament play."
+msgstr ""
+"印度历史上两大帝国——孔雀帝国与笈多帝国——均发源于恒河圣域附近的北印度摩揭陀地区。\n"
+"\n"
+"本地图专为适合天梯与锦标赛对战的 1v1 对局而设计。"
+
+#: maps/skirmishes/magadha_2p.xml
+msgid "Magadha (2 players)"
+msgstr "摩揭陀 (2 人)"
+
+#: maps/skirmishes/median_oasis_2p.xml maps/skirmishes/median_oasis_4p.xml
+msgid "A large oasis acts as the hub of mountainous spokes that divide the home territories of each player."
+msgstr "中心为一方大绿洲，玩家领地被山地隔开。"
+
+#: maps/skirmishes/median_oasis_2p.xml
+msgid "Median Oasis (2 players)"
+msgstr "米底绿洲 (2 人)"
+
+#: maps/skirmishes/median_oasis_4p.xml
+msgid "Median Oasis (4 players)"
+msgstr "米底绿洲 (4 人)"
+
+#: maps/skirmishes/mediterranean_cove_2p.xml
+msgid "A sheltered natural harbour on the Mediterranean coast provides the resources for battle."
+msgstr "地中海沿岸的一处天然避风港，快去争夺资源吧。"
+
+#: maps/skirmishes/mediterranean_cove_2p.xml
+msgid "Mediterranean Coves (2 players)"
+msgstr "地中海海湾 (2 人)"
+
+#: maps/skirmishes/mediterranean_islands_2p.xml
+msgid "Mediterannean Islands (2 players)"
+msgstr "地中海岛屿 (2 人)"
+
+#: maps/skirmishes/miletus_peninsula_2p.xml
+msgid ""
+"Each player starts the match atop a large flat plateau, otherwise known as an acropolis.\n"
+"\n"
+"To the East lies a large bay with fishing opportunities. To the West is an unclaimed acropolis overlooking the Aegean Sea."
+msgstr ""
+"玩家开局都在平坦的大高原上，可称之为卫城。\n"
+"\n"
+"东边有个大海湾，可以打渔。 西边是一座无人占领的卫城，俯瞰爱琴海。"
+
+#: maps/skirmishes/miletus_peninsula_2p.xml
+msgid "Miletus Peninsula (2 players)"
+msgstr "米利都半岛 (2 人)"
+
+#: maps/skirmishes/moesia_2p.xml
+msgid "Farmland in Eastern Europe."
+msgstr "东欧的农田"
+
+#: maps/skirmishes/moesia_2p.xml
+msgid "Moesia (2 players)"
+msgstr "默西亚 (2 人)"
+
+#: maps/skirmishes/neareastern_badlands_2p.xml
+#: maps/skirmishes/neareastern_badlands_4p.xml
+msgid ""
+"The 'Cappadocia' region of Central-Eastern Anatolia.\n"
+"\n"
+"All players start on the Western end of the map, with a vast unclaimed wilderness lying open before them ripe for conquest and depredation.\n"
+"\n"
+"Stone and Metal resources are in abundance, especially Stone, but Wood is somewhat scarce."
+msgstr ""
+"地处中亚的安纳托利亚。\n"
+"\n"
+"开局玩家全部位于地图最西边，一大片荒地等着玩家去开拓。\n"
+"\n"
+"矿物丰富，石料尤甚，而木材较少。"
+
+#: maps/skirmishes/neareastern_badlands_2p.xml
+msgid "Neareastern Badlands (2 players)"
+msgstr "近东荒原 (2 人)"
+
+#: maps/skirmishes/neareastern_badlands_4p.xml
+msgid "Neareastern Badlands (4 players)"
+msgstr "近东荒原 (4 人)"
+
+#: maps/skirmishes/nile_cataracts_4p.xml
+msgid "Ford the Nile river at 3 shallow points, traditionally called \"cataracts.\""
+msgstr "在被称为“瀑布”的三处浅滩涉渡尼罗河。"
+
+#: maps/skirmishes/nile_cataracts_4p.xml
+msgid "Nile Cataracts (4 players)"
+msgstr "尼罗河瀑布 (4 人)"
+
+#: maps/skirmishes/nile_cataracts_4p.xml
+msgid "Southeast Player"
+msgstr "东南玩家"
+
+#: maps/skirmishes/nile_cataracts_4p.xml
+msgid "Northwest Player"
+msgstr "西北玩家"
+
+#: maps/skirmishes/nile_cataracts_4p.xml
+msgid "Southwest Player"
+msgstr "西南方玩家"
+
+#: maps/skirmishes/nile_cataracts_4p.xml
+msgid "Northeast Player"
+msgstr "东北方玩家"
+
+#: maps/skirmishes/nile_river_4p.xml maps/skirmishes/nile_river_6p.xml
+msgid "An Egyptian desert map bisected by the broad Nile River. Organic resources cluster near the river, while mineral resources can be found in the outer desert."
+msgstr "被宽阔尼罗河一分为二的埃及沙漠地图。生物资源聚集在河畔，而矿产资源则分布在外围沙漠。"
+
+#: maps/skirmishes/nile_river_4p.xml
+msgid "Nile River (4 players)"
+msgstr "尼罗河 (4 人)"
+
+#: maps/skirmishes/nile_river_6p.xml
+msgid "Nile River (6 players)"
+msgstr "尼罗河 (6 人)"
+
+#: maps/skirmishes/noba_islands_2p.xml
+msgid "Noba Islands (2 players)"
+msgstr "诺巴群岛 (2 人)"
+
+#: maps/skirmishes/northern_island_2p.xml
+msgid "Stranded in the cold North, 2 players fight for supremacy over the Island. One player starts in the Mountains to the West, the other player starts near the Bay in the East."
+msgstr "两名玩家被困在寒冷的北方岛屿。一名玩家开局位于西方的山上，另一位在东边海湾处。"
+
+#: maps/skirmishes/northern_island_2p.xml
+msgid "Northern Island (2 players)"
+msgstr "北方岛屿 (2 人)"
+
+#: maps/skirmishes/nuba_mountains_4p.xml
+msgid "A rugged, hilly savanna terrain, full of stone mines and inhabited by an indigenous ethnic group known collectively as the Nuba Peoples. Gaining the allegience of these indigenous tribes may hold the key to victory."
+msgstr "崎岖多山的稀树草原地形，蕴藏丰富的石矿，并居住着统称为努巴人的土著族群。赢得这些土著部族的效忠或许是取胜的关键。"
+
+#: maps/skirmishes/nuba_mountains_4p.xml
+msgid "Nuba Mountains (4 players)"
+msgstr "努巴山脉 (4 人)"
+
+#: maps/skirmishes/nubian_frontier_2p.xml
+msgid "The arid and treacherous frontier between Nubia and Egypt."
+msgstr "努比亚和埃及的边境，干旱又危险。"
+
+#: maps/skirmishes/nubian_frontier_2p.xml
+msgid "Nubian Frontier (2 players)"
+msgstr "努比亚边境 (2 人)"
+
+#: maps/skirmishes/numidia_3p.xml
+msgid "Numidia (3 players)"
+msgstr "努米底亚 (3 人)"
+
+#: maps/skirmishes/oaxaca_2p.xml
+msgid "A Mesoamerican semi-arid highlands region inhabited by the Zapotec and Mixtec cultures."
+msgstr "由萨波特克与米斯特克文化居住的中美洲半干旱高地。"
+
+#: maps/skirmishes/oaxaca_2p.xml
+msgid "Oaxaca (2 players)"
+msgstr "瓦哈卡 (2 人)"
+
+#: maps/skirmishes/obedska_bog_4p.xml maps/skirmishes/obedska_bog_night_4p.xml
+msgid ""
+"A lazy river meanders through these Serbian wetlands. Stone is scarce, but many lumps of bog iron sit waiting to be found.\n"
+"\n"
+"*This map makes heavy use of grass actors which may adversely affect performance."
+msgstr ""
+"一条河流蜿蜒穿过塞尔维亚湿地。 石头稀缺，而金属丰富。\n"
+"\n"
+"* 本图含有大面积的草地，可能会有渲染难题。"
+
+#: maps/skirmishes/obedska_bog_4p.xml
+msgid "Obedska Bog (4)"
+msgstr "奥博达斯卡沼泽 (4 人)"
+
+#: maps/skirmishes/obedska_bog_night_4p.xml
+msgid "Obedska Bog Night (4)"
+msgstr "奥博达斯卡沼泽之夜 (4 人)"
+
+#: maps/skirmishes/palmyra_4p.xml
+msgid ""
+"Settlement of the ancient province of Palmyra dates all the way back to the Neolithic period, but by the 1st century AD had grown to be a wealthy commercial powerhouse. It was the crossroads of the Middle East, establishing colonies along the Silk Road and controlling trade between East and West. \n"
+"\n"
+"By the third century AD Palmyra had become a prosperous regional center. It reached the apex of its power in the 260s, when the Palmyrene King Odaenathus defeated Persian Emperor Shapur I. The king was succeeded by regent Queen Zenobia, who rebelled against Rome and established the Palmyrene Empire. In 273, Roman emperor Aurelian destroyed the city, which was later restored by Diocletian at a reduced size. The Palmyrenes converted to Christianity during the fourth century and to Islam in the centuries following the conquest by the 7th-century Rashidun Caliphate, after which the Palmyrene and Greek languages were replaced by Arabic.\n"
+"\n"
+"This map is chock full of dangerous bandits and capturable Trading Posts situated over a north-south trade route. Large groves of date palms give an abundant source of food which must be fought over and controlled."
+msgstr ""
+"古代帕尔米拉省的定居史可追溯至新石器时代，到公元 1 世纪已发展为富裕的商业重镇。它地处中东十字路口，沿丝绸之路建立商站，掌控着东西方贸易。\n"
+"\n"
+"到公元 3 世纪，帕尔米拉已成为繁荣的区域中心，并在 260 年代达到鼎盛——帕尔米拉国王奥登纳图斯击败了波斯皇帝沙普尔一世。继位的摄政女王芝诺比阿反抗罗马并建立了帕尔米拉帝国。273 年罗马皇帝奥勒良摧毁了该城，后由戴克里先以较小规模重建。4 世纪帕尔米拉人皈依基督教，7 世纪被正统哈里发国征服后逐渐改信伊斯兰教，帕尔米拉语和希腊语也被阿拉伯语取代。\n"
+"\n"
+"本地图遍布危险的强盗以及分布在南北商路上的可占领贸易站。大片的椰枣林提供丰富的食物，必须加以争夺与控制。"
+
+#: maps/skirmishes/palmyra_4p.xml
+msgid "Palmyra (4 players)"
+msgstr "帕尔米拉 (4 人)"
+
+#: maps/skirmishes/pannonian_basin_2p.xml
+msgid "Pannonian Basin(2 Players)"
+msgstr "潘诺尼亚盆地 (2 人)"
+
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid ""
+"A real-world map of the Greek homeland where each player represents one of six famous Greek city-states.\n"
+"\n"
+"Lots of coastline offers opportunity for naval invasions and naval combat. \n"
+"The mainland is rocky and difficult to build on, so try finding additional resources on the islands that can be found dotting the Aegean Sea."
+msgstr ""
+"一张还原希腊本土的真实地图，每位玩家代表六个著名的希腊城邦之一。\n"
+"\n"
+"漫长的海岸线为海上登陆与海战提供了充足机会。\n"
+"本土多岩石且难以建造，因此不妨去爱琴海星罗棋布的岛屿上寻找额外资源。"
+
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Athenai"
+msgstr "雅典"
+
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Sparta"
+msgstr "斯巴达"
+
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Elis"
+msgstr "伊利斯"
+
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Thebai"
+msgstr "底比斯"
+
+#: maps/skirmishes/peloponnesian_wars_6p.xml
+msgid "Korinthos"
+msgstr "科林斯"
+
+#: maps/skirmishes/persian_highlands_4p.xml
+msgid "A dry central basin rich in minerals surrounded by rocky hills and highlands."
+msgstr "四周为山丘和高地所包围，中部的盆地蕴含有丰富的矿藏。"
+
+#: maps/skirmishes/persian_highlands_4p.xml
+msgid "Persian Highlands (4 players)"
+msgstr "波斯高地 (4 人)"
+
+#: maps/skirmishes/punjab_2p.xml maps/skirmishes/punjab_3p.xml
+msgid ""
+"Northwest India. Nearby rivers swell with monsoon rains, allowing for only a few treacherous crossings.\n"
+"\n"
+"The rivers are heavily forested, while grasslands carpet the surrounding countryside. Watch out for Tigers in the tall grass! Asian elephants are also a common sight."
+msgstr ""
+"地处印度西北部。 附近的河流因季风降雨而泛滥，仅有几处小路。\n"
+"\n"
+"茂密的森林掩映着河流，乡村周围为草原所覆盖。 当心丛林里中的老虎，亚洲象也很常见。"
+
+#: maps/skirmishes/punjab_2p.xml
+msgid "Punjab (2 players)"
+msgstr "旁遮普 (2 人)"
+
+#: maps/skirmishes/punjab_3p.xml
+msgid "Punjab (3 players)"
+msgstr "旁遮普 (3 人)"
+
+#: maps/skirmishes/saharan_oases_2p.xml maps/skirmishes/saharan_oases_4p.xml
+msgid ""
+"In the deep Sahara Desert of Africa lies an  area of rocky outcrops and small oases. \n"
+"\n"
+"Large stone quarries can be found in the cliffs, while wood and animal resources can be found near the oases dotting the landscape. Nearby fruiting Date Palms give an nice initial burst of food."
+msgstr ""
+"位于北非撒哈拉沙漠深处，有一片裸露的岩石和小绿洲。\n"
+"\n"
+"悬崖上有大型采石场，绿洲附近点缀着木材和动物。枣椰树可供初期食物。"
+
+#: maps/skirmishes/saharan_oases_2p.xml
+msgid "Saharan Oases (2 players)"
+msgstr "撒哈拉绿洲 (2 人)"
+
+#: maps/skirmishes/saharan_oases_4p.xml
+msgid "Saharan Oases (4 players)"
+msgstr "撒哈拉绿洲 (4 人)"
+
+#: maps/skirmishes/sahel_4p.xml
+msgid ""
+"Situated Southside of the Atlas mountain range in North Africa.\n"
+"\n"
+"A very open map with an abundance of animals and mineral resources, while wood is scattered and scarce."
+msgstr ""
+"位于北非阿特拉斯山脉南侧。\n"
+"\n"
+"非常开阔的地图，动物和矿产资源丰富，而木材则分散且稀缺。"
+
+#: maps/skirmishes/sahel_4p.xml
+msgid "Sahel (4 players)"
+msgstr "萨赫勒 (4 人)"
+
+#: maps/skirmishes/sahyadri_buttes_5p.xml
+msgid ""
+"The diverse rainforests nestled in the Sahyadri mountain range of the west coast of India. It goes without saying, wood is abundant.\n"
+"\n"
+"Iberian players do not get full circuit walls, but 5 strategically placed wall towers.\n"
+"\n"
+"WARNING: This map uses a lot of floral actors on account of being a rainforest. Expect a drop in framerate, this is taxing on most mid range computers."
+msgstr ""
+"印度西海岸的西高止山脉，雨林地带，丛林叠嶂。\n"
+"\n"
+"伊比利亚势力围墙未封家，不过有 5 个围墙塔。\n"
+"\n"
+"警告：热带雨林地图，添加了许多花卉建模。 中低端机画面可能会掉帧。"
+
+#: maps/skirmishes/sahyadri_buttes_5p.xml
+msgid "Sahyadri Buttes (5 players)"
+msgstr "萨希亚德里孤山 (5 人)"
+
+#: maps/skirmishes/savanna_river_2p.xml
+msgid "A large savanna is bisected by a narrow jungle stream."
+msgstr "一片广阔的稀树草原被一条狭窄的丛林溪流分割。"
+
+#: maps/skirmishes/savanna_river_2p.xml
+msgid "Savanna River (2 players)"
+msgstr "草原河流 (2 人)"
+
+#: maps/skirmishes/scythia_2p.xml
+msgid ""
+"The steppes of westernAsia. A wide open grassland with few trees (about 90% fewer trees than on a temperate or Aegean map). Animal life is plentiful though, so take advantage of the hunting available. \n"
+"\n"
+"Two trading posts can be found and captured as well as some mercenary camps where the player can train Scyrthian mercenaries. Stone is scarce and there are few treasures to be found, but metal mines are abundant. "
+msgstr ""
+"西亚的草原。这是一片开阔的草地，树木稀少（比温带或爱琴海地图少约 90%）。不过野生动物丰富，请充分利用狩猎资源。\n"
+"\n"
+"地图上可找到并占领两座贸易站以及一些可训练斯基泰雇佣兵的雇佣兵营地。石料稀缺且宝藏较少，但金属矿藏十分丰富。"
+
+#: maps/skirmishes/scythia_2p.xml
+msgid "Pontic Steppe (2 players)"
+msgstr "黑海草原 (2 人)"
+
+#: maps/skirmishes/scythia_4p.xml
+msgid ""
+"The steppes of central Asia. A wide open grassland with few trees (about 90% fewer trees than on a temperate or Aegean map). Animal life is plentiful though, so take advantage of the hunting available. \n"
+"\n"
+"Two trading posts can be found and captured as well as some mercenary camps where the player can train Scyrthian mercenaries. Stone is scarce and there are few treasures to be found, but metal mines are abundant. "
+msgstr ""
+"中亚的草原。这是一片开阔的草地，树木稀少（比温带或爱琴海地图少约 90%）。不过野生动物丰富，请充分利用狩猎资源。\n"
+"\n"
+"地图上可找到并占领两座贸易站以及一些可训练斯基泰雇佣兵的雇佣兵营地。石料稀缺且宝藏较少，但金属矿藏十分丰富。"
+
+#: maps/skirmishes/scythia_4p.xml
+msgid "Scythian Steppes (4 players)"
+msgstr "斯基泰草原 (4 人)"
+
+#: maps/skirmishes/sicilia_2p.xml
+msgid "The large Mediterranean island of Sicily is open for conquest."
+msgstr "地中海上的大岛西西里岛正等待被征服。"
+
+#: maps/skirmishes/sicilia_2p.xml
+msgid "Sicilia (2 players)"
+msgstr "西西里 (2 人)"
+
+#: maps/skirmishes/siwa_oasis_2p.xml
+msgid ""
+"A dual oasis map with nearly all of the wood and animal resources concentrated in the middle of the map. Farmlands ring the oases sucking up what little moisture can be had.\n"
+"\n"
+"Stone and Metal can only be found in the rocky hinterlands. Treasures, if enabled, can be found scattered in the nearby deserts."
+msgstr ""
+"双绿洲地图，几乎所有木材和动物资源都集中在地图中央。农田环绕着绿洲，汲取着仅有的水分。\n"
+"\n"
+"石料和金属只能在多岩的腹地找到。若启用了宝藏，则可发现它们散落在附近的沙漠中。"
+
+#: maps/skirmishes/siwa_oasis_2p.xml
+msgid "Siwa Oasis (2 players)"
+msgstr "锡瓦绿洲 (2 人)"
+
+#: maps/skirmishes/siwa_oasis_4p.xml
+msgid ""
+"A dual oasis map with nearly all of the wood and animal resources concentrated in the middle of the map. Farmlands ring the oases sucking up what little moisture can be had.\n"
+"\n"
+"Stone and Metal can only be found in the rocky hinterlands. Treasures and Mercenary Camps, if enabled, can be found scattered in the nearby deserts."
+msgstr ""
+"双绿洲地图，几乎所有木材和动物资源都集中在地图中央。农田环绕着绿洲，汲取着仅有的水分。\n"
+"\n"
+"石料和金属只能在多岩的腹地找到。若启用了宝藏和雇佣兵营地，则可发现它们散落在附近的沙漠中。"
+
+#: maps/skirmishes/siwa_oasis_4p.xml
+msgid "Siwa Oasis (4 players)"
+msgstr "锡瓦绿洲 (4 人)"
+
+#: maps/skirmishes/skirmish_starting_units.xml
+msgid "Skirmish Starting Units"
+msgstr "遭遇战起始单位"
+
+#: maps/skirmishes/sporades_islands_2p.xml
+msgid "An islands map designed for intense naval combat."
+msgstr "群岛图，适合激烈海战。"
+
+#: maps/skirmishes/sporades_islands_2p.xml
+msgid "Sporades Islands (2 player)"
+msgstr "斯波拉泽斯群岛 (2 人)"
+
+#: maps/skirmishes/syria_2p.xml
+msgid ""
+"A barren land with little wood and few animals. Treasures dot the landscape and will be essential to early growth.\n"
+"\n"
+"The player who sets up a profitable trade caravan earliest may gain a decisive advantage."
+msgstr ""
+"一片不毛之地，几乎没有动植物。宝藏星罗棋布，对前期发育至关重要。\n"
+"\n"
+"通商越早，优势越大。"
+
+#: maps/skirmishes/syria_2p.xml
+msgid "Coele-Syria (2)"
+msgstr "贝卡谷地（2 人）"
+
+#: maps/skirmishes/tarim_basin_2p.xml maps/skirmishes/tarim_basin_4p.xml
+msgid ""
+"A barren desert basin surrounded by mountainous valleys, the Tarim Basin is also called \"The Western Regions\" by the Han Chinese, and represents the furthest extent of their power.\n"
+"\n"
+"The basin itself is bereft of life  and offers little in the way of defensibility. The rugged mountain valleys harbor the only life, in the form of hearty shrub and tree species and some goats."
+msgstr ""
+"被群山峡谷环绕的荒凉沙漠盆地，塔里木盆地在汉朝亦被称为“西域”，代表着汉帝国势力的最远疆界。\n"
+"\n"
+"盆地本身生机寥寥，也缺乏防御依托；唯独崎岖的山谷中孕育着耐旱的灌木、树种以及一些山羊。"
+
+#: maps/skirmishes/tarim_basin_2p.xml
+msgid "Tarim Basin (2)"
+msgstr "塔里木盆地（2 人）"
+
+#: maps/skirmishes/tarim_basin_4p.xml
+msgid "Tarim Basin (4 players)"
+msgstr "塔里木盆地 (4 人)"
+
+#: maps/skirmishes/team_oasis_2pv2p.xml
+msgid "An oasis surrounded by mountains and desert. Farmlands near the water's edge provide much-needed boost in farming, but foraging and hunting are in short supply."
+msgstr "一方绿洲，被山脉和沙漠所包围。 毗邻水源的农田可供发展农业，不过猎物比较稀少。"
+
+#: maps/skirmishes/team_oasis_2pv2p.xml
+msgid "Team Oasis (2v2)"
+msgstr "团队绿洲 (2v2)"
+
+#: maps/skirmishes/the_sudd_2p.xml
+msgid "The Sudd, in the south of Sudan. "
+msgstr "苏德沼泽，位于苏丹南部。"
+
+#: maps/skirmishes/the_sudd_2p.xml
+msgid "The Sudd (2 players)"
+msgstr "苏德沼泽 (2 人)"
+
+#: maps/skirmishes/thessalian_plains_4p.xml
+msgid "The rolling Thessalian plain is traversed with narrow streams, easily forded. Wide-open spaces allow for massive expansion, while each player starts the match safe atop a large acropolis."
+msgstr "起伏的色萨利平原被易于涉渡的窄溪贯穿。广阔的开阔地便于大规模扩张，而每位玩家开局都安全地位于一座大型卫城之上。"
+
+#: maps/skirmishes/thessalian_plains_4p.xml
+msgid "Thessalian Plains (4 players)"
+msgstr "色萨利平原 (4 人)"
+
+#: maps/skirmishes/treasure_island_2p.xml
+msgid "A fast-paced small naval map where two players each begin on a small island of their own. A third, larger island lays just off-shore, packed with resources and valuable treasures. The player who secures the treasure island will gain a decisive advantage over their foe."
+msgstr "节奏明快的小型海战地图，两名玩家各自在自己的小岛上开局。近海处还有第三座更大的岛屿，蕴藏丰富资源与珍贵宝藏。抢占宝藏岛的玩家将获得压倒性的优势。"
+
+#: maps/skirmishes/treasure_island_2p.xml
+msgid "Treasure Islands (2 players)"
+msgstr "金银岛 (2 人)"
+
+#: maps/skirmishes/tuscan_acropolis_4p.xml
+msgid ""
+"Four factions find themselves perched safely atop large rocky plateaus, or acropolises.\n"
+"\n"
+"Scout the lands to find free treasures and to secure new resources."
+msgstr ""
+"四个派系各自稳踞在大型岩石高原（卫城）之上。\n"
+"\n"
+"派出侦察兵探索土地，寻找免费宝藏并抢占新资源。"
+
+#: maps/skirmishes/tuscan_acropolis_4p.xml
+msgid "Tuscan Acropolis (4 players)"
+msgstr "托斯卡纳卫城 (4 人)"
+
+#: maps/skirmishes/two_seas_6p.xml
+msgid ""
+"Two nations face off across a large tropical map with two seas, East and West. Trees are an abundant resource.\n"
+"\n"
+"All players start the match with a free Market for trading and bartering, while the Client players receive a free Dock for fishing."
+msgstr ""
+"两个国家隔着东西两片大海的大型热带地图对峙。树木资源极为丰富。\n"
+"\n"
+"所有玩家开局都会免费获得一座用于贸易和以物易物的集市，而附庸玩家则会免费获得一座用于捕鱼的码头。"
+
+#: maps/skirmishes/two_seas_6p.xml
+msgid "Two Seas (6 players)"
+msgstr "双海之地 (6 人)"
+
+#: maps/skirmishes/two_seas_6p.xml
+msgid "Capitol"
+msgstr "都城"
+
+#: maps/skirmishes/two_seas_6p.xml
+msgid "Client City"
+msgstr "附庸城邦"
+
+#: maps/skirmishes/vesuvius_6p.xml
+msgid "Skirmish as ash lightly falls around this recently erupted volcano. the scorched landscape offers little food, though the blasted forests are still laden with useful wood. "
+msgstr "在这座刚刚喷发的火山周围飘落的火山灰中展开遭遇战。焦黑的大地几乎无法产出食物，但被炸断的森林中仍留有大量可用的木材。"
+
+#: maps/skirmishes/vesuvius_6p.xml
+msgid "Vesuvius (6 players)"
+msgstr "维苏威火山 (6 人)"
+
+#: maps/skirmishes/via_augusta_4p.xml
+msgid "All Roads Lead To Rome. Via Julia Augusta a Roman road built in 13 BCE."
+msgstr "条条大路通罗马。尤利娅·奥古斯塔大道是一条建于公元前 13 年的罗马大道。"
+
+#: maps/skirmishes/via_augusta_4p.xml
+msgid "Via Augusta (4 players)"
+msgstr "奥古斯塔大道 (4 人)"
+
+#: maps/skirmishes/watering_holes_4p.xml
+msgid ""
+"A small Savanna map with 4 watering holes. \n"
+"\n"
+"As with all Savanna maps, huntable animals foragable plants are abundant, but there are no farmlands on the entire map, so farming is difficult.\n"
+"\n"
+"Wood is scattered, but comes in high-yield Baobab trees. The watering holes give life to clusters of trees and life to dangerous fauna, such as crocodiles and elephants."
+msgstr ""
+"一张带有 4 个水坑的小型稀树草原地图。\n"
+"\n"
+"和其他稀树草原地图一样，动植物很丰富，但全图上没有农田，耕种困难。\n"
+"\n"
+"高产的猴面包树提供木材，但分布分散。水坑字样了成群的树木，也繁育了鳄鱼和大象等危险动物。"
+
+#: maps/skirmishes/watering_holes_4p.xml
+msgid "Watering Holes (4 players)"
+msgstr "水坑（4 人）"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid ""
+"Foreigners are invading Britannia. The native Britons must fight against a massive enemy invasion force to secure their homeland for the next generation!\n"
+"\n"
+"Player 1 is the Britons. Players 2-5 are the invasion force, garrisoned aboard their stout ships in the channel off the White Cliffs of Dover. \n"
+"\n"
+"Teams are set by the map script, but can be altered by the players in setup if they wish to play the map contrary to the scenario defined by the designer. In that case, the game host should set a ceasefire so that the players in the boats can land peacefully and attempt to find a suitable place to plant their first settlements.\n"
+"\n"
+"Assigned civilizations are merely suggestions, and the host should set starting resources to 1000 so that Civic Centers can be built at the start."
+msgstr ""
+"外敌正在入侵不列颠！布立吞人必须奋起抵抗，击溃庞大的敌人，为下一代守护家园！\n"
+"\n"
+"玩家 1 代表布立吞人。玩家 2~5 代表入侵部队，他们乘坐坚固的战船，驻守在多佛白崖外的海峡中。\n"
+"\n"
+"队伍默认由地图脚本设定，但若玩家希望打破设计者的预设规则，可在初始设置阶段自行调整。此时游戏主持者应宣布停火，以便乘船登陆的玩家能安全着陆，并尝试寻找合适地点建立首个定居点。\n"
+"\n"
+"分配文明仅作为建议，主持者应将初始资源设为 1000，以便开局即可建造市政中心。"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid "White Cliffs of Dover (5 players)"
+msgstr "多佛白崖 (5 人)"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid "Homelanders"
+msgstr "本土居民"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid "Invader 1"
+msgstr "入侵者 1"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid "Invader 2"
+msgstr "入侵者 2"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid "Invader 3"
+msgstr "入侵者 3"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml
+msgid "Invader 4"
+msgstr "入侵者 4"
+
+#: maps/skirmishes/yangtze_2p.xml
+msgid "The Yangtze River in China. "
+msgstr "长江，又名扬子江。"
+
+#: maps/skirmishes/yangtze_2p.xml
+msgid "Chang Jiang (2 players)"
+msgstr "长江 (2 人)"
+
+#: maps/skirmishes/zagros_mountains_2p.xml
+msgid ""
+"The mountains buffering the Persian homeland, straddling Persis, Susiana, and Media. This map simulates the many valleys and choke points that criss cross the mountain range. \n"
+"\n"
+"Players start the match nestled in their own province with 1 free Persian temple. Access to untapped resources and territories can be found through the rugged hinterlands, but is also chock full of dangerous animals, such as Asian bears and Caspian tigers.\n"
+"\n"
+"The central valley is wide open for expansion, with an unclaimed Civic Center, farms, and Trading Posts. Cliffs along the valley's edge may offer vantage points for defensive or offensive fortifications."
+msgstr ""
+"本图横跨波斯、苏萨和米底亚，为波斯家园的缓冲地带，模拟了横跨山脉的众多山谷及咽喉要道。\n"
+"\n"
+"玩家开局有一座波斯神庙。崎岖的腹地有中立的资源和领土，但也有很多危险的动物，如亚洲熊和里海虎。\n"
+"\n"
+"中央峡谷开阔，拥有中立的市政中心、粮仓和贸易站。可沿着山谷边缘的悬崖设伏防守。"
+
+#: maps/skirmishes/zagros_mountains_2p.xml
+msgid "Zagros Mountains (2 players)"
+msgstr "扎格罗斯山脉 (2 人)"
+
+#: maps/random/rmbiome/persian_highlands/spring.json
+msgctxt "biome definition"
+msgid "Spring"
+msgstr "春季"
+
+#: maps/random/rmbiome/persian_highlands/spring.json
+msgctxt "biome definition"
+msgid "Spring in the highlands, yet the heat has already begun making itself felt. The short-lived green grasses are on the retreat, paving the way for scorching summer."
+msgstr "春天的高原热浪袭来。 短暂的绿茵慢慢消逝，准备迎接炎热的夏日。"
+
+#: maps/random/rmbiome/persian_highlands/summer.json
+msgctxt "biome definition"
+msgid "Summer"
+msgstr "夏季"
+
+#: maps/random/rmbiome/persian_highlands/summer.json
+msgctxt "biome definition"
+msgid "An arid, hostile land. The blistering heat has baked the ground to a sickly brown and the remaining trees struggle for survival."
+msgstr "干旱、危机四伏之地。地面被灼烧成褐色，只遗下些许树木。"

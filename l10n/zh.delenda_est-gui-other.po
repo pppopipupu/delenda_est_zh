@@ -1,0 +1,1366 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-gui-other).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 19:12+0000\n"
+"PO-Revision-Date: 2026-12-16 19:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: gui/maps/MapFilters_Delenda_Est.js:5
+msgid "Featured Maps"
+msgstr "精选地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:6
+msgid "Maps that are featured in Delenda Est."
+msgstr "Delenda Est 精选的地图。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:11
+msgid "Land Maps"
+msgstr "陆地地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:12
+msgid "Maps where ships are not needed to reach the enemy."
+msgstr "无需船只即可抵达敌人所在地的地图。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:17
+msgid "Naval Maps"
+msgstr "海事地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:18
+msgid "Maps where ships are needed to reach the enemy."
+msgstr "需要船只才能到达敌人的地图。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:23
+msgid "New Maps"
+msgstr "新地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:24
+msgid "Maps that are brand new in this release of the game."
+msgstr "本版本全新推出的地图。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:29
+msgid "Best for MP"
+msgstr "多人地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:30
+msgid "Maps that are recommended for Multiplayer play."
+msgstr "推荐用于多人游戏的地图。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:35
+msgid "Trigger Maps"
+msgstr "触发地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:36
+msgid "Maps that come with scripted events and potentially spawn enemy units."
+msgstr "包含脚本事件并可能生成敌方单位的地图。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:41
+msgid "Demo Maps"
+msgstr "演示地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:42
+msgid "These maps are not playable but for demonstration purposes only."
+msgstr "这些地图不可游玩，仅作演示用途。"
+
+#: gui/maps/MapFilters_Delenda_Est.js:47
+msgid "All Maps"
+msgstr "所有地图"
+
+#: gui/maps/MapFilters_Delenda_Est.js:48
+msgid "Every map of the chosen maptype."
+msgstr "选定地图类型的所有地图"
+
+#: gui/pregame/ProjectInformation_DelendaEst.js:2
+msgid "Delenda Est v0.28.0"
+msgstr "Delenda Est v0.28.0"
+
+#: gui/pregame/ProjectInformation_DelendaEst.js:3
+msgid "Notice: This mod is under development and many features have not been added yet."
+msgstr "注意：本模组仍在开发中，许多功能尚未添加。"
+
+#: gui/pregame/ProjectInformation_DelendaEst.js:5
+msgid "Atlas Scenario Editor"
+msgstr "Atlas 场景编辑器"
+
+#: gui/pregame/ProjectInformation_DelendaEst.js:7
+msgid "Click to open https://0ad.mod.io/delenda-est in your web browser."
+msgstr "点击在浏览器中打开 https://0ad.mod.io/delenda-est。"
+
+#: gui/reference/catafalque/catafalque.xml:18
+msgid "Catafalque Bonuses"
+msgstr "灵柩台奖励"
+
+#: gui/reference/civinfo/civinfo.xml:21
+msgid "Civilization Overview"
+msgstr "文明概述"
+
+#: gui/reference/structree/structree.xml:20
+msgid "Structure Tree"
+msgstr "建筑谱系图"
+
+#: gui/reference/viewer/viewer.xml:17
+msgid "Information"
+msgstr "信息"
+
+#: simulation/data/resources/coin.json
+msgid "Acquire with Trade, Taxes, Treasures, or Cash Crops. Used for training Champions, hiring Mercenaries, buying Slaves, and purchasing raw materials at the Market."
+msgstr "通过贸易、税收、宝藏或经济作物获取。用于训练冠勇、雇佣兵、购买奴隶以及在集市购买原材料。"
+
+#: simulation/data/resources/food.json
+msgid "Harvest from animals, berry bushes, fish, or farms. Used for training Units and researching some technologies."
+msgstr "从动物、浆果丛、鱼类或农田采集。用于训练单位和研发部分科技。"
+
+#: simulation/data/resources/glory.json
+msgid "Gather by praising Cult Statues or by combating your enemies. Used for researching Technologies, training Heroes and Priests, and building Wonders."
+msgstr "通过向神像祈祷或与敌人作战获取。用于研发科技、训练英雄和祭司以及建造奇观。"
+
+#: simulation/data/resources/metal.json
+msgid "Mine from metal mines or mine shafts. Used for researching Forge Technologies and training swordsmen, slingers, and siege weapons."
+msgstr "从金属矿或矿井中开采。用于研发锻造工坊科技以及训练刀剑步兵、投石兵和攻城武器。"
+
+#: simulation/data/resources/stone.json
+msgid "Quarry from rocks or stone quarries. Used primarily for building Military and Defensive Structures and for researching building upgrades."
+msgstr "从岩石或采石场开采。主要用于建造军事和防御建筑以及研发建筑升级。"
+
+#: simulation/data/resources/wood.json
+msgid "Lumber from trees or groves. Used for building many Structures, training Units, and researching Technologies."
+msgstr "从树木或树林砍伐。用于建造多数建筑、训练单位和研发科技。"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/coin.json
+msgctxt "firstWord"
+msgid "Coin"
+msgstr "钱币"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/coin.json
+msgctxt "firstWord"
+msgid "Taxes"
+msgstr "税收"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/coin.json
+msgctxt "firstWord"
+msgid "Trade"
+msgstr "贸易"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/coin.json
+msgctxt "firstWord"
+msgid "Crops"
+msgstr "作物"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/food.json
+msgctxt "firstWord"
+msgid "Food"
+msgstr "食物"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/food.json
+msgctxt "firstWord"
+msgid "Fish"
+msgstr "鱼场"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/food.json
+msgctxt "firstWord"
+msgid "Fruit"
+msgstr "果实"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/food.json
+msgctxt "firstWord"
+msgid "Grain"
+msgstr "粮食"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/food.json
+msgctxt "firstWord"
+msgid "Meat"
+msgstr "肉"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/glory.json
+msgctxt "firstWord"
+msgid "Glory"
+msgstr "荣耀"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/glory.json
+msgctxt "firstWord"
+msgid "Praise"
+msgstr "祈祷"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/metal.json
+msgctxt "firstWord"
+msgid "Metal"
+msgstr "金属"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/metal.json
+msgctxt "firstWord"
+msgid "Ore"
+msgstr "矿石"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/metal.json simulation/data/resources/stone.json
+#: simulation/data/resources/wood.json
+msgctxt "firstWord"
+msgid "Ruins"
+msgstr "废墟"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/stone.json
+msgctxt "firstWord"
+msgid "Stone"
+msgstr "石料"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/stone.json
+msgctxt "firstWord"
+msgid "Rock"
+msgstr "岩石"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/wood.json
+msgctxt "firstWord"
+msgid "Wood"
+msgstr "木材"
+
+#. Translation: Word as used at the beginning of a sentence or as a single-word sentence.
+#: simulation/data/resources/wood.json
+msgctxt "firstWord"
+msgid "Tree"
+msgstr "树"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/coin.json
+msgctxt "withinSentence"
+msgid "Coin"
+msgstr "钱币"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/coin.json
+msgctxt "withinSentence"
+msgid "Taxes"
+msgstr "税收"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/coin.json
+msgctxt "withinSentence"
+msgid "Trade"
+msgstr "贸易"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/coin.json
+msgctxt "withinSentence"
+msgid "Crops"
+msgstr "作物"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/food.json
+msgctxt "withinSentence"
+msgid "Food"
+msgstr "食物"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/food.json
+msgctxt "withinSentence"
+msgid "Fish"
+msgstr "鱼场"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/food.json
+msgctxt "withinSentence"
+msgid "Fruit"
+msgstr "果实"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/food.json
+msgctxt "withinSentence"
+msgid "Grain"
+msgstr "粮食"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/food.json
+msgctxt "withinSentence"
+msgid "Meat"
+msgstr "肉"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/glory.json
+msgctxt "withinSentence"
+msgid "Glory"
+msgstr "荣耀"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/glory.json
+msgctxt "withinSentence"
+msgid "Praise"
+msgstr "祈祷"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/metal.json
+msgctxt "withinSentence"
+msgid "Metal"
+msgstr "金属"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/metal.json
+msgctxt "withinSentence"
+msgid "Ore"
+msgstr "矿石"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/metal.json simulation/data/resources/stone.json
+#: simulation/data/resources/wood.json
+msgctxt "withinSentence"
+msgid "Ruins"
+msgstr "废墟"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/stone.json
+msgctxt "withinSentence"
+msgid "Stone"
+msgstr "石料"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/stone.json
+msgctxt "withinSentence"
+msgid "Rock"
+msgstr "岩石"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/wood.json
+msgctxt "withinSentence"
+msgid "Wood"
+msgstr "木材"
+
+#. Translation: Word as used in the middle of a sentence (which may require using lowercase for your language).
+#: simulation/data/resources/wood.json
+msgctxt "withinSentence"
+msgid "Tree"
+msgstr "树"
+
+#: gui/reference/tips/texts/arch.txt:1
+msgid "TRIUMPHAL ARCH"
+msgstr "凯旋门"
+
+#: gui/reference/tips/texts/arch.txt:2
+msgid "The Cult Statue for the Imperial Romans."
+msgstr "帝国罗马人的神像建筑。"
+
+#: gui/reference/tips/texts/arch.txt:3
+msgid "Bigger and stronger than the average Cult Statue, but also slightly more expensive."
+msgstr "比普通神像更大更坚固，但造价也略高。"
+
+#: gui/reference/tips/texts/arch.txt:4
+msgid "“Roma Triumphant” aura: Soldiers +5% attack for as long as a Triumphal Arch stands."
+msgstr "“凯旋罗马”光环：只要凯旋门屹立，士兵攻击力 +5%。"
+
+#: gui/reference/tips/texts/archery_range.txt:1
+msgid "ARCHERY RANGE"
+msgstr "靶场"
+
+#: gui/reference/tips/texts/archery_range.txt:2
+msgid "Build these to train ranged citizen-infantry and research their improvements."
+msgstr "建造此建筑以训练远程公民步兵并研发相关强化科技。"
+
+#: gui/reference/tips/texts/archery_range.txt:3
+msgid "These unit types can be found here: Archer Infantry, Javelin Infantry, Slinger Infantry, and Crossbow Infantry."
+msgstr "可在此训练的单位类型有：弓箭步兵、标枪步兵、投石步兵和弩手步兵。"
+
+#: gui/reference/tips/texts/archery_range.txt:4
+msgid "Not every faction has access to every type of ranged infantry. They are faction-specific."
+msgstr "并非所有派系都能训练全部类型的远程步兵，它们取决于派系。"
+
+#: gui/reference/tips/texts/army_camp.txt:1
+msgid "ROMAN ARMY CAMP"
+msgstr "罗马营垒"
+
+#: gui/reference/tips/texts/army_camp.txt:2
+msgid "For the Republican Romans and Imperial Romans."
+msgstr "适用于共和罗马人和帝国罗马人。"
+
+#: gui/reference/tips/texts/army_camp.txt:3
+msgid "Build anywhere on the map, even in enemy territory. Good for building a secret base behind enemy lines or to consolidate gains within enemy territory."
+msgstr "可建造在地图任意位置，甚至敌方领土内。适合在敌后建立秘密基地或在敌境巩固战果。"
+
+#: gui/reference/tips/texts/army_camp.txt:4
+msgid "Construct Siege Weapons and train Soldiers."
+msgstr "建造攻城武器并训练士兵。"
+
+#: gui/reference/tips/texts/army_camp.txt:5
+msgid "Slowly heal up to 40 garrisoned units."
+msgstr "缓慢治疗最多 40 名驻扎单位。"
+
+#: gui/reference/tips/texts/arrow_ship.txt:1
+msgid "ARROW SHIPS"
+msgstr "射箭战舰"
+
+#: gui/reference/tips/texts/arrow_ship.txt:2
+msgid "The basic Warship for most factions."
+msgstr "大多数派系的基础战舰。"
+
+#: gui/reference/tips/texts/arrow_ship.txt:3
+msgid "Transport up to 30 troops across the water."
+msgstr "跨水运输最多 30 名部队。"
+
+#: gui/reference/tips/texts/arrow_ship.txt:4
+msgid "Good against melee Warships, such as Ramming Ships and Fire Ships."
+msgstr "擅长对抗近战战船，如冲撞船和火攻船。"
+
+#: gui/reference/tips/texts/arrow_ship.txt:5
+msgid "Countered by Siege Ships and other Arrow Ships."
+msgstr "被攻城战舰和其他射箭战舰克制。"
+
+#: gui/reference/tips/texts/artifacts.txt:1
+msgid "CULTURAL ARTIFACTS"
+msgstr "文化遗物"
+
+#: gui/reference/tips/texts/artifacts.txt:2
+msgid "Culturally-specific capturable map objects."
+msgstr "具有文化特色的地图可占领目标。"
+
+#: gui/reference/tips/texts/artifacts.txt:3
+msgid "Each captured Cultural Artifact grants a trickle of Glory resource or other benefit."
+msgstr "每占领一件文化遗物即可持续提供荣耀资源或其他增益。"
+
+#: gui/reference/tips/texts/artifacts.txt:4
+msgid "“Culture” aura: Capturable Units and Structures +5% capture points for each Cultural Artifact under the player's control."
+msgstr "“文化”光环：玩家每控制一件文化遗物，可占领单位与建筑的占领点数 +5%。"
+
+#: gui/reference/tips/texts/barracks.txt:1
+msgid "BARRACKS"
+msgstr "兵营"
+
+#: gui/reference/tips/texts/barracks.txt:2
+msgid "Train melee citizen-soldiers, such as Spear Infantry, Pike Infantry, and Sword Infantry."
+msgstr "训练近战公民士兵，如长矛步兵、长枪步兵和剑士步兵。"
+
+#: gui/reference/tips/texts/barracks.txt:3
+msgid "The Epirotes and Macedonians can unlock the training of Champion Infantry as well."
+msgstr "伊庇鲁斯人和马其顿人还可解锁冠勇步兵的训练。"
+
+#: gui/reference/tips/texts/barracks.txt:4
+msgid "Build one early to train melee infantry to guard your citizens while you phase up your settlement."
+msgstr "尽早建造一座以训练近战步兵，在聚落升级期间保护居民。"
+
+#: gui/reference/tips/texts/barracks.txt:5
+msgid "Build in a forward base to resupply your assault with fresh shock troops."
+msgstr "建造在前线基地以源源不断补充突击部队。"
+
+#: gui/reference/tips/texts/biomes.txt:1
+msgid "BIOMES"
+msgstr "生物群落"
+
+#: gui/reference/tips/texts/biomes.txt:2
+msgid "Biomes can be used on some random maps to determine which region of the world the map represents."
+msgstr "生物群落可以在一些随机地图上使用，以确定地图上的区域应如何呈现。"
+
+#: gui/reference/tips/texts/biomes.txt:3
+msgid "They influence the appearence of the maps and also the available amount of different resources."
+msgstr "它们会影响地图的外观以及各类资源的可用储量。"
+
+#: gui/reference/tips/texts/biomes.txt:4
+msgid "For example, the Sahara biome has less wood, but more metal and stone. While the India biome has an abundance of wood and animals, but less metal and stone."
+msgstr "例如，撒哈拉生态区木材较少但金属与石料较多；而印度生态区木材和动物丰富，金属与石料较少。"
+
+#: gui/reference/tips/texts/briton_war_dog.txt:1
+msgid "WAR DOG"
+msgstr "战犬"
+
+#: gui/reference/tips/texts/briton_war_dog.txt:2
+msgid "A unique Unit that the Britons can train at the Dog Kennel and the Epirotes from the House."
+msgstr "不列颠人可在犬舍训练、伊庇鲁斯人可在住宅训练的独特单位。"
+
+#: gui/reference/tips/texts/briton_war_dog.txt:3
+msgid "Has low health, but is fast and will fearlessly attack enemies."
+msgstr "生命值较低，但移动迅速且会无畏地攻击敌人。"
+
+#: gui/reference/tips/texts/briton_war_dog.txt:4
+msgid "Cannot capture or destroy Structures."
+msgstr "无法占领或摧毁建筑。"
+
+#: gui/reference/tips/texts/briton_war_dog.txt:5
+msgid "Use them as support in your army or for quick raids."
+msgstr "编入军队，快速突袭。"
+
+#: gui/reference/tips/texts/carth_sacred_band.txt:1
+msgid "CARTHAGINIAN SACRED BAND"
+msgstr "迦太基圣团"
+
+#: gui/reference/tips/texts/carth_sacred_band.txt:2
+msgid "Champion Spearmen and Champion Cavalry Spearmen for Carthage."
+msgstr "迦太基的冠勇矛兵和冠勇骑矛兵。"
+
+#: gui/reference/tips/texts/carth_sacred_band.txt:3
+msgid "Both cost food and coin and are trainable from the Temple, instead of the Fortress like most other champions."
+msgstr "两者均消耗食物和钱币，且在神庙而非堡垒中训练（与多数其他冠勇不同）。"
+
+#: gui/reference/tips/texts/carth_sacred_band.txt:4
+msgid "Use the spearmen as heavy infantry against cavalry. Use the cavalry as heavy shock against siege weapons and skirmishers."
+msgstr "用矛兵作为重装步兵对抗骑兵；用骑兵作为重装突击力量对抗攻城武器和散兵。"
+
+#: gui/reference/tips/texts/carth_shipyard.txt:1
+msgid "CARTHAGINIAN SHIPYARD (“COTHON”)"
+msgstr "迦太基造船厂（“科顿军港”）"
+
+#: gui/reference/tips/texts/carth_shipyard.txt:2
+msgid "Construct Warships for the Carthaginian civilization."
+msgstr "为迦太基文明建造战舰。"
+
+#: gui/reference/tips/texts/carth_shipyard.txt:3
+msgid "Bigger, stronger, and more expensive than other Shipyards."
+msgstr "比其他造船厂更大、更坚固，造价也更高。"
+
+#: gui/reference/tips/texts/carth_shipyard.txt:4
+msgid "Can garrison Warships inside to repair them, a unique ability for the Carthaginians."
+msgstr "可将战舰驻扎其中进行维修，这是迦太基人的独特能力。"
+
+#: gui/reference/tips/texts/catapults.txt:1
+msgid "CATAPULTS"
+msgstr "抛石机"
+
+#: gui/reference/tips/texts/catapults.txt:2
+msgid "Expensive and powerful ranged Siege Engines that are good against Buildings, with a +25% bonus vs. Fortresses."
+msgstr "造价高昂但威力强大的远程攻城器械，擅长对抗建筑，对堡垒有 +25% 伤害加成。"
+
+#: gui/reference/tips/texts/catapults.txt:3
+msgid "Build them with your Soldiers in the field (your own, allied, neutral, or enemy territory) to push forward and siege enemy settlements and defenses."
+msgstr "由士兵在野外（己方、盟友、中立或敌方领土）建造，用以推进战线并围攻敌方聚落与防线。"
+
+#: gui/reference/tips/texts/catapults.txt:4
+msgid "Upgrade to flaming projectiles for extra effectiveness against Buildings and Units."
+msgstr "升级为燃烧弹药后可对建筑和单位造成额外伤害。"
+
+#: gui/reference/tips/texts/cavalry_scouts.txt:1
+msgid "SCOUT CAVALRY"
+msgstr "侦察骑兵"
+
+#: gui/reference/tips/texts/cavalry_scouts.txt:2
+msgid "A starting unit for each faction."
+msgstr "每个派系的起始单位。"
+
+#: gui/reference/tips/texts/cavalry_scouts.txt:3
+msgid "Scouts are good for scouting because of their fast speed and large vision range."
+msgstr "侦察骑兵移动迅速、视野广阔，非常适合侦察。"
+
+#: gui/reference/tips/texts/cavalry_scouts.txt:4
+msgid "They are also the player's best hunters in their unit roster."
+msgstr "他们也是玩家单位阵容中最优秀的猎手。"
+
+#: gui/reference/tips/texts/cavalry_scouts.txt:5
+msgid "Only 5 can be alive at once while still in Village Phase. This restriction is lifted in Town Phase."
+msgstr "乡村阶段最多同时存在 5 名；进入城镇阶段后此限制解除。"
+
+#: gui/reference/tips/texts/cavalry_stable.txt:1
+msgid "CAVALRY STABLE"
+msgstr "骑兵马厩"
+
+#: gui/reference/tips/texts/cavalry_stable.txt:2
+msgid "Build these to train citizen-cavalry units and research their improvements."
+msgstr "建造此建筑以训练公民骑兵单位并研发相关强化科技。"
+
+#: gui/reference/tips/texts/cavalry_stable.txt:3
+msgid "These types of cavalry can be trained here: Scout Cavalry, Spear Cavalry, Sword Cavalry, Archer Cavalry, Javelin Cavalry, and Crossbow Cavalry."
+msgstr "可在此训练的骑兵类型有：侦察骑兵、矛骑兵、剑骑兵、弓骑兵、标枪骑兵和弩骑兵。"
+
+#: gui/reference/tips/texts/cavalry_stable.txt:4
+msgid "Not every faction will have access to every type of cavalry. They are faction-specific."
+msgstr "并非所有派系都能训练全部类型的骑兵，它们取决于派系。"
+
+#: gui/reference/tips/texts/cavalry_stable.txt:5
+msgid "Garrison captured Horses to gain their cavalry training and health benefit."
+msgstr "驻扎捕获的马匹可获得骑兵训练与生命值加成。"
+
+#: gui/reference/tips/texts/city_walls.txt:1
+msgid "CITY WALLS"
+msgstr "城墙"
+
+#: gui/reference/tips/texts/city_walls.txt:2
+msgid "Powerful walls available in the Town Phase."
+msgstr "城镇阶段可用的坚固城墙。"
+
+#: gui/reference/tips/texts/city_walls.txt:3
+msgid "Garrison ranged infantry units on the battlements for extra defense."
+msgstr "将远程步兵驻扎在城垛上以加强防御。"
+
+#: gui/reference/tips/texts/city_walls.txt:4
+msgid "Garrisoned units gain attack range and armor bonuses."
+msgstr "驻扎单位获得射程和护甲加成。"
+
+#: gui/reference/tips/texts/city_walls.txt:5
+msgid "These walls can only be destroyed by units such as catapults, battering rams, and war elephants."
+msgstr "此类城墙只能由投石车、攻城车和战象等单位摧毁。"
+
+#: gui/reference/tips/texts/civic_center.txt:1
+msgid "CIVIC CENTER"
+msgstr "市政中心"
+
+#: gui/reference/tips/texts/civic_center.txt:2
+msgid "The “foundational structure” of any new settlement."
+msgstr "任何新聚落的“基础核心建筑”。"
+
+#: gui/reference/tips/texts/civic_center.txt:3
+msgid "Build in friendly and neutral territory to claim large tracts of territory and gain map crucial map control."
+msgstr "在友方和中立领土建造以圈占大片领土并夺取关键地图控制权。"
+
+#: gui/reference/tips/texts/civic_center.txt:4
+msgid "Train citizens here, who can build buildings and gather resources, and summon your selected hero."
+msgstr "在此训练可建造建筑和采集资源的居民，并召唤你选择的英雄。"
+
+#: gui/reference/tips/texts/crannog.txt:1
+msgid "CRANNOG SETTLEMENT"
+msgstr "克朗诺格湖居聚落"
+
+#: gui/reference/tips/texts/crannog.txt:2
+msgid "A special building for the Britons."
+msgstr "不列颠人的特殊建筑。"
+
+#: gui/reference/tips/texts/crannog.txt:3
+msgid "A Civic Center which can be built along the shoreline."
+msgstr "可沿海岸线建造的市政中心。"
+
+#: gui/reference/tips/texts/crannog.txt:4
+msgid "Trains Citizens like other Civic Centers, but also constructs economic boats."
+msgstr "像其他市政中心一样训练居民，同时也能建造经济船只。"
+
+#: gui/reference/tips/texts/crannog.txt:5
+msgid "Can be used as a trade point for Traders and Merchant Ships."
+msgstr "可作为商人和商船的贸易节点。"
+
+#: gui/reference/tips/texts/crannog.txt:6
+msgid "Build one where it is otherwise impossible to build a standard Civic Center."
+msgstr "建在无法建造标准市政中心的水岸位置。"
+
+#: gui/reference/tips/texts/cult_statues.txt:1
+msgid "CULT STATUES"
+msgstr "神像"
+
+#: gui/reference/tips/texts/cult_statues.txt:2
+msgid "Task units here to praise the cult image and acquire the Glory resource."
+msgstr "指派单位在此祈祷神像以获取荣耀资源。"
+
+#: gui/reference/tips/texts/cult_statues.txt:3
+msgid "Glory can also be gained by killing enemy units and buildings."
+msgstr "击杀敌方单位和摧毁敌方建筑也可获得荣耀。"
+
+#: gui/reference/tips/texts/cult_statues.txt:4
+msgid "Cult Statues are cheap at first, but get more expensive for each one you build."
+msgstr "神像最初造价低廉，但每多建造一座都会变得更昂贵。"
+
+#: gui/reference/tips/texts/cult_statues.txt:5
+msgid "Can only be built one at a time."
+msgstr "同一时间只能建造一座。"
+
+#: gui/reference/tips/texts/defense_tower.txt:1
+msgid "DEFENSE TOWERS"
+msgstr "防御塔"
+
+#: gui/reference/tips/texts/defense_tower.txt:2
+msgid "Free-standing towers that automatically fire arrows at nearby enemies."
+msgstr "独立矗立的塔楼，会自动向附近敌人射箭。"
+
+#: gui/reference/tips/texts/defense_tower.txt:3
+msgid "Start as weak wooden towers in Village Phase, but can be upgraded to stronger stone towers in Town Phase, at 100 stone for each tower upgrade."
+msgstr "乡村阶段初始为较脆弱的木塔，城镇阶段可花费 100 石料将每座塔升级为更坚固的石塔。"
+
+#: gui/reference/tips/texts/defense_tower.txt:4
+msgid "Garrison more ranged troops inside to increase the number of arrows it fires."
+msgstr "在内部驻扎更多远程部队可增加其齐射箭矢的数量。"
+
+#: gui/reference/tips/texts/dock.txt:1
+msgid "DOCK"
+msgstr "码头"
+
+#: gui/reference/tips/texts/dock.txt:2
+msgid "Buildable in neutral and allied territory."
+msgstr "可在中立或同盟领土上建造。"
+
+#: gui/reference/tips/texts/dock.txt:3
+msgid "Constructs Fishing Boats to gather food and Merchant Ships for seaborne trade."
+msgstr "建造渔船采集食物，建造商船进行海上贸易。"
+
+#: gui/reference/tips/texts/dock.txt:4
+msgid "Also serves as a resource dropsite, but is capturable."
+msgstr "同时作为资源存放点，但可以被占领。"
+
+#: gui/reference/tips/texts/dock.txt:5
+msgid "Can be set up as a trade point for both naval and land Traders."
+msgstr "可以同时作为陆商和商船的交易点。"
+
+#: gui/reference/tips/texts/elephant_stable.txt:1
+msgid "ELEPHANT STABLE"
+msgstr "象厩"
+
+#: gui/reference/tips/texts/elephant_stable.txt:2
+msgid "A building to train War Elephants and research their technologies."
+msgstr "用于训练战象并研发相关科技的建筑。"
+
+#: gui/reference/tips/texts/elephant_stable.txt:3
+msgid "Available to: Achaemenid Persians, Carthaginians, Epirotes, Kushites, Macedonians, Mauryan Indians, Ptolemaic Egyptians, and Seleucids."
+msgstr "可用派系：阿契美尼德波斯人、迦太基人、伊庇鲁斯人、库施人、马其顿人、孔雀印度人、托勒密埃及人和塞琉古人。"
+
+#: gui/reference/tips/texts/embassies.txt:1
+msgid "EMBASSIES"
+msgstr "大使馆"
+
+#: gui/reference/tips/texts/embassies.txt:2
+msgid "Special \"Barracks\" available to the Carthage faction. One of the few buildings which can be built within allied territory."
+msgstr "迦太基派系独有的特殊“兵营”，少数可建在盟友领土内的建筑之一。"
+
+#: gui/reference/tips/texts/embassies.txt:3
+msgid "Train mercenaries from each of the ethnically-themed embassies: Celtic, Iberian, and Italian."
+msgstr "从不同民族主题的大使馆训练雇佣兵：凯尔特、伊比利亚和意大利。"
+
+#: gui/reference/tips/texts/embassies.txt:4
+msgid "Mercenary \"citizen-soldiers\" have their normal Food cost converted to Metal cost."
+msgstr "雇佣“公民士兵”原本的食物花费会转化为金属花费。"
+
+#: gui/reference/tips/texts/farmsteads.txt:1
+msgid "FARMSTEADS"
+msgstr "粮仓"
+
+#: gui/reference/tips/texts/farmsteads.txt:2
+msgid "Capture to build Farm Fields and Cash Crops in neutral territory."
+msgstr "占领后可在中立领土建造农田和经济作物。"
+
+#: gui/reference/tips/texts/farmsteads.txt:3
+msgid "\"Farmland\" aura: Gatherers +100% farming rate around a captured Farmstead."
+msgstr "“沃土农田”光环：被占领的粮仓周围采集者的耕作速率 +100%。"
+
+#: gui/reference/tips/texts/farmsteads.txt:4
+msgid "\"Fertile Soil\" aura: Fields +50% health around a captured Farmstead."
+msgstr "“肥沃土壤”光环：被占领的粮仓周围农田生命值 +50%。"
+
+#: gui/reference/tips/texts/farmsteads.txt:5
+msgid "Train native Slaves after building a Market or capturing a Trading Post."
+msgstr "建造集市或占领贸易站后可训练本地奴隶。"
+
+#: gui/reference/tips/texts/fishing.txt:1
+msgid "FISHING"
+msgstr "捕鱼"
+
+#: gui/reference/tips/texts/fishing.txt:2
+msgid "Fish the seas for a bountiful harvest."
+msgstr "海洋里有大量鱼类，可提供食物。"
+
+#: gui/reference/tips/texts/fishing.txt:3
+msgid "Fishing Boats carry a large amount of food per trip."
+msgstr "渔船每次往返可携带大量食物。"
+
+#: gui/reference/tips/texts/fishing.txt:4
+msgid "Fish are not an infinite resource! They can be fished to extinction, but will replenish their numbers if left alone."
+msgstr "鱼群并非无限资源！过度捕捞会使其枯竭，但若暂不捕捞则会逐渐恢复数量。"
+
+#: gui/reference/tips/texts/forge.txt:1
+msgid "FORGE"
+msgstr "锻造工坊"
+
+#: gui/reference/tips/texts/forge.txt:2
+msgid "Research structure for all factions."
+msgstr "所有派系的科技研发建筑。"
+
+#: gui/reference/tips/texts/forge.txt:3
+msgid "Choose to pay for valuable weapon and armor improvements for your units."
+msgstr "在此投入资源为你的单位研发宝贵的武器和护甲升级。"
+
+#: gui/reference/tips/texts/forge.txt:4
+msgid "For the Han Chinese, garrison a Minister inside to increase research speed."
+msgstr "汉朝可将大臣驻扎其中以加快研发速度。"
+
+#: gui/reference/tips/texts/fortress.txt:1
+msgid "FORTRESS"
+msgstr "堡垒"
+
+#: gui/reference/tips/texts/fortress.txt:2
+msgid "The game's strongest standard building."
+msgstr "游戏中最坚固的标准建筑。"
+
+#: gui/reference/tips/texts/fortress.txt:3
+msgid "Train Champions here for most factions."
+msgstr "大多数派系在此训练冠勇单位。"
+
+#: gui/reference/tips/texts/fortress.txt:4
+msgid "Gives a population boost and fires several arrows per volley."
+msgstr "提供人口上限加成，并可一次齐射多支箭矢。"
+
+#: gui/reference/tips/texts/fortress.txt:5
+msgid "Garrison soldiers inside to add more firepower to its defense."
+msgstr "士兵驻军以增强防御火力。"
+
+#: gui/reference/tips/texts/fortress.txt:6
+msgid "May be used defensively and offensively."
+msgstr "既可用于防御，也可用于进攻。"
+
+#: gui/reference/tips/texts/gathering.txt:1
+msgid "RESOURCE GATHERING"
+msgstr "采集资源"
+
+#: gui/reference/tips/texts/gathering.txt:2
+msgid "Citizens can gather, but are best at building. Slaves are good gatherers, but cannot build anything."
+msgstr "居民擅长建造并能采集；奴隶采集效率极高，但无法建造任何建筑。"
+
+#: gui/reference/tips/texts/gathering.txt:3
+msgid "Foraging from berry bushes is the fastest way to gather food, while farming is the slowest. Food is required for most units."
+msgstr "从浆果丛采摘是最快的食物获取方式，而耕作最慢。大多数单位都需要消耗食物。"
+
+#: gui/reference/tips/texts/gathering.txt:4
+msgid "Wood can be lumbered from trees or forest groves and is used for basic structures and training soldiers."
+msgstr "从树木或森林砍伐木材，用于建造基础建筑和训练士兵。"
+
+#: gui/reference/tips/texts/gathering.txt:5
+msgid "Mine stone from rock quarries to build military and defensive structures."
+msgstr "从采石场开采石料，用于建造军事和防御建筑。"
+
+#: gui/reference/tips/texts/gathering.txt:6
+msgid "Mine metal from metal mines to research technologies and train sword-wielding soldiers."
+msgstr "从金属矿开采金属，用于研发科技和训练持剑士兵。"
+
+#: gui/reference/tips/texts/heroes.txt:1
+msgid "HEROES"
+msgstr "英雄单位"
+
+#: gui/reference/tips/texts/heroes.txt:2
+msgid "Historical characters, like Leonidas, Scipio, Hannibal, Liu Bang, Pericles, Xerxes, and Boudicca, to name a few."
+msgstr "历史名将，如列奥尼达、西庇阿、汉尼拔、刘邦、伯里克利、薛西斯和布狄卡等。"
+
+#: gui/reference/tips/texts/heroes.txt:3
+msgid "Choose your hero at the start of a match. They will lead your civilization to greatness!"
+msgstr "在对局开始时选择你的英雄，他们将引领你的文明走向辉煌！"
+
+#: gui/reference/tips/texts/heroes.txt:4
+msgid "Very strong attack and health. Can 'Upgrade' in City Phase to a mount (horse, elephant, chariot)."
+msgstr "拥有极高的攻击力和生命值。可在城市阶段“升级”为骑乘状态（战马、战象或战车）。"
+
+#: gui/reference/tips/texts/heroes.txt:5
+msgid "Have historically-inspired auras which boost the stats and abilities of other units."
+msgstr "拥有受历史启发的光环，可提升其他单位的属性与能力。"
+
+#: gui/reference/tips/texts/hoplites.txt:1
+msgid "HOPLITE-STYLE INFANTRY"
+msgstr "重装方阵步兵"
+
+#: gui/reference/tips/texts/hoplites.txt:2
+msgid "Armored Infantry adopted by many factions in the game."
+msgstr "游戏中多个派系采用的重甲步兵。"
+
+#: gui/reference/tips/texts/hoplites.txt:3
+msgid "They carry the large concave round shield, called “aspis” in Greek."
+msgstr "他们手持大型凹面圆盾，希腊语称为“aspis”。"
+
+#: gui/reference/tips/texts/hoplites.txt:4
+msgid "More heavily armored than other Spear Infantry."
+msgstr "比其他矛兵护甲更厚重。"
+
+#: gui/reference/tips/texts/hoplites.txt:5
+msgid "Their “Shield Wall” aura gives an armor boost to other nearby Hoplites."
+msgstr "其“盾墙”光环可为附近其他重装步兵提供护甲加成。"
+
+#: gui/reference/tips/texts/merc_camps.txt:1
+msgid "MERCENARY CAMPS"
+msgstr "雇佣兵营地"
+
+#: gui/reference/tips/texts/merc_camps.txt:2
+msgid "Capture Mercenary Camps with infantry and cavalry."
+msgstr "使用步兵和骑兵占领雇佣兵营地。"
+
+#: gui/reference/tips/texts/merc_camps.txt:3
+msgid "Train up to 30 mercenaries, who cost coin and 0 population."
+msgstr "可训练最多 30 名雇佣兵，消耗钱币且不占人口。"
+
+#: gui/reference/tips/texts/merc_camps.txt:4
+msgid "Train another 10 mercenaries for every additional camp under your control."
+msgstr "每多控制一座营地，可额外训练 10 名雇佣兵。"
+
+#: gui/reference/tips/texts/merc_camps.txt:5
+msgid "Indestructible, so are a constant map feature and can be captured by the enemy."
+msgstr "无法被摧毁，因此是地图上的常驻据点，且可被敌方夺取。"
+
+#: gui/reference/tips/texts/meroe_pyramids.txt:1
+msgid "PYRAMIDS OF MEROË"
+msgstr "麦罗埃金字塔"
+
+#: gui/reference/tips/texts/meroe_pyramids.txt:2
+msgid "These are special buildings only available to the Kushite faction."
+msgstr "这是仅库施派系可用的特殊建筑。"
+
+#: gui/reference/tips/texts/meroe_pyramids.txt:3
+msgid "Build 2 Small Pyramids to reach Town Phase."
+msgstr "建造 2 座小型金字塔即可进入城镇阶段。"
+
+#: gui/reference/tips/texts/meroe_pyramids.txt:4
+msgid "Build 2 Large Pyramids to reach City Phase."
+msgstr "建造 2 座大型金字塔即可进入城市阶段。"
+
+#: gui/reference/tips/texts/meroe_pyramids.txt:5
+msgid "Territory borders for Civic Centers expand for each pyramid built."
+msgstr "每建造一座金字塔，市政中心的领土边界都会扩大。"
+
+#: gui/reference/tips/texts/meroe_pyramids.txt:6
+msgid "Continue to build the maximum number of pyramids to grab as much land as possible."
+msgstr "继续建造至金字塔上限，以圈占尽可能多的土地。"
+
+#: gui/reference/tips/texts/olympic_champions.txt:1
+msgid "OLYMPIC CHAMPIONS"
+msgstr "奥林匹克冠勇"
+
+#: gui/reference/tips/texts/olympic_champions.txt:2
+msgid "For the Spartans, an upgrade for their Spartiate infantry champions."
+msgstr "斯巴达人专属，为其斯巴达冠勇步兵提供的升级。"
+
+#: gui/reference/tips/texts/olympic_champions.txt:3
+msgid "Can only promote 2 Spartiates to this status."
+msgstr "最多只能将 2 名斯巴达精锐晋升为此头衔。"
+
+#: gui/reference/tips/texts/olympic_champions.txt:4
+msgid "Increase health of the selected soldiers to 500 hitpoints."
+msgstr "将选中士兵的生命值提升至 500 点。"
+
+#: gui/reference/tips/texts/outposts.txt:1
+msgid "OUTPOSTS"
+msgstr "瞭望塔"
+
+#: gui/reference/tips/texts/outposts.txt:2
+msgid "Build with a Scout Cavalry in neutral territory for a large vision range."
+msgstr "由侦察骑兵在中立领土建造，提供广阔的视野范围。"
+
+#: gui/reference/tips/texts/outposts.txt:3
+msgid "Cheap, at 80 Wood."
+msgstr "造价低廉，仅需 80 木材。"
+
+#: gui/reference/tips/texts/outposts.txt:4
+msgid "They construct quickly, but are weak."
+msgstr "建造迅速，但比较脆弱。"
+
+#: gui/reference/tips/texts/outposts.txt:5
+msgid "Lose loyalty while in neutral territory, but are recapturable."
+msgstr "在中立领土内会逐渐流失忠诚度，但可以被重新占领。"
+
+#: gui/reference/tips/texts/outposts.txt:6
+msgid "Upgrade to 'Stone Outpost' for 50 stone in Town Phase, which adds health and removes territory decay."
+msgstr "城镇阶段可花费 50 石料升级为“石制瞭望塔”，增加生命值并消除领土忠诚度衰减。"
+
+#: gui/reference/tips/texts/palisades.txt:1
+msgid "PALISADE WALLS"
+msgstr "木墙"
+
+#: gui/reference/tips/texts/palisades.txt:2
+msgid "A wooden wall available to most factions in the Village Phase."
+msgstr "大多数派系在乡村阶段可建造的木墙。"
+
+#: gui/reference/tips/texts/palisades.txt:3
+msgid "Cheap and quick to build, but much weaker than the Stone Walls available later."
+msgstr "造价低廉且建造迅速，但远不如之后解锁的石墙坚固。"
+
+#: gui/reference/tips/texts/persian_architecture.txt:1
+msgid "HALL OF ONE HUNDRED COLUMNS"
+msgstr "百柱厅"
+
+#: gui/reference/tips/texts/persian_architecture.txt:2
+msgid "An Empire Phase technology for the Achaemenid Persians."
+msgstr "阿契美尼德波斯人的帝国阶段科技。"
+
+#: gui/reference/tips/texts/persian_architecture.txt:3
+msgid "Research at the Tachara “Winter Palace.”"
+msgstr "在塔查拉“冬宫”中研发。"
+
+#: gui/reference/tips/texts/persian_architecture.txt:4
+msgid "Requires “Monumental Architecture.”"
+msgstr "需要前置科技“纪念性建筑”。"
+
+#: gui/reference/tips/texts/persian_architecture.txt:5
+msgid "Structures +10% health. The “Tachara” Palace and “Apadana” Wonder +50% additional health."
+msgstr "所有建筑生命值 +10%，“塔查拉”宫殿与“阿帕达纳”奇观额外 +50% 生命值。"
+
+#: gui/reference/tips/texts/phalanx.txt:1
+msgid "PHALANX FORMATION"
+msgstr "方阵阵型"
+
+#: gui/reference/tips/texts/phalanx.txt:2
+msgid "A strong tight formation for Greek \"hoplite\" style spear infantry."
+msgstr "适用于希腊“重装步兵”式矛兵的强力密集阵型。"
+
+#: gui/reference/tips/texts/phalanx.txt:3
+msgid "This formation helps the hoplites take advantage of their “Shield Wall” feature."
+msgstr "该阵型有助于重装步兵充分发挥其“盾墙”特性。"
+
+#: gui/reference/tips/texts/phalanx.txt:4
+msgid "“Shield Wall” aura: Hoplite infantry give other Hoplite infantry +2 hack, +2 pierce, and +2 crush resistance within range of each other. This does not stack or multiply."
+msgstr "“盾墙”光环：重装步兵为其范围内的其他重装步兵提供 +2 劈砍、+2 穿刺和 +2 碾压护甲。此效果不叠加或倍增。"
+
+#: gui/reference/tips/texts/pikemen.txt:1
+msgid "PIKE INFANTRY"
+msgstr "长枪步兵"
+
+#: gui/reference/tips/texts/pikemen.txt:2
+msgid "Heavily armored and slow. Low attack."
+msgstr "护甲厚重但移动缓慢，攻击力较低。"
+
+#: gui/reference/tips/texts/pikemen.txt:3
+msgid "Available by default to Epirotes, Macedonians, Seleucids, Kushites, and Ptolemies. Unlocked for the Spartans if the Hero Cleomenes III is chosen by the player."
+msgstr "伊庇鲁斯人、马其顿人、塞琉古人、库施人和托勒密人默认可用；斯巴达人若选择英雄克莱奥梅尼三世也可解锁。"
+
+#: gui/reference/tips/texts/pikemen.txt:4
+msgid "Use against cavalry for a 2x attack bonus or against other melee infantry to pin them in place."
+msgstr "用于对抗骑兵可获得 2 倍攻击加成，或用于牵制其他近战步兵。"
+
+#: gui/reference/tips/texts/pikemen.txt:5
+msgid "\"Massed Pikes\" aura: A small but stackable (the more pikes nearby, the greater the affect) attack boost to other nearby pike infantry plus a small non-stackable boost in armor."
+msgstr "“密集长枪”光环：为附近其他长枪步兵提供小幅但可叠加（周围长枪兵越多效果越强）的攻击加成，以及小幅不可叠加的护甲加成。"
+
+#: gui/reference/tips/texts/roman_siege_walls.txt:1
+msgid "ROMAN SIEGE WALLS"
+msgstr "罗马围城壁垒"
+
+#: gui/reference/tips/texts/roman_siege_walls.txt:2
+msgid "Roman civilizations have access to these wooden walls in the City Phase."
+msgstr "罗马文明在城市阶段可用的木制围城墙。"
+
+#: gui/reference/tips/texts/roman_siege_walls.txt:3
+msgid "Build in both neutral and enemy territory."
+msgstr "可在中立和敌方领土内建造。"
+
+#: gui/reference/tips/texts/roman_siege_walls.txt:4
+msgid "Use to choke off the enemy supply lines or to divide an enemy city from its allies."
+msgstr "用于切断敌方补给线或将敌方城市与其盟友隔开。"
+
+#: gui/reference/tips/texts/ruins.txt:1
+msgid "RUINS"
+msgstr "废墟"
+
+#: gui/reference/tips/texts/ruins.txt:2
+msgid "Map objects worth resources."
+msgstr "蕴含资源的地图目标。"
+
+#: gui/reference/tips/texts/ruins.txt:3
+msgid "Gatherers can gather from Ruins twice as fast as from a raw source such as rock or metal ore."
+msgstr "采集者从废墟采集资源的速度是从石矿或金属矿等原始矿脉采集的两倍。"
+
+#: gui/reference/tips/texts/ruins.txt:4
+msgid "These can boost your economy in the crucial opening minutes of a match."
+msgstr "这能在对局关键的开局几分钟内大幅提升你的经济。"
+
+#: gui/reference/tips/texts/shipyard.txt:1
+msgid "SHIPYARD"
+msgstr "造船厂"
+
+#: gui/reference/tips/texts/shipyard.txt:2
+msgid "Buildable in neutral and allied territory and constructs Warships."
+msgstr "可在中立和盟友领土建造，用于建造战舰。"
+
+#: gui/reference/tips/texts/shipyard.txt:3
+msgid "Available to most civilizations except Britons, Gauls, Iberians, Nomads, Mesoamericans, and Yamatai."
+msgstr "除不列颠人、高卢人、伊比利亚人、游牧民、中美洲文明和邪马台人外，大多数文明均可建造。"
+
+#: gui/reference/tips/texts/shipyard.txt:4
+msgid "Like most military structures, it cannot be captured and must be destroyed."
+msgstr "与大多数军事建筑一样，无法被占领，必须摧毁。"
+
+#: gui/reference/tips/texts/shrine.txt:1
+msgid "SHRINES"
+msgstr "圣祠"
+
+#: gui/reference/tips/texts/shrine.txt:2
+msgid "Capture to train Elite Healers and Priests."
+msgstr "占领后可训练精锐医师和祭司。"
+
+#: gui/reference/tips/texts/shrine.txt:3
+msgid "Improve the loyalty of your Buildings by +10% with the \"Culture\" bonus for each Shrine captured."
+msgstr "每占领一座圣祠，通过“文化”加成使你建筑的忠诚度提高 +10%。"
+
+#: gui/reference/tips/texts/shrine.txt:4
+msgid "Some Shrines come with a special technology (e.g.,\"Oracle of Delphi\" for Greek Shrines), while others can train a special hero, such as Hippocrates."
+msgstr "部分圣祠附带特殊科技（如希腊圣祠的“德尔菲神谕”），另一些则可训练特殊英雄（如希波克拉底）。"
+
+#: gui/reference/tips/texts/siege_ship.txt:1
+msgid "SIEGE WARSHIP"
+msgstr "攻城船"
+
+#: gui/reference/tips/texts/siege_ship.txt:2
+msgid "The heaviest standard warship. Available to: Carthaginians, Han Chinese, Macedonians, Ptolemies, Republican Romans, Seleucids, and Syracusans."
+msgstr "最重型的标准战舰。可用派系：迦太基、汉朝、马其顿、托勒密、共和罗马、塞琉古和叙拉古。"
+
+#: gui/reference/tips/texts/siege_ship.txt:3
+msgid "Strong crush damage and long range make them good against Arrow Ships and Buildings near the shore."
+msgstr "强大的攻城伤害和远射程使其非常适合对抗射箭战舰和近岸建筑。"
+
+#: gui/reference/tips/texts/siege_ship.txt:4
+msgid "Countered by melee ships, such as Ramming Ships and Fire Ships, and other Siege Ships."
+msgstr "受制于近战船只的克制，如冲撞船和火攻船等冲击船。"
+
+#: gui/reference/tips/texts/siege_workshop.txt:1
+msgid "SIEGE ARSENAL"
+msgstr "攻城器械厂"
+
+#: gui/reference/tips/texts/siege_workshop.txt:2
+msgid "Build these to construct Siege Weapons and research their improvements."
+msgstr "建造此建筑以制造攻城武器并研发相关强化科技。"
+
+#: gui/reference/tips/texts/siege_workshop.txt:3
+msgid "These types of Siege Weapons can be constructed here: Battering Ram, Bolt Shooter and Fire Raiser."
+msgstr "可在此制造的攻城武器类型有：攻城车、车弩和喷火攻城器。"
+
+#: gui/reference/tips/texts/siege_workshop.txt:4
+msgid "Building an Arsenal also unlocks the ability for soldiers to build Catapults and Siege Towers for some factions."
+msgstr "建造攻城器械厂还会为部分派系的士兵解锁在野外建造投石车和攻城塔的能力。"
+
+#: gui/reference/tips/texts/siege_workshop.txt:5
+msgid "Not every faction will have access to every type of Siege Weapon. They are faction-specific."
+msgstr "并非所有派系都能制造全部类型的攻城武器，它们取决于派系。"
+
+#: gui/reference/tips/texts/spearmen.txt:1
+msgid "SPEAR INFANTRY"
+msgstr "长矛步兵"
+
+#: gui/reference/tips/texts/spearmen.txt:2
+msgid "The basic melee infantry for most factions in the game."
+msgstr "游戏中大多数派系的基础近战步兵。"
+
+#: gui/reference/tips/texts/spearmen.txt:3
+msgid "Use against cavalry for a 1.5x attack bonus."
+msgstr "用于对抗骑兵可获得 1.5 倍攻击加成。"
+
+#: gui/reference/tips/texts/spearmen.txt:4
+msgid "Decent hack attack and a good charge bonus make them good front line troops."
+msgstr "不错的劈砍攻击力和良好的冲锋加成使其成为优秀的前线部队。"
+
+#: gui/reference/tips/texts/spearmen.txt:5
+msgid "They are countered by ranged units and sword infantry, so support your spear infantry with slingers or cavalry."
+msgstr "他们被远程单位和剑士步兵克制，因此请用投石兵或骑兵支援你的长矛步兵。"
+
+#: gui/reference/tips/texts/stoa.txt:1
+msgid "STOA"
+msgstr "柱廊"
+
+#: gui/reference/tips/texts/stoa.txt:2
+msgid "A special structure for most Greek civilizations: Athenians, Epirotes, Macedonians, Spartans, Syracusans, and Thebans."
+msgstr "大多数希腊文明的特殊建筑：雅典、伊庇鲁斯、马其顿、斯巴达、叙拉古和底比斯。"
+
+#: gui/reference/tips/texts/stoa.txt:3
+msgid "“Greek Architecture” aura:  All Structures +20% health."
+msgstr "“希腊建筑”光环：所有建筑生命值 +20%。"
+
+#: gui/reference/tips/texts/stoa.txt:4
+msgid "Athenians receive a free one at the start of a skirmish match as a civilization bonus."
+msgstr "雅典人在遭遇战开局会免费获得一座作为文明加成。"
+
+#: gui/reference/tips/texts/storehouse.txt:1
+msgid "STOREHOUSE"
+msgstr "仓库"
+
+#: gui/reference/tips/texts/storehouse.txt:2
+msgid "A cheap dropsite for non-food resources (wood, stone, metal)."
+msgstr "用于存放非食物资源（木材、石料、金属）的廉价存放点。"
+
+#: gui/reference/tips/texts/storehouse.txt:3
+msgid "Research technologies to improve the resource gathering capabilities of your citizens."
+msgstr "研发科技以提升居民的资源采集能力。"
+
+#: gui/reference/tips/texts/storehouse.txt:4
+msgid "Purchase Slaves here, who are excellent resource gatherers."
+msgstr "在此购买奴隶，他们是极其高效的资源采集者。"
+
+#: gui/reference/tips/texts/syntagma.txt:1
+msgid "SYNTAGMA FORMATION"
+msgstr "密阵阵型"
+
+#: gui/reference/tips/texts/syntagma.txt:2
+msgid "A formation for 'pikeman' style infantry."
+msgstr "适用于“长枪兵”类型步兵的阵型。"
+
+#: gui/reference/tips/texts/syntagma.txt:3
+msgid "Formation is slow and cumbersome."
+msgstr "该阵型移动缓慢且略显笨重。"
+
+#: gui/reference/tips/texts/syntagma.txt:4
+msgid "Nearly invulnerable from the front."
+msgstr "正面几乎坚不可摧。"
+
+#: gui/reference/tips/texts/syntagma.txt:5
+msgid "Vulnerable to attacks from the rear."
+msgstr "容易受到来自后方的攻击。"
+
+#: gui/reference/tips/texts/temple.txt:1
+msgid "TEMPLES AND HEALING"
+msgstr "神庙与治疗"
+
+#: gui/reference/tips/texts/temple.txt:2
+msgid "Recruit healing Priests at these Town Phase structures."
+msgstr "在这些城镇阶段建筑中招募治疗祭司。"
+
+#: gui/reference/tips/texts/temple.txt:3
+msgid "“Faith Healing” aura: Slowly automatically heal nearby damaged Units en masse over a period of time."
+msgstr "“信仰治疗”光环：随时间推移自动缓慢群体治疗附近受伤的单位。"
+
+#: gui/reference/tips/texts/temple.txt:4
+msgid "“Public Order” aura: Capturable Builds +10% capture points for each Temple or Shrine built or captured."
+msgstr "“公共秩序”光环：每建造或占领一座神庙或圣祠，可占领建筑的占领点数 +10%。"
+
+#: gui/reference/tips/texts/temple.txt:5
+msgid "Also research various healing, religious devotion, and cultural Technologies."
+msgstr "还可研发各种治疗、宗教虔诚与文化科技。"
+
+#: gui/reference/tips/texts/temple.txt:6
+msgid "Garrison damaged Units inside for even quicker healing."
+msgstr "将受伤单位驻扎在内部可获得更快的治疗速度。"
+
+#: gui/reference/tips/texts/temple_of_vesta.txt:1
+msgid "THE TEMPLE OF VESTA"
+msgstr "维斯塔神庙"
+
+#: gui/reference/tips/texts/temple_of_vesta.txt:2
+msgid "Like standard Temples, use this structure to heal nearby units and buildings."
+msgstr "与标准神庙一样，可用于治疗附近的单位和建筑。"
+
+#: gui/reference/tips/texts/temple_of_vesta.txt:3
+msgid "Available for free to the Imperial Romans at the start of a skirmish match and cannot be rebuilt if destroyed."
+msgstr "帝国罗马人在遭遇战开局免费获得一座，若被摧毁则无法重建。"
+
+#: gui/reference/tips/texts/temple_of_vesta.txt:4
+msgid "For the Republican Romans, available in Village Phase and automatically researches the Town Phase technology instantly upon completion. Build Limit: 1."
+msgstr "共和罗马人在乡村阶段即可建造，建成后立即自动研发城镇阶段科技。建造上限：1。"
+
+#: gui/reference/tips/texts/temple_of_vesta.txt:5
+msgid "“Eternal Fire” aura: All nearby Roman buildings +25% loyalty, but requires the “College of Vestal Virgins” technology."
+msgstr "“永恒圣火”光环：附近所有罗马建筑忠诚度 +25%，但需要研发“维斯塔贞女团”科技。"
+
+#: gui/reference/tips/texts/testudo.txt:1
+msgid "TESTUDO FORMATION"
+msgstr "龟甲阵型"
+
+#: gui/reference/tips/texts/testudo.txt:2
+msgid "A melee infantry formation For Roman factions."
+msgstr "罗马派系独有的近战步兵阵型。"
+
+#: gui/reference/tips/texts/testudo.txt:3
+msgid "Walking speed reduced by over half, but crush and pierce armor values doubled."
+msgstr "步行速度降低一半以上，但碾压与穿刺护甲值翻倍。"
+
+#: gui/reference/tips/texts/testudo.txt:4
+msgid "Soldiers within the formation can only respond to direct melee attacks."
+msgstr "处于该阵型中的士兵只能应对直接的近战攻击。"
+
+#: gui/reference/tips/texts/testudo.txt:5
+msgid "Use to safely approach heavily fortified positions under heavy arrow fire."
+msgstr "用于在密集箭雨下安全接近重兵把守的防御阵地。"
+
+#: gui/reference/tips/texts/theater.txt:1
+msgid "THEATER"
+msgstr "剧场"
+
+#: gui/reference/tips/texts/theater.txt:2
+msgid "Special structures for Hellenic (Greek) civilizations."
+msgstr "希腊化文明的特殊建筑。"
+
+#: gui/reference/tips/texts/theater.txt:3
+msgid "You can build only 1, but capture as many as you can for their territory effect."
+msgstr "你只能建造 1 座，但可以尽可能多地占领以获取其领土加成效果。"
+
+#: gui/reference/tips/texts/theater.txt:4
+msgid "“Hellenization” aura: Buildings +20% territory influence for every Theater under the player's control."
+msgstr "“希腊化”光环：玩家每控制一座剧场，建筑的领土影响力 +20%。"
+
+#: gui/reference/tips/texts/trading_post.txt:1
+msgid "TRADING POST"
+msgstr "贸易站"
+
+#: gui/reference/tips/texts/trading_post.txt:2
+msgid "Capture to facilitate easy trade."
+msgstr "占领后可方便地开展贸易。"
+
+#: gui/reference/tips/texts/trading_post.txt:3
+msgid "Train Traders to trade coin between your Market or an allied Market."
+msgstr "训练商人在你的集市或盟友集市之间进行钱币贸易。"
+
+#: gui/reference/tips/texts/trading_post.txt:4
+msgid "Research the \"Slave Trade\" technology to make Slaves train 50% faster."
+msgstr "研发“奴隶贸易”科技可使奴隶训练速度提高 50%。"
+
+#: gui/reference/tips/texts/war_elephants.txt:1
+msgid "WAR ELEPHANTS"
+msgstr "战象"
+
+#: gui/reference/tips/texts/war_elephants.txt:2
+msgid "Powerful combat units available in City Phase to: Carthage, Epirus, Kush, Macedon, Maurya, Persia, Egypt, and Seleucia."
+msgstr "城市阶段可用的强力作战单位，适用派系：迦太基、伊庇鲁斯、库施、马其顿、孔雀、波斯、埃及和塞琉古。"
+
+#: gui/reference/tips/texts/war_elephants.txt:3
+msgid "Train at the Elephant Stable for a significant cost."
+msgstr "在象厩中耗费高昂代价训练。"
+
+#: gui/reference/tips/texts/war_elephants.txt:4
+msgid "Effective against Soldiers on the battlefield, but vulnerable to Javelin Infantry and Sword Infantry to a lesser extent. Flaming Pigs can be used to frighten elephants and reduce their effectiveness."
+msgstr "在战场上对付士兵非常有效，但容易受到标枪步兵以及一定程度上剑士步兵的克制。火猪可用于惊吓战象并削弱其战斗力。"
+
+#: gui/reference/tips/texts/war_elephants.txt:5
+msgid "“Terror” aura: Elephants reduce nearby enemy units' attack rate and movement speeds by −25%."
+msgstr "“惊惧”光环：战象使附近敌方单位的攻击速度和移动速度降低 25%。"
+
+#: gui/reference/tips/texts/whales.txt:1
+msgid "WHALES"
+msgstr "鲸鱼"
+
+#: gui/reference/tips/texts/whales.txt:2
+msgid "Roam around the oceans of the game and flee when attacked."
+msgstr "在海洋里漫游，被攻击时会逃走。"
+
+#: gui/reference/tips/texts/whales.txt:3
+msgid "A rich oceanic food resource, with 5000 Food."
+msgstr "丰富的海洋食物资源，蕴含 5000 食物。"
+
+#: gui/reference/tips/texts/whales.txt:4
+msgid "Gatherable by Fishing Boats after the whale is killed."
+msgstr "击杀鲸鱼后，渔船可从中采集食物。"
+
+#: gui/reference/tips/texts/wonder.txt:1
+msgid "WONDERS AND EMPIRE PHASE (IV)"
+msgstr "奇观与帝国阶段 (IV)"
+
+#: gui/reference/tips/texts/wonder.txt:2
+msgid "Automatically boost your faction up to the Empire Phase (IV) by building a Wonder."
+msgstr "建造奇观后自动将你的派系提升至帝国阶段 (IV)。"
+
+#: gui/reference/tips/texts/wonder.txt:3
+msgid "Cost is 1000 stone, 1000 glory, and 1000 seconds."
+msgstr "造价为 1000 石料、1000 荣耀以及 1000 秒建造时间。"
+
+#: gui/reference/tips/texts/wonder.txt:4
+msgid "Unlocks strong technologies, special features, and special units for many factions."
+msgstr "为许多派系解锁强力科技、特殊机制和特殊单位。"
+
+#: gui/reference/tips/texts/wonder.txt:5
+msgid "“A Wonder for the Ages” aura: Population cap +10% to maximum as long as the Wonder exists, and for every Wonder under the player's control."
+msgstr "“千古奇观”光环：只要奇观存在，以及玩家每控制一座奇观，人口上限最高可额外 +10%。"
+
+#: gui/reference/tips/texts/wonders_of_the_world.txt:1
+msgid "WONDERS OF THE WORLD"
+msgstr "世界奇观"
+
+#: gui/reference/tips/texts/wonders_of_the_world.txt:2
+msgid "Some maps have freestanding and unclaimed Wonders, which can be captured and held to win a Wonder victory."
+msgstr "部分地图上存在无主的独立奇观，占领并守住它们可赢得奇观胜利。"
+
+#: gui/reference/tips/texts/wonders_of_the_world.txt:3
+msgid "These Wonders are indestructible, so can be captured over and over again."
+msgstr "这些奇观无法被摧毁，因此可以被反复争夺占领。"
+
+#: gui/reference/tips/texts/wonders_of_the_world.txt:4
+msgid "Since they are Wonders, they can trigger the Empire phase for the owner, but do not prevent the owner from building their faction's own Wonder."
+msgstr "由于它们属于奇观，同样能为占领者触发帝国阶段，且不妨碍占领者建造本派系自己的奇观。"
+
+#: gui/reference/tips/texts/wonders_of_the_world.txt:5
+msgid "Some Wonders represented: Athena Parthenos, The Colossus of Rhodes, The Lighthouse of Alexandria, Stonehenge, and The Uffington White Horse."
+msgstr "代表性奇观包括：雅典娜·帕提农神像、罗德岛太阳神巨像、亚历山大灯塔、巨石阵以及阿芬顿白马。"

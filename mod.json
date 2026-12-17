@@ -1,0 +1,16 @@
+{
+	"name": "delenda_est_zh",
+	"version": "0.28.0",
+	"label": "Delenda Est 简体中文汉化 (Chinese Localization)",
+	"url": "https://github.com/pppopipupu/delenda_est_zh",
+	"description": "Delenda Est 简体中文汉化 — Simplified Chinese (zh) localization add-on for 0 A.D. Delenda Est Release 28 (0.28.0).",
+	"dependencies": [
+		"0ad=0.28.0",
+		"0ad_delenda_est_r28=0.28.0"
+	],
+	"type": [
+		"Localization",
+		"Translation"
+	],
+	"ignoreInCompatibilityChecks": false
+}

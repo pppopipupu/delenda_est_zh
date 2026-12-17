@@ -1,0 +1,311 @@
+# Simplified Chinese (zh) override translations for 0 A.D. Delenda Est.
+# Sorted after zh.public-*.po so Delenda Est improved/fixed translations take effect.
+msgid ""
+msgstr ""
+"Project-Id-Version: Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-17 16:55+0800\n"
+"PO-Revision-Date: 2026-12-17 16:55+0800\n"
+"Last-Translator: delenda_est_zh\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Source: zh.delenda_est-gui-gamesetup.po
+msgid "Player Name"
+msgstr "玩家名称"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid ""
+"This is the origin trade market.\n"
+"Right-click to cancel trade route."
+msgstr ""
+"这是出发贸易集市。\n"
+"右键单击以取消贸易路线。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Origin trade market."
+msgstr "出发贸易集市。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Destination trade market."
+msgstr "目的贸易集市。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Right-click to set as origin trade market"
+msgstr "右键单击设置为出发贸易集市"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "This market is too close to the origin market."
+msgstr "此集市距离出发集市太近。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Right-click to set as destination trade market."
+msgstr "右键单击设置为目的贸易集市"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Current turrets: %(occupied)s/%(capacity)s"
+msgstr "当前塔楼驻军：%(occupied)s/%(capacity)s"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Current garrison: %(garrisoned)s/%(capacity)s"
+msgstr "当前驻军：%(garrisoned)s/%(capacity)s"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Right-click to establish a default route for new traders."
+msgstr "右键单击为新贸易商人设定默认路线。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Use %(hotkey)s to avoid the confirmation dialog."
+msgstr "使用 %(hotkey)s 可跳过确认对话框。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Send the selected units on attack move to the specified location after dropping resources."
+msgstr "交回资源后，命令所选单位攻击移动至指定位置。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Order the selected units to occupy a turret point."
+msgstr "命令所选单位进驻防御塔位。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Order the selected units to repair a structure, ship, or siege engine."
+msgstr "命令所选单位修复建筑、船只或攻城器械。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Order the selected units to guard a structure or unit."
+msgstr "命令所选单位护卫指定建筑或单位。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "Allies are allowed to use this dropsite."
+msgstr "允许盟友使用此资源点。"
+
+# Source: zh.delenda_est-gui-ingame.po
+msgid "The entity has to be killed before it can be gathered from"
+msgstr "必须先击杀该目标才能从中采集资源。"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "Maps that are brand new in this release of the game."
+msgstr "本版本全新推出的地图。"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "Maps that come with scripted events and potentially spawn enemy units."
+msgstr "包含脚本事件并可能生成敌方单位的地图。"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "These maps are not playable but for demonstration purposes only."
+msgstr "这些地图不可游玩，仅作演示用途。"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "ARROW SHIPS"
+msgstr "射箭战舰"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "Countered by Siege Ships and other Arrow Ships."
+msgstr "被攻城战舰和其他射箭战舰克制。"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "WAR DOG"
+msgstr "战犬"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "Has low health, but is fast and will fearlessly attack enemies."
+msgstr "生命值较低，但移动迅速且会无畏地攻击敌人。"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "CARTHAGINIAN SACRED BAND"
+msgstr "迦太基圣团"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "CAVALRY STABLE"
+msgstr "骑兵马厩"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "FORGE"
+msgstr "锻造工坊"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "PALISADE WALLS"
+msgstr "木墙"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "SHRINES"
+msgstr "圣祠"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "THEATER"
+msgstr "剧场"
+
+# Source: zh.delenda_est-gui-other.po
+msgid "Gatherable by Fishing Boats after the whale is killed."
+msgstr "击杀鲸鱼后，渔船可从中采集食物。"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Player Population"
+msgstr "玩家人口"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Player Population Cap"
+msgstr "玩家人口上限"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Locked population cap for all players."
+msgstr "所有玩家共享固定的锁定人口上限。"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Choose the player population cap."
+msgstr "选择玩家人口上限。"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Team Population"
+msgstr "队伍人口"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Team Population Cap"
+msgstr "队伍人口上限"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Choose the team population cap."
+msgstr "选择队伍人口上限。"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "World Population Cap"
+msgstr "全局人口上限"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Distributes the total population cap evenly over all living players."
+msgstr "将总人口上限平均分配给所有存活玩家。"
+
+# Source: zh.delenda_est-simulation-other.po
+msgid "Choose the world population cap."
+msgstr "选择全局人口上限。"
+
+# Source: zh.delenda_est-simulation-technologies.po
+msgid "Secret steel working techniques give sword blades distinctive and beautiful markings. Not only that, but the steel's hardness is unparalleled."
+msgstr "秘密的锻造科技让剑锋有着独特而美丽的纹路。不仅如此，这种钢铁的强度是无可比拟的。"
+
+# Source: zh.delenda_est-simulation-technologies.po
+msgid "Naval Ballistae"
+msgstr "海军车弩"
+
+# Source: zh.delenda_est-simulation-technologies.po
+msgid "Naval Oxybeles"
+msgstr "安置车弩"
+
+# Source: zh.delenda_est-simulation-technologies.po
+msgid "Mounting bolt shooters onto ships helped give added firepower."
+msgstr "在船上加装车弩，增加船只火力。"
+
+# Source: zh.delenda_est-simulation-technologies.po
+msgid "Guard units (Champions) are professionals who wield the best weapons and have the best training."
+msgstr "禁卫单位（冠勇）是装备最精良、训练最有素的专业战士。"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Shipyard"
+msgstr "造船厂"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Fuldō"
+msgstr "农田"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Smiþjǭ"
+msgstr "锻造工坊"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Hailagastadiz"
+msgstr "圣地"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Theatron"
+msgstr "剧场"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Wall off your town for a stout defense."
+msgstr "用城墙围起你的城镇，构筑坚固防御。"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Fortress"
+msgstr "堡垒"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Naval Shipyard"
+msgstr "造船厂"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Elephant Stable"
+msgstr "象厩"
+
+# Source: zh.delenda_est-templates-buildings.po
+msgid "Theater"
+msgstr "剧场"
+
+# Source: zh.delenda_est-templates-other.po
+msgid "Ruined House"
+msgstr "废弃住宅"
+
+# Source: zh.delenda_est-templates-other.po
+msgid "Changes in a 5-pop house for civilisations with those houses, is deleted for other civs"
+msgstr "有住宅的文明，住宅容量改为 5 单位，其它文明的则会删除"
+
+# Source: zh.delenda_est-templates-other.po
+msgid "Infantry Spearmen only, requires at least 10."
+msgstr "仅限长矛步兵，至少需要 10 名。"
+
+# Source: zh.delenda_est-templates-other.po
+msgid "Stone Treasure"
+msgstr "石料宝藏"
+
+# Source: zh.delenda_est-templates-other.po
+msgctxt "status effect"
+msgid "This unit causes poison damage."
+msgstr "该单位可造成毒素伤害。"
+
+# Source: zh.delenda_est-templates-other.po
+msgctxt "status effect"
+msgid "This unit is poisoned."
+msgstr "该单位已中毒。"
+
+# Source: zh.delenda_est-templates-units.po
+msgctxt "Name of an attack, usually the weapon."
+msgid "Pike"
+msgstr "长枪"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "Warship"
+msgstr "战舰"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "Arrow Ship"
+msgstr "射箭战舰"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "ArrowShip"
+msgstr "射箭战舰"
+
+# Source: zh.delenda_est-templates-units.po
+msgctxt "Name of an attack, usually the weapon."
+msgid "Naval Ram"
+msgstr "海军撞角"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "StoneThrower"
+msgstr "炮石"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "Fire Raiser"
+msgstr "喷火攻城器"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "Ballista"
+msgstr "扭力车弩"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "Odrysian Skirmish Cavalry"
+msgstr "奥德里西亚散兵骑兵"
+
+# Source: zh.delenda_est-templates-units.po
+msgid "Priest"
+msgstr "祭司"
+

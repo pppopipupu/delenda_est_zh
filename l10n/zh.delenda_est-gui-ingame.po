@@ -1,0 +1,187 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-gui-ingame).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 18:15+0000\n"
+"PO-Revision-Date: 2026-12-16 18:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: gui/session/unit_actions.js:624
+msgid ""
+"This is the origin trade market.\n"
+"Right-click to cancel trade route."
+msgstr ""
+"这是出发贸易集市。\n"
+"右键单击以取消贸易路线。"
+
+#: gui/session/unit_actions.js:683
+msgid "Origin trade market."
+msgstr "出发贸易集市。"
+
+#: gui/session/unit_actions.js:685 gui/session/unit_actions.js:694
+#: gui/session/unit_actions.js:712 gui/session/unit_actions.js:1268
+#, javascript-format
+msgid "Gain: %(gain)s"
+msgstr "获得：%(gain)s"
+
+#: gui/session/unit_actions.js:693
+msgid "Destination trade market."
+msgstr "目的贸易集市。"
+
+#: gui/session/unit_actions.js:700
+msgid "Right-click to set as origin trade market"
+msgstr "右键单击设置为出发贸易集市"
+
+#: gui/session/unit_actions.js:707 gui/session/unit_actions.js:1274
+msgid "This market is too close to the origin market."
+msgstr "此集市距离出发集市太近。"
+
+#: gui/session/unit_actions.js:711
+msgid "Right-click to set as destination trade market."
+msgstr "右键单击设置为目的贸易集市"
+
+#: gui/session/unit_actions.js:778 gui/session/unit_actions.js:1206
+#, javascript-format
+msgid "Current turrets: %(occupied)s/%(capacity)s"
+msgstr "当前塔楼驻军：%(occupied)s/%(capacity)s"
+
+#: gui/session/unit_actions.js:844 gui/session/unit_actions.js:1189
+#, javascript-format
+msgid "Current garrison: %(garrisoned)s/%(capacity)s"
+msgstr "当前驻军：%(garrisoned)s/%(capacity)s"
+
+#: gui/session/unit_actions.js:1265
+msgid "Right-click to establish a default route for new traders."
+msgstr "右键单击为新贸易商人设定默认路线。"
+
+#: gui/session/unit_actions.js:1269
+#, javascript-format
+msgid "Expected gain: %(gain)s"
+msgstr "预期收益：%(gain)s"
+
+#: gui/session/unit_actions.js:1403
+msgid "This entity cannot be controlled."
+msgid_plural "These entities cannot be controlled."
+msgstr[0] "它们不可被操控。"
+
+#: gui/session/unit_actions.js:1449
+msgid "Unload All."
+msgstr "全部卸下。"
+
+#: gui/session/unit_actions.js:1484
+msgid "Unload Turrets."
+msgstr "卸下塔楼驻军。"
+
+#: gui/session/unit_actions.js:1504
+msgid "Destroy the selected units or structures."
+msgstr "摧毁选中的单位或建筑。"
+
+#: gui/session/unit_actions.js:1506
+#, javascript-format
+msgid "Use %(hotkey)s to avoid the confirmation dialog."
+msgstr "使用 %(hotkey)s 可跳过确认对话框。"
+
+#: gui/session/unit_actions.js:1556
+msgid "Abort the current order."
+msgstr "中止当前指令。"
+
+#: gui/session/unit_actions.js:1577
+msgid "Send the selected units on attack move to the specified location after dropping resources."
+msgstr "交回资源后，命令所选单位攻击移动至指定位置。"
+
+#: gui/session/unit_actions.js:1599
+msgid "Order the selected units to garrison in a structure or unit."
+msgstr "命令选中的单位驻扎到建筑或单位内。"
+
+#: gui/session/unit_actions.js:1621
+msgid "Order the selected units to occupy a turret point."
+msgstr "命令所选单位进驻防御塔位。"
+
+#: gui/session/unit_actions.js:1643
+msgid "Unload"
+msgstr "卸载"
+
+#: gui/session/unit_actions.js:1663
+msgid "Order the selected units to repair a structure, ship, or siege engine."
+msgstr "命令所选单位修复建筑、船只或攻城器械。"
+
+#: gui/session/unit_actions.js:1684
+msgid "Focus on Rally Point."
+msgstr "聚焦到集结点。"
+
+#: gui/session/unit_actions.js:1721
+msgid "Back to Work"
+msgstr "返回工作"
+
+#: gui/session/unit_actions.js:1742
+msgid "Order the selected units to guard a structure or unit."
+msgstr "命令所选单位护卫指定建筑或单位。"
+
+#: gui/session/unit_actions.js:1762
+msgid "Remove guard"
+msgstr "取消护卫"
+
+#: gui/session/unit_actions.js:1781
+msgid "Barter & Trade"
+msgstr "贸易"
+
+#: gui/session/unit_actions.js:1801
+msgid "Patrol"
+msgstr "巡逻"
+
+#: gui/session/unit_actions.js:1802
+msgid "Attack all encountered enemy units while avoiding structures."
+msgstr "攻击所有遭遇的敌方单位，同时避开建筑。"
+
+#: gui/session/unit_actions.js:1830
+msgid "Press to allow allies to use this dropsite"
+msgstr "点击允许盟友使用此资源点"
+
+#: gui/session/unit_actions.js:1835
+msgid "Press to prevent allies from using this dropsite"
+msgstr "点击禁止盟友使用此资源点"
+
+#: gui/session/unit_actions.js:1870
+msgid "The use of this dropsite is prohibited"
+msgstr "禁止使用此资源点"
+
+#: gui/session/unit_actions.js:1876
+msgid "Allies are allowed to use this dropsite."
+msgstr "允许盟友使用此资源点。"
+
+#: gui/session/unit_actions.js:1877
+msgid "You are allowed to use this dropsite"
+msgstr "允许使用此资源点"
+
+#: gui/session/unit_actions.js:1896
+msgid "Activate auto-queue for selected structures."
+msgstr "为选中的建筑开启自动队列。"
+
+#: gui/session/unit_actions.js:1916
+msgid "Deactivate auto-queue for selected structures."
+msgstr "为选中的建筑关闭自动队列。"
+
+#: gui/session/unit_actions.js:1981
+msgid "The entity has to be killed before it can be gathered from"
+msgstr "必须先击杀该目标才能从中采集资源。"
+
+#: gui/session/unit_actions.js:1984
+msgid "You cannot destroy this entity as you own less than half the capture points"
+msgstr "你无法摧毁该建筑，因为你的占领点数不到一半。"
+
+#: gui/session/unit_actions.js:1987
+msgid "This entity is undeletable"
+msgstr "不可删除该实体。"
+
+#: gui/session/top_panel/BuildLabel.xml:6
+msgid "Delenda Est v0.28.0"
+msgstr "Delenda Est v0.28.0"

@@ -1,0 +1,241 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-simulation-other).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 18:15+0000\n"
+"PO-Revision-Date: 2026-12-16 18:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: simulation/components/ProductionQueue_DE.js:50
+msgid "Could not auto-queue unit, skipping to next item."
+msgstr "无法将单位加入自动队列，已跳过至下一项。"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Gaia"
+msgstr "大自然"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 1"
+msgstr "玩家 1"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 2"
+msgstr "玩家 2"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 3"
+msgstr "玩家 3"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 4"
+msgstr "玩家 4"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 5"
+msgstr "玩家 5"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 6"
+msgstr "玩家 6"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 7"
+msgstr "玩家 7"
+
+#: simulation/data/settings/player_defaults.json
+msgid "Player 8"
+msgstr "玩家 8"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Turtle (0.1×)"
+msgstr "龟速 (0.1×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Slow (0.25×)"
+msgstr "慢速 (0.25×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Leisurely (0.5×)"
+msgstr "悠闲 (0.5×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Relaxed (0.75×)"
+msgstr "轻松 (0.75×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Normal (1×)"
+msgstr "正常 (1×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Pro (1.25×)"
+msgstr "稍快 (1.25×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast (1.5×)"
+msgstr "快速 (1.5×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Very Fast (2×)"
+msgstr "极快 (2×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast Forward -> (5×)"
+msgstr "快进 -> (5×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast Forward ->> (10×)"
+msgstr "快进 ->> (10×)"
+
+#: simulation/data/settings/game_speeds.json
+msgid "Fast Forward ->>> (20×)"
+msgstr "快进 ->>> (20×)"
+
+#: simulation/data/settings/victory_conditions/conquest.json
+msgid "Annihilation"
+msgstr "彻底歼灭"
+
+#: simulation/data/settings/victory_conditions/conquest.json
+msgid "Kill or capture every last enemy unit and building."
+msgstr "消灭或占领所有敌方单位与建筑。"
+
+#: simulation/data/settings/victory_conditions/conquest_civic_centers.json
+msgid "Domination"
+msgstr "霸权统治"
+
+#: simulation/data/settings/victory_conditions/conquest_civic_centers.json
+msgid "Dominate your opponents by destroying or capturing all enemy Civic Centers."
+msgstr "摧毁或占领所有敌方市政中心以压倒对手。"
+
+#: simulation/data/settings/victory_conditions/conquest_structures.json
+msgid "Conquer All Buildings"
+msgstr "征服所有建筑"
+
+#: simulation/data/settings/victory_conditions/conquest_structures.json
+msgid "Claim the right of conquest by destroying or capturing all enemy structures."
+msgstr "摧毁或占领所有敌方建筑以赢得征服之权。"
+
+#: simulation/data/settings/victory_conditions/conquest_units.json
+msgid "Massacre"
+msgstr "屠戮"
+
+#: simulation/data/settings/victory_conditions/conquest_units.json
+msgid "Kill or enslave all enemy units to win."
+msgstr "消灭或奴役所有敌方单位以获胜。"
+
+#: simulation/data/settings/victory_conditions/regicide.json
+msgid "Herocide"
+msgstr "斩首行动"
+
+#: simulation/data/settings/victory_conditions/regicide.json
+msgid "Kill all enemy heroes while keeping yours alive."
+msgstr "消灭所有敌方英雄，同时保护己方英雄存活。"
+
+#: simulation/data/settings/victory_conditions/wonder.json
+msgid "Wonder"
+msgstr "奇观"
+
+#: simulation/data/settings/victory_conditions/wonder.json
+msgid "Be the first to build or capture a Wonder and keep it for a defined amount of time to claim victory."
+msgstr "率先建造或占领一座奇观并守住指定时间以宣告胜利。"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "None (0)"
+msgstr "无 (0)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Very Low (100)"
+msgstr "极低 (100)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Low (300)"
+msgstr "较低 (300)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Default (500)"
+msgstr "默认 (500)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "High (1k)"
+msgstr "高 (1k)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Very High (5k)"
+msgstr "很高 (5k)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Extremely High (10k)"
+msgstr "极高 (10k)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Insanely High (35k)"
+msgstr "超高 (35k)"
+
+#: simulation/data/settings/starting_resources.json
+msgctxt "startingResources"
+msgid "Deathmatch (80k)"
+msgstr "死斗 (80k)"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Player Population"
+msgstr "玩家人口"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Player Population Cap"
+msgstr "玩家人口上限"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Locked population cap for all players."
+msgstr "所有玩家共享固定的锁定人口上限。"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Choose the player population cap."
+msgstr "选择玩家人口上限。"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Team Population"
+msgstr "队伍人口"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Team Population Cap"
+msgstr "队伍人口上限"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Distributes a team's total population cap evenly over all its living members. Enables the setting “Locked teams.”"
+msgstr "将队伍的总人口上限平均分配给所有存活成员。会启用“锁定队伍”设置。"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Choose the team population cap."
+msgstr "选择队伍人口上限。"
+
+#: simulation/data/settings/population_capacities.json
+msgid "World Population"
+msgstr "世界人口"
+
+#: simulation/data/settings/population_capacities.json
+msgid "World Population Cap"
+msgstr "全局人口上限"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Distributes the total population cap evenly over all living players."
+msgstr "将总人口上限平均分配给所有存活玩家。"
+
+#: simulation/data/settings/population_capacities.json
+msgid "Choose the world population cap."
+msgstr "选择全局人口上限。"

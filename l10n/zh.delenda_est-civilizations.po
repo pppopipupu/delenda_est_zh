@@ -1,0 +1,2107 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-civilizations).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 19:12+0000\n"
+"PO-Revision-Date: 2026-12-16 19:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: simulation/data/civs/athen.json simulation/data/civs/syrac.json
+msgid "Silver Owls"
+msgstr "鸮纹银币"
+
+#: simulation/data/civs/athen.json
+msgid "The mines at Laureion in Attica provided Athens with a wealth of silver from which to mint her famous and highly prized coin, The Athenian Owl."
+msgstr "雅典的劳里昂银矿为雅典提供了大量白银，用以铸造其著名且备受珍视的鸮纹银币。"
+
+#: simulation/data/civs/athen.json
+msgid "Metal mining gathering rates increased by +10% for each passing phase."
+msgstr "每进入一个新时代，金属开采速率 +10%。"
+
+#: simulation/data/civs/athen.json simulation/data/civs/epir.json
+#: simulation/data/civs/mace.json simulation/data/civs/spart.json
+#: simulation/data/civs/theb.json
+msgid "Hellenization"
+msgstr "希腊化"
+
+#: simulation/data/civs/athen.json simulation/data/civs/spart.json
+#: simulation/data/civs/theb.json
+msgid "The Greeks were highly successful in Hellenising various foreigners. During the Hellenistic Age, Greek was the lingua franca of the Ancient World, spoken widely from Spain to India."
+msgstr "希腊人在将外邦人希腊化方面极为成功。在希腊化时代，希腊语成为古代世界的通用语，从西班牙到印度广泛通行。"
+
+#: simulation/data/civs/athen.json simulation/data/civs/mace.json
+#: simulation/data/civs/spart.json simulation/data/civs/theb.json
+msgid "Buildings +20% territory influence while the Theatron stands."
+msgstr "只要剧场屹立，建筑的领土影响力 +20%。"
+
+#: simulation/data/civs/athen.json
+msgid "Greek Architecture"
+msgstr "希腊建筑"
+
+#: simulation/data/civs/athen.json
+msgid "The Greeks are famed for their rich architecture and extent buildings."
+msgstr "希腊人以其华美的建筑和现存遗迹闻名于世。"
+
+#: simulation/data/civs/athen.json
+msgid "All Buildings +20% health as long as the Stoa stands."
+msgstr "只要柱廊屹立，所有建筑生命值 +20%。"
+
+#: simulation/data/civs/athen.json simulation/data/civs/spart.json
+msgid "Othismos"
+msgstr "盾推战术"
+
+#: simulation/data/civs/athen.json
+msgid "For centuries, Greek armies were composed of heavily armored citizen-militias arrayed in infantry phalanxes."
+msgstr "数百年来，希腊军队由身披重甲、列成步兵方阵的居民民兵组成。"
+
+#: simulation/data/civs/athen.json
+msgid "Athenians can use the powerful Shield Wall formation."
+msgstr "雅典人可使用强力的盾墙阵型。"
+
+#: simulation/data/civs/athen.json
+msgid "Delian League"
+msgstr "提洛同盟"
+
+#: simulation/data/civs/athen.json
+msgid "The Delian League is the great alliance of Greek states whose purpose is to combat the Persian Empire and free the Greek cities of Asia from the Persian yoke. This alliance grew out of the pan-Hellenic League of the 2nd Persian War and consists of the majority of the Greek cities of the Aegean basin. Most members of the League either provide money or ships, while Athens gives her entire fleet as well as leadership to the project."
+msgstr "提洛同盟是希腊诸城邦为抗击波斯帝国、解放小亚细亚希腊城邦摆脱波斯枷锁而建立的伟大联盟。该同盟源于第二次希波战争中的泛希腊同盟，囊括了爱琴海盆地的大多数希腊城邦。同盟成员大多提供资金或船只，而雅典则贡献出整支舰队并担负起领导重任。"
+
+#: simulation/data/civs/athen.json
+msgid "Allied Warships −20% build time and −10% cost for as long as the Athenian player has a Shipyard."
+msgstr "只要雅典玩家拥有造船厂，盟友战舰的建造时间 −20%、造价 −10%。"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Alcibiades"
+msgstr "亚西比德"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Aristotle"
+msgstr "亚里士多德"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Cimon"
+msgstr "客蒙"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Cleisthenes"
+msgstr "克利斯提尼"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Cleon"
+msgstr "克里昂"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Cleophon"
+msgstr "克里奥丰"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Demosthenes"
+msgstr "狄摩西尼"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Dracon"
+msgstr "德拉古"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Hippias"
+msgstr "希庇亚斯"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Isocrates"
+msgstr "伊索克拉底"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Peisistratos"
+msgstr "庇西特拉图"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Plato"
+msgstr "柏拉图"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Sophocles"
+msgstr "索福克勒斯"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+#: simulation/data/civs/syrac.json
+msgid "Thrasybulus"
+msgstr "色拉西布洛斯"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Thucydides"
+msgstr "修昔底德"
+
+#: simulation/data/civs/athen.json simulation/data/civs/hele.json
+msgid "Xenophon"
+msgstr "色诺芬"
+
+#: simulation/data/civs/brit.json
+msgid "Canine Breeding"
+msgstr "战犬繁育"
+
+#: simulation/data/civs/brit.json
+msgid "The Britons bred dogs for war. Two of these breeds were the Wolfhound and Mastiff."
+msgstr "不列颠人专门培育用于战争的犬只，其中两个品种便是猎狼犬和獒犬。"
+
+#: simulation/data/civs/brit.json
+msgid "Britons can train War Dogs from the Kennel special building. "
+msgstr "不列颠人可在特殊建筑犬舍中训练战犬。"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gala.json
+#: simulation/data/civs/gaul.json
+msgid "Great Harvest"
+msgstr "大丰收"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gala.json
+#: simulation/data/civs/gaul.json
+msgid "Represents Celtic farming methods. "
+msgstr "代表凯尔特人的耕作方法。"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gala.json
+#: simulation/data/civs/gaul.json
+msgid "When building a Rotary Mill, nearby Gatherers +20% farming rate of grain. "
+msgstr "建造旋转磨坊时，附近采集者的谷物耕作速率 +20%。"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gala.json
+#: simulation/data/civs/gaul.json
+msgid "Deas Celtica"
+msgstr "南境凯尔特"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gala.json
+#: simulation/data/civs/gaul.json
+msgid "Celtic religion and druidry inspired their warlike mindset. "
+msgstr "凯尔特宗教与德鲁伊教激发了他们的尚武精神。"
+
+#: simulation/data/civs/brit.json simulation/data/civs/gala.json
+#: simulation/data/civs/gaul.json
+msgid "Druids increase attack rates of soldiers near them slightly."
+msgstr "德鲁伊会略微提升附近士兵的攻击速度。"
+
+#: simulation/data/civs/brit.json
+msgid "Prasutagus"
+msgstr "普拉苏塔古斯"
+
+#: simulation/data/civs/brit.json
+msgid "Venutius"
+msgstr "维鲁提乌斯"
+
+#: simulation/data/civs/brit.json
+msgid "Cogidubnus"
+msgstr "科吉杜努斯"
+
+#: simulation/data/civs/brit.json
+msgid "Commius"
+msgstr "克明乌斯"
+
+#: simulation/data/civs/brit.json
+msgid "Comux"
+msgstr "库克斯"
+
+#: simulation/data/civs/brit.json
+msgid "Adminius"
+msgstr "阿维修斯"
+
+#: simulation/data/civs/brit.json
+msgid "Dubnovellaunus"
+msgstr "杜布诺韦劳努斯"
+
+#: simulation/data/civs/brit.json
+msgid "Vosenius"
+msgstr "沃森纽斯"
+
+#: simulation/data/civs/brit.json
+msgid "Scavo"
+msgstr "斯卡沃"
+
+#: simulation/data/civs/brit.json
+msgid "Lugotorix"
+msgstr "卢戈托里克斯"
+
+#: simulation/data/civs/brit.json
+msgid "Togodumnus"
+msgstr "托戈杜姆努斯"
+
+#: simulation/data/civs/brit.json
+msgid "Calgacus"
+msgstr "卡尔加库斯"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal Barca"
+msgstr "哈斯德鲁巴·巴尔卡"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal Gisco"
+msgstr "哈斯德鲁巴·吉斯科"
+
+#: simulation/data/civs/cart.json
+msgid "Hanno the Elder"
+msgstr "长者汉诺"
+
+#: simulation/data/civs/cart.json
+msgid "Mago Barca"
+msgstr "马戈·巴尔卡"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal the Fair"
+msgstr "公正者 哈斯德鲁巴"
+
+#: simulation/data/civs/cart.json
+msgid "Hanno the Great"
+msgstr "哈诺·马格努斯"
+
+#: simulation/data/civs/cart.json
+msgid "Himilco"
+msgstr "希米尔科"
+
+#: simulation/data/civs/cart.json
+msgid "Hampsicora"
+msgstr "汉普西科拉"
+
+#: simulation/data/civs/cart.json
+msgid "Hannibal Gisco"
+msgstr "汉尼拔·吉斯戈"
+
+#: simulation/data/civs/cart.json
+msgid "Dido"
+msgstr "狄多女王"
+
+#: simulation/data/civs/cart.json
+msgid "Himilco Phameas"
+msgstr "希米尔科·菲米亚斯"
+
+#: simulation/data/civs/cart.json
+msgid "Hasdrubal the Boetharch"
+msgstr "哈斯德鲁巴·博埃萨尔克"
+
+#: simulation/data/civs/cart.json
+msgid "Hamilcar the Magonid"
+msgstr "马戈派的哈米尔卡"
+
+#: simulation/data/civs/cimb.json
+msgid "Seeresses"
+msgstr "女先知"
+
+#: simulation/data/civs/cimb.json
+msgid "Seeresses accompanied the German armies and envisioned prophecies of victory from sacrifices."
+msgstr "女先知随日耳曼军队同行，并通过献祭预言胜利。"
+
+#: simulation/data/civs/cimb.json
+msgid "The Cimbri can access a Champion Healer unit in City Phase."
+msgstr "辛布里人可在城市阶段招募冠勇医师单位。"
+
+#: simulation/data/civs/cimb.json
+msgid "Claodicus"
+msgstr "克劳迪库斯"
+
+#: simulation/data/civs/cimb.json simulation/data/civs/gaul.json
+#: simulation/data/civs/goth.json simulation/data/civs/sueb.json
+msgid "Divico"
+msgstr "迪维科"
+
+#: simulation/data/civs/cimb.json
+msgid "Caesorix"
+msgstr "凯索里克斯"
+
+#: simulation/data/civs/cultures/celtic.json
+msgid "Celtic Tribes"
+msgstr "凯尔特诸部"
+
+#: simulation/data/civs/cultures/celtic.json
+msgid "At its peak (around 200 B.C.), the massive Celtic Empire spanned from Spain to Romania and Northern Italy to Scotland; although it wasn't a true empire because the Celtic people were not united by any form of government, but only in language and various social aspects. Their lack of any cohesion was probably the largest contributing factor to their ultimate submission to Rome by 100 A.D. The other contributing factors were their lack of armor and their inability to counter the mighty legions and siege weapons of Rome."
+msgstr "在全盛时期（约公元前 200 年），庞大的凯尔特文化圈西起西班牙、东至罗马尼亚，北达苏格兰、南抵意大利北部；但它并非真正意义上的帝国，因为凯尔特人并未在任何统一政权下联合，仅在语言与若干社会习俗上相通。缺乏凝聚力或许是他们最终在公元 100 年左右臣服于罗马的最大原因；此外，护甲匮乏以及无力抗衡罗马强大的军团与攻城器械也是重要因素。"
+
+#: simulation/data/civs/cultures/chinese.json
+msgid "The Chinese"
+msgstr "华夏诸夏"
+
+#: simulation/data/civs/cultures/chinese.json
+#: simulation/data/civs/cultures/egyptian.json
+#: simulation/data/civs/cultures/germ.json
+#: simulation/data/civs/cultures/iberian.json
+#: simulation/data/civs/cultures/indian.json
+#: simulation/data/civs/cultures/italian.json
+#: simulation/data/civs/cultures/meso.json
+#: simulation/data/civs/cultures/nomadic.json
+#: simulation/data/civs/cultures/persian.json
+#: simulation/data/civs/cultures/phoenician.json
+#: simulation/data/civs/cultures/roman.json
+#: simulation/data/civs/regions/africa.json
+#: simulation/data/civs/regions/amer_cent.json
+#: simulation/data/civs/regions/asia.json
+#: simulation/data/civs/regions/british_isles.json
+#: simulation/data/civs/regions/china.json
+#: simulation/data/civs/regions/europe.json
+#: simulation/data/civs/regions/greece.json
+#: simulation/data/civs/regions/india.json
+#: simulation/data/civs/regions/italy.json
+#: simulation/data/civs/regions/mediterranean.json
+#: simulation/data/civs/regions/middle_east.json
+#: simulation/data/civs/regions/steppes.json
+msgid "-"
+msgstr "-"
+
+#: simulation/data/civs/cultures/egyptian.json
+msgid "The Egyptians"
+msgstr "埃及人"
+
+#: simulation/data/civs/cultures/germ.json
+msgid "The Germans"
+msgstr "日耳曼人"
+
+#: simulation/data/civs/cultures/greek.json
+msgid "The Hellenes"
+msgstr "希腊人"
+
+#: simulation/data/civs/cultures/greek.json
+msgid "The Hellenes were a people famous today for their architecture, fighting ability, and culture. The Hellenic peoples of the Dorian, Ionian, and Aeolian tribes swept into modern day Greece from 3000 B.C. to around 1100 B.C. in successive waves that eventually supplanted the previously established cultures of Mycenae and Minoan Crete. They were most active during the period of colonization that took place in the 7th and 6th centuries B.C., the Greco-Persian Wars (499-449 B.C.), the Peloponnesian War (431-404 B.C.), and the conquests of Alexander the Great (4th Century B.C.). Their civilization would endure until their final absorption by Rome in 146 B.C."
+msgstr "希腊人以其建筑艺术、军事战力与文化成就闻名于世。多利亚、爱奥尼亚和伊奥利亚诸部落的希腊人于公元前 3000 年至前 1100 年间分批迁入今希腊地区，最终取代了原有的迈锡尼与克里特米诺斯文化。他们在公元前 7 至前 6 世纪的殖民时代、希波战争（公元前 499–449 年）、伯罗奔尼撒战争（公元前 431–404 年）以及亚历山大大帝的东征（公元前 4 世纪）中尤为活跃。其独立文明一直延续至公元前 146 年被罗马吞并。"
+
+#: simulation/data/civs/cultures/iberian.json
+msgid "The Iberians"
+msgstr "伊比利亚人"
+
+#: simulation/data/civs/cultures/indian.json
+msgid "The Mauryan Empire"
+msgstr "孔雀帝国"
+
+#: simulation/data/civs/cultures/italian.json
+msgid "The Italians"
+msgstr "意大利人"
+
+#: simulation/data/civs/cultures/meso.json
+msgid "Mesoamericans"
+msgstr "中美洲文明"
+
+#: simulation/data/civs/cultures/nomadic.json
+msgid "The Nomads"
+msgstr "游牧民族"
+
+#: simulation/data/civs/cultures/persian.json
+msgid "The Persian Empire"
+msgstr "波斯帝国"
+
+#: simulation/data/civs/cultures/phoenician.json
+msgid "The Phoenicians or \"Punics\""
+msgstr "腓尼基人（或称“布匿人”）"
+
+#: simulation/data/civs/cultures/roman.json
+msgid "The Romans"
+msgstr "罗马人"
+
+#: simulation/data/civs/cultures/successor.json
+msgid "The Successors"
+msgstr "继业者王国"
+
+#: simulation/data/civs/cultures/successor.json
+msgid "The Successor kingdoms were carved out from the short-lived Macedonian Empire built by Philip of Macedon and his son, Alexander the Great. The chief three kingdoms were Ptolomaic Egypt, the Seleucid Empire, and the Kingdom of Macedon. Together, they helped propel the Eastern Mediterranean and Middle East into the Hellenistic Age - a time of internecine warfare and technological and cultural advancement."
+msgstr "继业者王国是从腓力二世及其子亚历山大大帝所建立的短命马其顿帝国中分裂出来的。最主要的三大王国为托勒密埃及、塞琉古帝国和马其顿王国。它们共同推动东地中海与中东进入希腊化时代——一个内部连年征战、同时科技与文化蓬勃发展的时代。"
+
+#: simulation/data/civs/epir.json simulation/data/civs/mace.json
+msgid "Syntagma"
+msgstr "长枪横队"
+
+#: simulation/data/civs/epir.json simulation/data/civs/mace.json
+msgid "Based upon the Theban Oblique Order phalanx, the Syntagma was the formation that proved invincible against the armies of Hellas and the East."
+msgstr "脱胎于底比斯斜行方阵，马其顿密阵曾是面对希腊本土与东方诸军时所向披靡的阵型。"
+
+#: simulation/data/civs/epir.json simulation/data/civs/mace.json
+msgid "Infantry pike units can use the slow and powerful Syntagma formation."
+msgstr "长枪步兵单位可使用缓慢但强力的密阵阵型。"
+
+#: simulation/data/civs/epir.json simulation/data/civs/mace.json
+msgid "The Greeks were highly successful in Hellenizing various foreigners. During the Hellenistic Age, Greek was the lingua franca of the Ancient World, spoken widely from Spain to India."
+msgstr "希腊人在将外邦人希腊化方面极为成功。在希腊化时代，希腊语成为古代世界的通用语，从西班牙到印度广泛通行。"
+
+#: simulation/data/civs/epir.json
+msgid "Constructing a Theatron increases the territory expanse of all buildings by +20%."
+msgstr "建造一座剧场可使所有建筑的领土扩展范围 +20%。"
+
+#: simulation/data/civs/epir.json
+msgid "Olympias"
+msgstr "奥林匹亚丝"
+
+#: simulation/data/civs/epir.json
+msgid "Neoptolemos I"
+msgstr "涅俄普托勒摩斯一世"
+
+#: simulation/data/civs/epir.json
+msgid "Aristomachos"
+msgstr "阿里斯托马科斯"
+
+#: simulation/data/civs/epir.json
+msgid "Deidameia II"
+msgstr "德伊达弥亚二世"
+
+#: simulation/data/civs/epir.json
+msgid "Arybbas"
+msgstr "阿里巴斯"
+
+#: simulation/data/civs/epir.json
+msgid "Admetus"
+msgstr "阿德墨托斯"
+
+#: simulation/data/civs/epir.json
+msgid "Kallidike"
+msgstr "卡利迪刻"
+
+#: simulation/data/civs/epir.json
+msgid "Alkemachos"
+msgstr "阿尔克马科斯"
+
+#: simulation/data/civs/epir.json
+msgid "Xenarchos"
+msgstr "色纳科斯"
+
+#: simulation/data/civs/epir.json
+msgid "Boiskos"
+msgstr "博伊斯科斯"
+
+#: simulation/data/civs/epir.json
+msgid "Khaon"
+msgstr "卡翁"
+
+#: simulation/data/civs/gala.json simulation/data/civs/goth.json
+#: simulation/data/civs/sueb.json
+msgid "Acichorius"
+msgstr "阿基科里乌斯"
+
+#: simulation/data/civs/gala.json
+msgid "Amyntas"
+msgstr "阿明塔斯"
+
+#: simulation/data/civs/gala.json
+msgid "Bathanatos"
+msgstr "巴萨纳托斯"
+
+#: simulation/data/civs/gala.json
+msgid "Brogitarius"
+msgstr "布罗吉塔里乌斯"
+
+#: simulation/data/civs/gala.json
+msgid "Castor"
+msgstr "卡斯托耳"
+
+#: simulation/data/civs/gala.json simulation/data/civs/goth.json
+#: simulation/data/civs/sueb.json
+msgid "Cerethrius"
+msgstr "刻瑞特里乌斯"
+
+#: simulation/data/civs/gala.json
+msgid "Combutis"
+msgstr "孔布提斯"
+
+#: simulation/data/civs/gala.json
+msgid "Comontorius"
+msgstr "科蒙托里乌斯"
+
+#: simulation/data/civs/gala.json
+msgid "Leogarios"
+msgstr "莱奥加里奥斯"
+
+#: simulation/data/civs/gala.json
+msgid "Orestorius"
+msgstr "奥雷斯托里乌斯"
+
+#: simulation/data/civs/gaul.json simulation/data/civs/goth.json
+#: simulation/data/civs/sueb.json
+msgid "Ambiorix"
+msgstr "比奥里克斯"
+
+#: simulation/data/civs/gaul.json simulation/data/civs/goth.json
+#: simulation/data/civs/sueb.json
+msgid "Asterix"
+msgstr "阿斯泰利克斯"
+
+#: simulation/data/civs/gaul.json simulation/data/civs/goth.json
+#: simulation/data/civs/sueb.json
+msgid "Liscus"
+msgstr "利斯卡斯"
+
+#: simulation/data/civs/gaul.json
+msgid "Valetiacus"
+msgstr "瓦勒良"
+
+#: simulation/data/civs/gaul.json
+msgid "Viridovix"
+msgstr "维尔多维克斯"
+
+#: simulation/data/civs/gaul.json
+msgid "Cativolcus"
+msgstr "卡蒂沃克斯"
+
+#: simulation/data/civs/gaul.json
+msgid "Cingetorix"
+msgstr "辛杰托里克斯"
+
+#: simulation/data/civs/goth.json simulation/data/civs/sueb.json
+msgid "Ariovistus"
+msgstr "阿里奥维斯图斯"
+
+#: simulation/data/civs/goth.json simulation/data/civs/sueb.json
+msgid "Cassivellaunus"
+msgstr "卡西维拉努斯"
+
+#: simulation/data/civs/goth.json simulation/data/civs/sueb.json
+msgid "Valetiacos"
+msgstr "瓦莱提亚科斯"
+
+#: simulation/data/civs/goth.json simulation/data/civs/sueb.json
+msgid "Bolgios"
+msgstr "博尔吉奥斯"
+
+#: simulation/data/civs/goth.json simulation/data/civs/sueb.json
+msgid "Deiotarus"
+msgstr "德约塔罗斯"
+
+#: simulation/data/civs/han.json
+msgid "Liu Ying"
+msgstr "汉惠帝 刘盈"
+
+#: simulation/data/civs/han.json
+msgid "Liu Gong"
+msgstr "汉少帝 刘恭"
+
+#: simulation/data/civs/han.json
+msgid "Liu Hong"
+msgstr "汉灵帝 刘弘"
+
+#: simulation/data/civs/han.json
+msgid "Liu Heng"
+msgstr "汉文帝 刘恒"
+
+#: simulation/data/civs/han.json
+msgid "Liu Qi"
+msgstr "汉景帝 刘启"
+
+#: simulation/data/civs/han.json
+msgid "Liu Che"
+msgstr "汉武帝 刘彻"
+
+#: simulation/data/civs/han.json
+msgid "Liu Fuling"
+msgstr "汉昭帝 刘弗陵"
+
+#: simulation/data/civs/han.json
+msgid "Liu He"
+msgstr "汉废帝 刘贺"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bingyi"
+msgstr "汉宣帝 刘询"
+
+#: simulation/data/civs/han.json
+msgid "Liu Shi"
+msgstr "汉元帝 刘奭"
+
+#: simulation/data/civs/han.json
+msgid "Liu Ao"
+msgstr "汉成帝 刘骜"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xin"
+msgstr "汉哀帝 刘欣"
+
+#: simulation/data/civs/han.json
+msgid "Liu Kan"
+msgstr "汉平帝 刘衎"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xuan"
+msgstr "更始帝 刘玄"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xiu"
+msgstr "光武帝 刘秀"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhuang"
+msgstr "汉明帝 刘庄"
+
+#: simulation/data/civs/han.json
+msgid "Liu Da"
+msgstr "汉章帝 刘炟"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhao"
+msgstr "汉和帝 刘肇"
+
+#: simulation/data/civs/han.json
+msgid "Liu Long"
+msgstr "汉殇帝 刘隆"
+
+#: simulation/data/civs/han.json
+msgid "Liu Hu"
+msgstr "汉安帝 刘祜"
+
+#: simulation/data/civs/han.json
+msgid "Liu Yi"
+msgstr "前少帝 刘懿"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bao"
+msgstr "汉顺帝 刘保"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bing"
+msgstr "汉冲帝 刘炳"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zuan"
+msgstr "汉质帝 刘缵"
+
+#: simulation/data/civs/han.json
+msgid "Liu Zhi"
+msgstr "汉桓帝 刘志"
+
+#: simulation/data/civs/han.json
+msgid "Liu Bian"
+msgstr "汉怀帝 刘辩"
+
+#: simulation/data/civs/han.json
+msgid "Liu Xie"
+msgstr "汉献帝 刘协"
+
+#: simulation/data/civs/han.json
+msgid "Egg Shen"
+msgstr "艾格·沈"
+
+#: simulation/data/civs/han.json
+msgid "Wang Chi"
+msgstr "王志"
+
+#: simulation/data/civs/han.json
+msgid "Lo Pan"
+msgstr "罗潘"
+
+#: simulation/data/civs/huns.json
+msgid "Balamir"
+msgstr "巴拉米尔"
+
+#: simulation/data/civs/huns.json
+msgid "Ellac"
+msgstr "埃拉克"
+
+#: simulation/data/civs/huns.json
+msgid "Ernak"
+msgstr "埃尔纳克"
+
+#: simulation/data/civs/huns.json
+msgid "Mundzuk"
+msgstr "蒙祖克"
+
+#: simulation/data/civs/huns.json
+msgid "Octar"
+msgstr "奥克塔尔"
+
+#: simulation/data/civs/huns.json
+msgid "Oebarsius"
+msgstr "俄巴尔修斯"
+
+#: simulation/data/civs/huns.json
+msgid "Tuldila"
+msgstr "图尔迪拉"
+
+#: simulation/data/civs/huns.json
+msgid "Uldin"
+msgstr "乌尔丁"
+
+#: simulation/data/civs/iber.json
+msgid "Harritsu Leku"
+msgstr "哈里图·莱库"
+
+#: simulation/data/civs/iber.json
+msgid "With exception to alluvial plains and river valleys, stone is abundant in the Iberian Peninsula and was greatly used in construction of structures of all types."
+msgstr "除冲积平原与河谷外，伊比利亚半岛石材丰富，并大量用于建造所有类型的建筑。"
+
+#: simulation/data/civs/iber.json
+msgid "Iberians start with a powerful prefabricated circuit of stone walls."
+msgstr "伊比利亚人开局即拥有一圈坚固的预设石墙。"
+
+#: simulation/data/civs/iber.json
+msgid "Audax"
+msgstr "奥达克斯"
+
+#: simulation/data/civs/iber.json
+msgid "Calcus"
+msgstr "卡尔库斯"
+
+#: simulation/data/civs/iber.json
+msgid "Ditalcus"
+msgstr "迪塔戈斯"
+
+#: simulation/data/civs/iber.json
+msgid "Minurus"
+msgstr "米努鲁斯"
+
+#: simulation/data/civs/iber.json
+msgid "Olyndicus"
+msgstr "奥林迪库斯"
+
+#: simulation/data/civs/iber.json
+msgid "Orison"
+msgstr "奥里森"
+
+#: simulation/data/civs/iber.json
+msgid "Tanginus"
+msgstr "坦吉努斯"
+
+#: simulation/data/civs/iber.json
+msgid "Tautalus"
+msgstr "坦塔罗斯"
+
+#: simulation/data/civs/imp.json simulation/data/civs/rome.json
+msgid "Testudo Formation"
+msgstr "龟形阵"
+
+#: simulation/data/civs/imp.json simulation/data/civs/rome.json
+msgid "The Romans commonly used the Testudo or 'turtle' formation for defense: Legionaries were formed into hollow squares with twelve men on each side, standing so close together that their shields overlapped like fish scales."
+msgstr "罗马人常用的防御阵型是龟形阵：军团被排列成成中空的正方形，每边有十二个人，彼此紧密相连，他们的盾牌重叠像鱼鳞。"
+
+#: simulation/data/civs/imp.json
+msgid "Roman infantry can form a Testudo."
+msgstr "罗马步兵可结成龟甲阵。"
+
+#: simulation/data/civs/imp.json
+msgid "Centurio"
+msgstr "百夫长"
+
+#: simulation/data/civs/imp.json
+msgid "Roman Legionary Swordsmen gain an extra 4th rank, that of Centurion, with champion-level stats and abilities."
+msgstr "罗马军团剑士可晋升至额外的第 4 阶（百夫长），拥有冠勇级的属性与能力。"
+
+#: simulation/data/civs/imp.json
+msgid "Romanization"
+msgstr "罗马化"
+
+#: simulation/data/civs/imp.json
+msgid "Buildings +20% territory influence for every Amphitheater under the player's control."
+msgstr "玩家每控制一座圆形剧场，建筑的领土影响力 +20%。"
+
+#: simulation/data/civs/imp.json
+msgid "Agrippina"
+msgstr "阿格里皮娜"
+
+#: simulation/data/civs/imp.json
+msgid "Faustina"
+msgstr "法乌斯蒂娜"
+
+#: simulation/data/civs/imp.json
+msgid "Lucilla"
+msgstr "卢西拉"
+
+#: simulation/data/civs/imp.json
+msgid "Tiberius"
+msgstr "提比略"
+
+#: simulation/data/civs/imp.json
+msgid "Claudius"
+msgstr "克劳狄乌斯"
+
+#: simulation/data/civs/imp.json
+msgid "Nero"
+msgstr "尼禄"
+
+#: simulation/data/civs/imp.json
+msgid "Galba"
+msgstr "加尔巴"
+
+#: simulation/data/civs/imp.json
+msgid "Gela"
+msgstr "盖拉"
+
+#: simulation/data/civs/imp.json
+msgid "Vespasian"
+msgstr "韦帕芗"
+
+#: simulation/data/civs/imp.json
+msgid "Domitian"
+msgstr "图密善"
+
+#: simulation/data/civs/imp.json
+msgid "Hadrian"
+msgstr "哈德良"
+
+#: simulation/data/civs/imp.json
+msgid "Commodus"
+msgstr "康茂德"
+
+#: simulation/data/civs/imp.json
+msgid "Decimus Meridias Maximus"
+msgstr "德西姆斯·梅里迪乌斯·马克西姆斯"
+
+#: simulation/data/civs/imp.json
+msgid "Lucius Verus"
+msgstr "卢基乌斯·维鲁斯"
+
+#: simulation/data/civs/imp.json
+msgid "Septimius Severus"
+msgstr "塞普蒂米乌斯·塞维鲁"
+
+#: simulation/data/civs/imp.json
+msgid "Caracalla"
+msgstr "卡拉卡拉"
+
+#: simulation/data/civs/imp.json
+msgid "Titus Pullo"
+msgstr "提图斯·普洛"
+
+#: simulation/data/civs/imp.json
+msgid "Lucius Vorennus"
+msgstr "卢基乌斯·沃雷努斯"
+
+#: simulation/data/civs/imp.json
+msgid "Tacitus"
+msgstr "塔西佗"
+
+#: simulation/data/civs/imp.json
+msgid "Pliny the Elder"
+msgstr "老普林尼"
+
+#: simulation/data/civs/imp.json
+msgid "Pliny the Younger"
+msgstr "小普林尼"
+
+#: simulation/data/civs/imp.json
+msgid "Agricola"
+msgstr "阿古利可拉"
+
+#: simulation/data/civs/imp.json
+msgid "Josephus"
+msgstr "约瑟夫斯"
+
+#: simulation/data/civs/imp.json
+msgid "Pescennius Niger"
+msgstr "佩森尼乌斯·尼格尔"
+
+#: simulation/data/civs/imp.json
+msgid "Cassius Dio"
+msgstr "卡西乌斯·狄奥"
+
+#: simulation/data/civs/imp.json
+msgid "Pertinax"
+msgstr "佩尔蒂纳克斯"
+
+#: simulation/data/civs/kush.json
+msgid "Necropolis"
+msgstr "墓群"
+
+#: simulation/data/civs/kush.json
+msgid "Civic Centers +10% territory influence for each Pyramid that stands built."
+msgstr "每建造一座金字塔，市政中心的领土影响力 +10%。"
+
+#: simulation/data/civs/kush.json
+msgid "Iron Mongers"
+msgstr "冶铁名家"
+
+#: simulation/data/civs/kush.json
+msgid "Kushite players receive a free extra Metal Mine somewhere in their home territory."
+msgstr "库施玩家会在本土领土某处免费获得一座额外的金属矿。"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Alara"
+msgstr "阿拉罗"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Amanishakheto"
+msgstr "阿曼尼沙赫托"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Atlanersa"
+msgstr "阿特拉纳萨"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Harsiotef"
+msgstr "哈西奥特夫"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Kashta"
+msgstr "卡施塔"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Malewiebamani"
+msgstr "马莱维巴曼尼"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Nasalsa"
+msgstr "纳萨尔萨"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Pebatjma"
+msgstr "佩巴季马女王"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Qalhata"
+msgstr "卡拉哈塔"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Shabaka"
+msgstr "沙巴卡法老"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Shanakdakhete"
+msgstr "夏纳克达赫特"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Shebitku"
+msgstr "沙巴塔卡"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Takahatenamun"
+msgstr "塔卡哈德纳门"
+
+#: simulation/data/civs/kush.json simulation/data/civs/noba.json
+msgid "Tantamani"
+msgstr "坦沃塔玛尼"
+
+#: simulation/data/civs/mace.json
+msgid "Hellenic League"
+msgstr "泛希腊同盟（科林斯同盟）"
+
+#: simulation/data/civs/mace.json
+msgid "After the unification of Greece, Philip II gathered all the city-states together to form the Hellenic League, with Macedon as the its leader. With this Pan-Hellenic federation he planned to launch an expedition to punish Persia for past wrongs. Although assassinated before he could carry out the invasion, his son Alexander the Great took up the mantle and completed his fathers plans."
+msgstr "统一希腊后，腓力二世召集各城邦组成希腊同盟，由马其顿担任盟主。他原计划率领这一泛希腊联邦远征波斯以雪前耻。尽管在出征前夕遇刺身亡，其子亚历山大大帝继承遗志完成了父亲的宏图。"
+
+#: simulation/data/civs/mace.json
+msgid "Macedonian units have +10% attack bonus vs. Persian and Hellenic factions, but -5% attack penalty vs. Romans."
+msgstr "马其顿单位对波斯和希腊派系拥有 +10% 攻击加成，但对罗马人有 -5% 攻击减成。"
+
+#: simulation/data/civs/mace.json
+msgid "Technological Innovators"
+msgstr "技术创新者"
+
+#: simulation/data/civs/mace.json
+msgid "The Macedonians were innovators in the area of siege technology and techniques."
+msgstr "马其顿人在攻城科技与战术领域是杰出的革新者。"
+
+#: simulation/data/civs/mace.json
+msgid "Macedonians can research ranged siege technologies without the need to research Ballistics first."
+msgstr "马其顿人无需先研发弹道学即可研发远程攻城科技。"
+
+#: simulation/data/civs/mace.json
+msgid "Antipater"
+msgstr "安提帕特"
+
+#: simulation/data/civs/mace.json
+msgid "Philip IV"
+msgstr "腓力四世"
+
+#: simulation/data/civs/mace.json
+msgid "Lysimachus"
+msgstr "律西马古"
+
+#: simulation/data/civs/mace.json
+msgid "Antigonus Gonatas"
+msgstr "安提柯·戈纳塔斯"
+
+#: simulation/data/civs/mace.json
+msgid "Demetrius Aetolicus"
+msgstr "德米特里·埃托利库斯"
+
+#: simulation/data/civs/mace.json
+msgid "Philip V"
+msgstr "腓力五世"
+
+#: simulation/data/civs/mace.json
+msgid "Perseus"
+msgstr "珀耳修斯"
+
+#: simulation/data/civs/mace.json
+msgid "Meleager"
+msgstr "麦莱亚戈"
+
+#: simulation/data/civs/mace.json
+msgid "Leonnatus"
+msgstr "列昂纳托斯"
+
+#: simulation/data/civs/mace.json
+msgid "Perdiccas"
+msgstr "佩尔狄卡斯"
+
+#: simulation/data/civs/mace.json
+msgid "Polyperchon"
+msgstr "波利伯孔"
+
+#: simulation/data/civs/mace.json
+msgid "Neoptolemus"
+msgstr "涅俄普托勒摩斯"
+
+#: simulation/data/civs/mace.json
+msgid "Cassander"
+msgstr "卡山德"
+
+#: simulation/data/civs/mace.json
+msgid "Black Cleitus"
+msgstr "黑克莱图斯"
+
+#: simulation/data/civs/mace.json
+msgid "Admetus of Macedon"
+msgstr "马其顿的阿德墨托斯"
+
+#: simulation/data/civs/mace.json
+msgid "Eumenes"
+msgstr "欧迈尼斯"
+
+#: simulation/data/civs/mace.json
+msgid "Hephaestion"
+msgstr "赫菲斯提翁"
+
+#: simulation/data/civs/mace.json
+msgid "Philotas"
+msgstr "菲洛塔斯"
+
+#: simulation/data/civs/mace.json
+msgid "Parmenion"
+msgstr "帕曼纽"
+
+#: simulation/data/civs/mace.json
+msgid "Antigonus Monophthalmus"
+msgstr "独眼安提柯"
+
+#: simulation/data/civs/mace.json
+msgid "Sosthenes"
+msgstr "索斯提尼斯"
+
+#: simulation/data/civs/maur.json
+msgid "Brihadratha Maurya"
+msgstr "巨车王"
+
+#: simulation/data/civs/maur.json
+msgid "Dasharatha Maurya"
+msgstr "达沙拉沙"
+
+#: simulation/data/civs/maur.json
+msgid "Devavarman Maurya"
+msgstr "提婆跋摩"
+
+#: simulation/data/civs/maur.json
+msgid "Kunala Maurya"
+msgstr "鸠那罗"
+
+#: simulation/data/civs/maur.json
+msgid "Samprati Maurya"
+msgstr "三钵罗底"
+
+#: simulation/data/civs/maur.json
+msgid "Shalishuka Maurya"
+msgstr "沙利舒卡·摩揭陀"
+
+#: simulation/data/civs/maur.json
+msgid "Shatadhanvan Maurya"
+msgstr "萨塔陀拉"
+
+#: simulation/data/civs/maur.json
+msgid "Tivala Maurya"
+msgstr "帝瓦拉"
+
+#: simulation/data/civs/pers.json
+msgid "Bardiya"
+msgstr "巴迪亚"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha I"
+msgstr "阿尔塔薛西斯一世"
+
+#: simulation/data/civs/pers.json
+msgid "Darayavahush II"
+msgstr "大流士二世"
+
+#: simulation/data/civs/pers.json
+msgid "Darayavahush III"
+msgstr "大流士三世"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha II"
+msgstr "阿尔塔薛西斯二世"
+
+#: simulation/data/civs/pers.json
+msgid "Artaxshacha III"
+msgstr "阿尔塔薛西斯三世"
+
+#: simulation/data/civs/pers.json
+msgid "Haxamanish"
+msgstr "阿契美尼德"
+
+#: simulation/data/civs/pers.json
+msgid "Xsayarsa II"
+msgstr "薛西斯二世"
+
+#: simulation/data/civs/pers.json
+msgid "Stateira"
+msgstr "斯塔泰拉"
+
+#: simulation/data/civs/pers.json
+msgid "Sisygambis"
+msgstr "西绪甘比斯"
+
+#: simulation/data/civs/pers.json
+msgid "Mardonius"
+msgstr "马尔多尼乌斯"
+
+#: simulation/data/civs/pers.json
+msgid "Raoxshana"
+msgstr "罗克珊娜"
+
+#: simulation/data/civs/pers.json
+msgid "Artabazos"
+msgstr "阿尔塔巴佐斯"
+
+#: simulation/data/civs/pers.json
+msgid "Hydarnes"
+msgstr "希达尔尼斯"
+
+#: simulation/data/civs/pers.json
+msgid "Megabyzus"
+msgstr "墨伽比佐斯"
+
+#: simulation/data/civs/pers.json
+msgid "Cyrus the Younger"
+msgstr "小居鲁士"
+
+#: simulation/data/civs/pers.json
+msgid "Tissaphernes"
+msgstr "提萨斐尔尼斯"
+
+#: simulation/data/civs/pers.json
+msgid "Tiribazus"
+msgstr "提里巴佐斯"
+
+#: simulation/data/civs/ptol.json simulation/data/civs/sele.json
+msgid "Cleruchy"
+msgstr "军事屯田"
+
+#: simulation/data/civs/ptol.json
+msgid "This unlocks the Ptolemaic expansion building, the Klēroukhia or Military Colony, similar to Civic Centers for other factions. It is weaker and carries a smaller territory influence, but is cheaper and built faster."
+msgstr "解锁托勒密的扩张建筑——军事殖民地，功能类似其他派系的市政中心。它更脆弱、领土影响力较小，但造价更低且建造更快。"
+
+#: simulation/data/civs/ptol.json
+msgid "Mercenary Army"
+msgstr "雇佣兵军队"
+
+#: simulation/data/civs/ptol.json
+msgid "The Greco-Macedonian Ptolemy Dynasty relied on large numbers of Greek and foreign mercenaries for the bulk of its military force, mainly because the loyalty of native Egyptian units was often suspect. Indeed, during one native uprising, Upper Egypt was lost to the Ptolemies for decades. Mercenaries were often battle-hardened and their loyalty can be bought, sometimes cheaply, sometimes not cheaply. This was of no matter, since Egypt under the Ptolemies was so prosperous as to be the richest of Alexander's successor states."
+msgstr "希腊-马其顿裔的托勒密王朝大量依赖希腊与外邦雇佣兵作为军队主力，主要原因在于埃及本土部队的忠诚度常令人怀疑——事实上在一次本土起义中，上埃及曾脱离托勒密统治长达数十年。雇佣兵往往久经沙场，其忠诚可用钱财收买（有时便宜，有时昂贵）。但这并不成问题，因为托勒密治下的埃及富甲天下，是亚历山大诸继业者中最富庶的国家。"
+
+#: simulation/data/civs/ptol.json
+msgid "The Ptolemies can hire mercenaries instantly."
+msgstr "托勒密人可瞬间招募雇佣兵。"
+
+#: simulation/data/civs/ptol.json
+msgid "Nile Delta"
+msgstr "尼罗河三角洲"
+
+#: simulation/data/civs/ptol.json
+msgid "If Egypt is the breadbasket of the Mediterranean, then the Nile Delta is the breadbasket of Egypt."
+msgstr "如果说埃及是地中海的粮仓，那么尼罗河三角洲就是埃及的粮仓。"
+
+#: simulation/data/civs/ptol.json
+msgid "The Ptolemaic Egyptians receive 2 additional farming technologies."
+msgstr "托勒密埃及人额外获得 2 项农业科技。"
+
+#: simulation/data/civs/ptol.json
+msgid "Arsinoe II"
+msgstr "阿尔西诺伊二世"
+
+#: simulation/data/civs/ptol.json
+msgid "Arsinoe IV"
+msgstr "阿尔西诺伊四世"
+
+#: simulation/data/civs/ptol.json
+msgid "Berenice Epiphaneia"
+msgstr "贝勒尼基四世·埃庇法内娅"
+
+#: simulation/data/civs/ptol.json
+msgid "Berenice Philopater"
+msgstr "贝勒尼基三世·菲洛帕托尔"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Philometora Soteira"
+msgstr "克利奥帕特拉·菲洛墨托拉·索泰拉"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Selene"
+msgstr "克娄巴特拉一世·叙拉"
+
+#: simulation/data/civs/ptol.json
+msgid "Cleopatra Tryphaena"
+msgstr "克娄巴特拉六世·特丽菲娜"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Alexander"
+msgstr "托勒密一世·亚历山大"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Epigone"
+msgstr "托勒密·埃皮戈内"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Epiphanes"
+msgstr "托勒密五世·埃皮法涅斯"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Eupator"
+msgstr "托勒密·欧帕托尔"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Neos Dionysos"
+msgstr "托勒密十二世（吹笛者）"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Neos Philopater"
+msgstr "托勒密七世"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Philadelphus"
+msgstr "托勒密二世·费拉德尔甫斯"
+
+#: simulation/data/civs/ptol.json
+msgid "Ptolemy Philometor"
+msgstr "托勒密六世·菲洛墨托尔"
+
+#: simulation/data/civs/regions/africa.json
+msgid "Africa"
+msgstr "非洲"
+
+#: simulation/data/civs/regions/amer_cent.json
+msgid "Central America"
+msgstr "中美洲"
+
+#: simulation/data/civs/regions/asia.json
+msgid "Asia"
+msgstr "亚洲"
+
+#: simulation/data/civs/regions/british_isles.json
+msgid "The British Isles"
+msgstr "不列颠群岛"
+
+#: simulation/data/civs/regions/china.json
+msgid "China"
+msgstr "中国"
+
+#: simulation/data/civs/regions/europe.json
+msgid "Europe"
+msgstr "欧洲"
+
+#: simulation/data/civs/regions/greece.json
+msgid "The Greek Penninsula"
+msgstr "希腊半岛"
+
+#: simulation/data/civs/regions/india.json
+msgid "India"
+msgstr "印度"
+
+#: simulation/data/civs/regions/italy.json
+msgid "The Italian Penninsula"
+msgstr "意大利半岛"
+
+#: simulation/data/civs/regions/mediterranean.json
+msgid "The Mediterranean"
+msgstr "地中海"
+
+#: simulation/data/civs/regions/middle_east.json
+msgid "The Middle East"
+msgstr "中东"
+
+#: simulation/data/civs/regions/steppes.json
+msgid "The Steppes"
+msgstr "大草原"
+
+#: simulation/data/civs/rome.json
+msgid "Roman Legionaries can form a Testudo."
+msgstr "罗马近战士兵可以组成龟型阵"
+
+#: simulation/data/civs/rome.json
+msgid "Roman Citizenship"
+msgstr "罗马公民权"
+
+#: simulation/data/civs/rome.json
+msgid "Roman citizenship was a point of pride for those inhabitants of the Roman state who could attain it. It conferred a set of rights and privileges unavailable to non-citizen inhabitants of the empire."
+msgstr "对于能够获得罗马居民权的罗马居民而言，这是一种莫大的荣耀，赋予了帝国非居民居民所无法享有的权利与特权。"
+
+#: simulation/data/civs/rome.json
+msgid "Roman Citizens +30% health when near a Roman civic center."
+msgstr "靠近罗马市政中心时，罗马居民生命值 +30%。"
+
+#: simulation/data/civs/rome.json
+msgid "L. Cornelius Scipio Asiaticus"
+msgstr "卢基乌斯·科尔内利乌斯·西庇阿·亚细亚提库斯"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Aemilius Lepidus"
+msgstr "马可·埃米利乌斯·雷必达"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Tarquinius Collatinus"
+msgstr "卢基乌斯·塔克尼乌斯·克拉汀斯"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Iulius Iullus"
+msgstr "盖乌斯·尤利乌斯·尤卢斯"
+
+#: simulation/data/civs/rome.json
+msgid "Gaius Servilius Structus"
+msgstr "盖乌斯·塞尔维利乌斯·斯特鲁克图斯"
+
+#: simulation/data/civs/rome.json
+msgid "Publius Cornelius Rufinus"
+msgstr "普布利乌斯·科尼利厄斯·鲁菲努斯"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Papirius Cursor"
+msgstr "卢基乌斯·帕皮尔斯·柯瑟"
+
+#: simulation/data/civs/rome.json
+msgid "Aulus Manlius Capitolinus"
+msgstr "奥卢斯·曼利乌斯·卡皮托利努斯"
+
+#: simulation/data/civs/rome.json
+msgid "Publius Sempronius Tuditanus"
+msgstr "普布利乌斯·科尔内利乌斯·西庇阿"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Cornelius Cethegus"
+msgstr "马库斯·科尼利厄斯·切特格斯"
+
+#: simulation/data/civs/rome.json
+msgid "Quintus Caecilius Metellus"
+msgstr "昆图斯·凯西利乌斯·梅特卢斯"
+
+#: simulation/data/civs/rome.json
+msgid "Marcus Licinius Crassus"
+msgstr "马库斯·李锡尼·克拉苏"
+
+#: simulation/data/civs/rome.json
+msgid "Lucius Quinctius Cincinnatus"
+msgstr "卢基乌斯·昆克蒂乌斯·辛辛纳图斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Akrosas"
+msgstr "阿克罗萨斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Anacharsis"
+msgstr "阿那克哈尔西斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Arimaz"
+msgstr "阿里马兹"
+
+#: simulation/data/civs/scyth.json
+msgid "Orix"
+msgstr "奥里克斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Gnur"
+msgstr "格努尔"
+
+#: simulation/data/civs/scyth.json
+msgid "Idantemis"
+msgstr "伊丹特米斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Kanites"
+msgstr "卡尼特斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Carthasis"
+msgstr "卡尔萨西斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Kobos"
+msgstr "科博斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Lipoksai"
+msgstr "利波克赛"
+
+#: simulation/data/civs/scyth.json
+msgid "Madius"
+msgstr "马迪乌斯"
+
+#: simulation/data/civs/scyth.json
+msgid "Oktomasad"
+msgstr "奥克托马萨德"
+
+#: simulation/data/civs/scyth.json
+msgid "Satrakis"
+msgstr "萨特拉基斯"
+
+#: simulation/data/civs/sele.json
+msgid "."
+msgstr "."
+
+#: simulation/data/civs/sele.json
+msgid "This unlocks the Seleucid expansion building, the Klēroukhia or Military Colony, similar to Civic Centers for other factions. It is weaker and carries a smaller territory influence, but is cheaper and built faster."
+msgstr "解锁塞琉古的扩张建筑——军事殖民地，功能类似其他派系的市政中心。它更脆弱、领土影响力较小，但造价更低且建造更快。"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus I Soter"
+msgstr "安条克一世（救星）"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus II Theos"
+msgstr "安条克二世（神）"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus II Callinicus"
+msgstr "塞琉古二世·卡利尼库斯"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus III Ceraunus"
+msgstr "塞琉古三世·塞劳努斯"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus IV Philopator"
+msgstr "塞琉古四世·菲洛帕托尔"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus V Eupator"
+msgstr "安条克五世（出身高贵者）"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius I Soter"
+msgstr "德米特里一世（救星）"
+
+#: simulation/data/civs/sele.json
+msgid "Alexander I Balas"
+msgstr "亚历山大一世（主人）"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius II Nicator"
+msgstr "德米特里二世（胜利者）"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VI Dionysus"
+msgstr "安条克六世·狄俄尼索斯"
+
+#: simulation/data/civs/sele.json
+msgid "Diodotus Tryphon"
+msgstr "狄奥多特·特里丰"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VII Sidetes"
+msgstr "安条克七世（施惠者）"
+
+#: simulation/data/civs/sele.json
+msgid "Alexander II Zabinas"
+msgstr "亚历山大二世（奴隶）"
+
+#: simulation/data/civs/sele.json
+msgid "Cleopatra Thea"
+msgstr "克丽奥佩脱拉·特亚"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus V Philometor"
+msgstr "塞琉古五世·菲洛梅托"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus VIII Grypus"
+msgstr "安条克八世（鹰钩鼻子）"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus IX Cyzicenus"
+msgstr "安条克九世·敬神者"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus VI Epiphanes"
+msgstr "塞琉古六世·胜利者"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus X Eusebes"
+msgstr "安条克十世·尤西比斯"
+
+#: simulation/data/civs/sele.json
+msgid "Demetrius III Eucaerus"
+msgstr "德米特里三世·手艺者"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XI Epiphanes"
+msgstr "安条克十一世·埃皮法内斯"
+
+#: simulation/data/civs/sele.json
+msgid "Philip Philadelphus"
+msgstr "腓力·菲拉德尔福斯"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XII Dionysus"
+msgstr "安条克十二世（酒神）"
+
+#: simulation/data/civs/sele.json
+msgid "Seleucus VII Kybiosaktes"
+msgstr "塞琉古七世·基比奥萨克特斯"
+
+#: simulation/data/civs/sele.json
+msgid "Antiochus XIII Asiaticus"
+msgstr "安条克十三世·爱其母者"
+
+#: simulation/data/civs/sele.json
+msgid "Philip Philoromaeus"
+msgstr "腓力·菲洛罗迈奥斯"
+
+#: simulation/data/civs/sele.json
+msgid "Achaeus the Elder"
+msgstr "老阿凯奥斯"
+
+#: simulation/data/civs/spart.json
+msgid "The Spartans were undisputed masters of phalanx warfare. The Spartans were so feared for their discipline that the enemy army would sometimes break up and run away before a single shield clashed. 'Othismos' refers to the point in a phalanx battle where both sides try to shove each other out of formation, attempting to breaking up the enemy lines and routing them."
+msgstr "斯巴达人是公认的方阵战大师。他们严明的纪律令人生畏，敌军有时甚至在盾牌尚未相撞前便溃散奔逃。“盾推”指方阵交战中双方试图将彼此推离阵型、冲垮并击溃敌阵的僵持阶段。"
+
+#: simulation/data/civs/spart.json
+msgid "Spartans can use the powerful Phalanx formation."
+msgstr "斯巴达人可使用强力的方阵阵型。"
+
+#: simulation/data/civs/spart.json
+msgid "Helot Economy"
+msgstr "黑劳士经济"
+
+#: simulation/data/civs/spart.json
+msgid "Helots were the servants of Greece. Unlike slaves, helots were owned by the state, which managed economic production. Helots must give a reasonable portion of their harvest to support a warrior and his family or widow."
+msgstr "黑劳士是希腊的仆役；与奴隶不同，黑劳士归国家所有，国家掌控其经济生产；黑劳士必须交出合理份额的收成，用以供养一名战士及其家庭或遗孀。"
+
+#: simulation/data/civs/spart.json
+msgid "Helot Javelineers and Slingers can gather resources, but their military prowess is reduced."
+msgstr "黑劳士标枪兵与投石兵可采集资源，但军事战斗力有所降低。"
+
+#: simulation/data/civs/spart.json
+msgid "Agesilaus"
+msgstr "阿格西莱"
+
+#: simulation/data/civs/spart.json
+msgid "Agesipolis"
+msgstr "阿格西波利斯"
+
+#: simulation/data/civs/spart.json
+msgid "Agesistrata"
+msgstr "阿格西斯特拉塔"
+
+#: simulation/data/civs/spart.json
+msgid "Agis I"
+msgstr "阿基斯一世"
+
+#: simulation/data/civs/spart.json
+msgid "Agis II"
+msgstr "阿基斯二世"
+
+#: simulation/data/civs/spart.json
+msgid "Agis III"
+msgstr "阿吉斯三世"
+
+#: simulation/data/civs/spart.json
+msgid "Agis IV"
+msgstr "阿基斯四世"
+
+#: simulation/data/civs/spart.json
+msgid "Amompharetus"
+msgstr "阿蒙法雷图斯"
+
+#: simulation/data/civs/spart.json
+msgid "Anaxandridas"
+msgstr "阿纳克桑德里达斯"
+
+#: simulation/data/civs/spart.json
+msgid "Archidamia"
+msgstr "阿基达弥亚"
+
+#: simulation/data/civs/spart.json
+msgid "Archidamus"
+msgstr "阿希达穆斯"
+
+#: simulation/data/civs/spart.json
+msgid "Cynisca"
+msgstr "库尼斯卡"
+
+#: simulation/data/civs/spart.json
+msgid "Cleombrotus"
+msgstr "克莱昂布罗图斯"
+
+#: simulation/data/civs/spart.json
+msgid "Demaratus"
+msgstr "德马拉图斯"
+
+#: simulation/data/civs/spart.json
+msgid "Dienekes"
+msgstr "狄耶涅科斯"
+
+#: simulation/data/civs/spart.json
+msgid "Dorieus"
+msgstr "多里欧斯"
+
+#: simulation/data/civs/spart.json
+msgid "Echestratus"
+msgstr "埃凯司特拉托司"
+
+#: simulation/data/civs/spart.json
+msgid "Eucleidas"
+msgstr "欧克里达斯"
+
+#: simulation/data/civs/spart.json
+msgid "Eudamidas II"
+msgstr "欧达米达斯二世"
+
+#: simulation/data/civs/spart.json
+msgid "Eurycrates"
+msgstr "欧里克拉铁斯"
+
+#: simulation/data/civs/spart.json
+msgid "Lycurgus"
+msgstr "莱克格斯"
+
+#: simulation/data/civs/spart.json
+msgid "Nabis"
+msgstr "纳比斯"
+
+#: simulation/data/civs/spart.json
+msgid "Pausanias"
+msgstr "帕萨尼亚斯"
+
+#: simulation/data/civs/spart.json
+msgid "Pleistarchus"
+msgstr "普莱斯塔库斯"
+
+#: simulation/data/civs/syrac.json
+msgid "The mines at Laureion in Attica provided syracs with a wealth of silver from which to mint her famous and highly prized coin, The syracian Owl."
+msgstr "阿提卡的劳里昂银矿为叙拉古提供了大量白银，用以铸造其著名且备受珍视的钱币——叙拉古鸮纹银币。"
+
+#: simulation/data/civs/syrac.json
+msgid "Workers +10% metal gather rate per phase advance."
+msgstr "每提升一个科技阶段，居民采集金属速率 +10%"
+
+#: simulation/data/civs/syrac.json
+msgid "Archimedes"
+msgstr "阿基米德"
+
+#: simulation/data/civs/syrac.json
+msgid "Aristomache"
+msgstr "阿里斯托玛克"
+
+#: simulation/data/civs/syrac.json
+msgid "Diocles"
+msgstr "狄俄克勒斯"
+
+#: simulation/data/civs/syrac.json
+msgid "Dion"
+msgstr "狄翁"
+
+#: simulation/data/civs/syrac.json
+msgid "Dionysius II"
+msgstr "狄奥尼修斯二世"
+
+#: simulation/data/civs/syrac.json
+msgid "Hicetas"
+msgstr "希刻塔斯"
+
+#: simulation/data/civs/syrac.json
+msgid "Hierocles"
+msgstr "希耶罗克勒斯"
+
+#: simulation/data/civs/syrac.json
+msgid "Hieron I"
+msgstr "希伦一世"
+
+#: simulation/data/civs/syrac.json
+msgid "Hieronymus"
+msgstr "希罗尼穆斯"
+
+#: simulation/data/civs/syrac.json
+msgid "Theocritus"
+msgstr "忒奥克里托斯"
+
+#: simulation/data/civs/theb.json
+msgid "Oblique Order"
+msgstr "斜行阵"
+
+#: simulation/data/civs/theb.json
+msgid "The oblique order is a military tactic whereby an attacking army focuses its forces to attack a single enemy flank. The force commander concentrates the majority of his strength on one flank and uses the remainder to fix the enemy line. This allows a commander with weaker or equal forces to achieve a local superiority in numbers. The commander can then try to defeat the enemy in detail. It has been used by numerous successful generals. Oblique order required disciplined troops able to execute complex maneuvers in varied circumstances. The first recorded use of this tactic was at the Battle of Leuctra, in Greece, when the Thebans under Epaminondas defeated the Spartans by highly enforcing one flank to fifty rows deep, rather than spread forces parsimoniously. Philip of Macedon learned Epaminondas' technique while held prisoner at Thebes, and his descendants, including Alexander the Great, used it in their campaigns. The classical writer Vegetius was the first known to write about the tactic that became known as the oblique order of battle."
+msgstr "斜行阵是一种将主力集中于单侧翼进攻敌军的军事战术。指挥官将大部分兵力聚于一翼，而以余部牵制敌方战线，从而使兵力较弱或相当的一方在局部形成数量优势，进而各个击破敌人。众多名将皆曾运用此法。该战术需要训练有素、能在多变战况下执行复杂机动的部队。有记载的首次运用是在希腊留克特拉战役中，埃帕米农达率领的底比斯军将左翼加厚至五十排深，一举击败了兵力分散的斯巴达人。马其顿的腓力二世在底比斯为人质期间习得此技，他与亚历山大大帝等后继者皆在征战中加以运用。古典作家韦格蒂乌斯是最早著述此“斜行战斗阵式”的作者。"
+
+#: simulation/data/civs/theb.json
+msgid "An extra-deep Phalanx formation that gives an extra pushing effect and health bonus to the spear infantry within it."
+msgstr "纵深加倍的方阵阵型，为其中的长矛步兵提供额外的推挤效果与生命值加成。"
+
+#: simulation/data/civs/theb.json
+msgid "Siege of Delion"
+msgstr "德利昂围城战"
+
+#: simulation/data/civs/theb.json
+msgid "Unknown."
+msgstr "未知。"
+
+#: simulation/data/civs/theb.json
+msgid "Thebans gain access to the Fire Raiser, a unique siege weapon good against units and buildings, but also loses health over its lifetime."
+msgstr "底比斯人可使用独特的“喷火攻城器”，擅长对抗单位与建筑，但生命值会随存在时间推移而衰减。"
+
+#: simulation/data/civs/theb.json
+msgid "Calydnus"
+msgstr "卡吕德努斯"
+
+#: simulation/data/civs/theb.json
+msgid "Ogyges"
+msgstr "俄古革斯"
+
+#: simulation/data/civs/theb.json
+msgid "Cadmus"
+msgstr "卡德摩斯"
+
+#: simulation/data/civs/theb.json
+msgid "Pentheus"
+msgstr "彭透斯"
+
+#: simulation/data/civs/theb.json
+msgid "Polydorus"
+msgstr "波吕多洛斯"
+
+#: simulation/data/civs/theb.json
+msgid "Nycteus"
+msgstr "倪克透斯"
+
+#: simulation/data/civs/theb.json
+msgid "Lycus"
+msgstr "吕科斯"
+
+#: simulation/data/civs/theb.json
+msgid "Labdacus"
+msgstr "拉布达科斯"
+
+#: simulation/data/civs/theb.json
+msgid "Pindar"
+msgstr "品达"
+
+#: simulation/data/civs/xion.json
+msgid "Junchen"
+msgstr "军臣单于"
+
+#: simulation/data/civs/xion.json
+msgid "Yizhixie"
+msgstr "伊稚斜单于"
+
+#: simulation/data/civs/xion.json
+msgid "Wuwei"
+msgstr "乌维单于"
+
+#: simulation/data/civs/xion.json
+msgid "Er"
+msgstr "儿单于"
+
+#: simulation/data/civs/xion.json
+msgid "Xulihu"
+msgstr "呴犁湖单于"
+
+#: simulation/data/civs/xion.json
+msgid "Qiedihou"
+msgstr "且鞮侯单于"
+
+#: simulation/data/civs/xion.json
+msgid "Hulugu"
+msgstr "狐鹿姑单于"
+
+#: simulation/data/civs/xion.json
+msgid "Huyandi"
+msgstr "壶衍鞮单于"
+
+#: simulation/data/civs/xion.json
+msgid "Xulüquanqu"
+msgstr "虚闾权渠单于"
+
+#: simulation/data/civs/xion.json
+msgid "Woyanqudi"
+msgstr "握衍朐鞮单于"
+
+#: simulation/data/civs/xion.json
+msgid "Fuzhulei Ruodi"
+msgstr "复株累若鞮单于"
+
+#: simulation/data/civs/yayo.json
+msgid "Jimmu"
+msgstr "神武天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Suizei"
+msgstr "绥靖天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Annei"
+msgstr "安宁天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Itoku"
+msgstr "懿德天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Kosho"
+msgstr "孝昭天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Koan"
+msgstr "孝安天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Korei"
+msgstr "孝灵天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Kogen"
+msgstr "孝元天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Kaika"
+msgstr "开花天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Suijin"
+msgstr "崇神天皇"
+
+#: simulation/data/civs/yayo.json
+msgid "Suinin"
+msgstr "垂仁天皇"
+
+#: simulation/data/civs/zapo.json
+msgid "Ozomatli"
+msgstr "奥索马特利"
+
+#: simulation/data/civs/zapo.json
+msgid "Huijatoo"
+msgstr "维哈图"
+
+#: simulation/data/civs/zapo.json
+msgid "Zaachila"
+msgstr "萨奇拉"
+
+#: simulation/data/civs/zapo.json
+msgid "Cosijoeza"
+msgstr "科西霍埃萨"
+
+#: simulation/data/civs/zapo.json
+msgid "Cocijopij"
+msgstr "科西霍皮"
+
+#: simulation/templates/special/players/athen.xml:14
+msgid "Athenians"
+msgstr "雅典"
+
+#: simulation/templates/special/players/athen.xml:15
+msgid "The Athenians have good warships, have many naval technologies, and their shipyard can train marines. They also receive a free Stoa building, which grants +20% health for all buildings, and the Greek Theater, which increases territory influence for their buildings. Lastly, their hoplite infantry are very strong, utilizing the phalanx formation."
+msgstr "雅典人拥有出色的战舰和丰富的海军科技，其船坞还可训练海军陆战队。他们开局免费获得一座柱廊（使所有建筑生命值 +20%），并可建造希腊剧场以扩大建筑的领土影响力。此外，他们的重装步兵十分强悍，擅长运用方阵阵型。"
+
+#: simulation/templates/special/players/brit.xml:8
+msgid "Britons"
+msgstr "布立吞"
+
+#: simulation/templates/special/players/brit.xml:9
+msgid "The Britons have weak buildings, but they build fast. Their farming is excellent, boosted by their Rotary Mill special building. They have access to war chariots and fierce war dogs, who are trained at the Kennel. They start each standard match with 1 free war dog at the elite level and can build Forges in village phase, earlier than most other factions."
+msgstr "不列颠人建筑较为脆弱但建造迅速。农业极为出色，并有旋转磨坊进一步增益。他们可使用战车和在犬舍训练的凶猛战犬；标准对局开局免费获得 1 只精锐级战犬，且比大多数派系更早能在乡村阶段建造锻造工坊。"
+
+#: simulation/templates/special/players/cart.xml:8
+msgid "Carthaginians"
+msgstr "迦太基"
+
+#: simulation/templates/special/players/cart.xml:9
+msgid "The Carthaginians have the largest roster of mercenary units in the game, and can train them from 3 different barracks called Embassies, but conversely have limited access to cheaper citizen soldiers. Their walls are very strong and so is their navy, with access to the Quinquereme heavy warship and a sea trading bonus. They begin a standard match with 1 free Numidian Cavalry."
+msgstr "迦太基人拥有全游戏最丰富的雇佣兵阵容，可在 3 种不同的大使馆兵营中训练雇佣兵，但相对地廉价公民士兵较少。他们的城墙十分坚固，海军亦然，拥有五列桨座战船与海上贸易加成；标准对局开局免费获得 1 名努米底亚骑兵。"
+
+#: simulation/templates/special/players/cimb.xml:8
+msgid "Cimbri"
+msgstr "辛布里"
+
+#: simulation/templates/special/players/cimb.xml:9
+msgid "The largest migration in Europe of the B.C. period was that of the Cimbri people. The Cimbri were a large group of Germanic peoples originally from the Jutland region, in the north of modern-day Denmark. In the late 2nd century BC, their migration south into Italy and France would spark the decade-long Cimbrian War against the Roman Republic, bringing “Terror Germanicus” to the hearts and minds of the Roman people."
+msgstr "公元前时期欧洲规模最大的一次迁徙属于辛布里人。辛布里人是起源于今丹麦北部日德兰半岛的庞大日耳曼族群。公元前 2 世纪末，他们向南迁徙至意大利与高卢，引发了长达十年的辛布里战争，令罗马共和国人心惶惶，史称“日耳曼恐怖”。"
+
+#: simulation/templates/special/players/epir.xml:8
+msgid "Epirotes"
+msgstr "伊庇鲁斯"
+
+#: simulation/templates/special/players/epir.xml:9
+msgid "The Epirotes have a broad roster of units to choose from, including heavy cavalry, war elephants, and pike infantry. They also receive a free Stoa building, which grants +20% health for all buildings, and the Greek Theater, which increases territory influence for their buildings."
+msgstr "伊庇鲁斯人拥有丰富的兵种选择，包括重骑兵、战象和长枪步兵。他们开局还免费获得一座柱廊（使所有建筑生命值 +20%），并可建造希腊剧场以扩大建筑的领土影响力。"
+
+#: simulation/templates/special/players/gaia.xml:9
+msgid "Gaia"
+msgstr "大自然"
+
+#: simulation/templates/special/players/gala.xml:8
+msgid "Galatians"
+msgstr "加拉太"
+
+#: simulation/templates/special/players/gala.xml:9
+msgid "The Galatians start each match with 1 free Chariot. They have weak buildings, but they build fast. Their warriors are fast-moving, but have lower armor than average. Their Rotary Mills boost farming rates, and combined with fast building help make the Galatians a good booming faction. Lastly, they can build forges in the village phase."
+msgstr "加拉太人开局免费获得 1 辆战车。建筑虽较脆弱但建造迅速；战士移动迅捷但护甲低于平均水平。旋转磨坊可提升耕作速率，配合快速建造使加拉太人成为优秀的爆经济派系。此外，他们在乡村阶段即可建造锻造工坊。"
+
+#: simulation/templates/special/players/gaul.xml:8
+msgid "Gauls"
+msgstr "高卢"
+
+#: simulation/templates/special/players/gaul.xml:9
+msgid "The Gauls start each match with 1 free Carnyx Trumpeter, who inspires nearby soldiers. They have weak buildings, but they build fast. Their warriors are fast-moving, but have lower armor than average. Their Rotary Mills boost farming rates, and combined with fast building help make the Gauls a good booming faction. Lastly, they can build forges in the village phase."
+msgstr "高卢人开局免费获得 1 名卡尔尼克斯号手，可鼓舞附近士兵。建筑虽较脆弱但建造迅速；战士移动迅捷但护甲低于平均水平。旋转磨坊可提升耕作速率，配合快速建造使高卢人成为优秀的爆经济派系。此外，他们在乡村阶段即可建造锻造工坊。"
+
+#: simulation/templates/special/players/goth.xml:8
+msgid "Gothic Germans"
+msgstr "哥特日耳曼"
+
+#: simulation/templates/special/players/han.xml:17
+msgid "Han Chinese"
+msgstr "汉朝"
+
+#: simulation/templates/special/players/han.xml:18
+msgid "The Han Chinese utilize crossbows in large numbers, with access to both infantry and cavalry crossbowmen. They start a standard match with 1 Minister, a unique unit that boosts the efficiency of buildings and units and they have access to the Imperial Court building, which trains additional Ministers. Like the Persians and Indians, the Chinese have a +10% population cap bonus for massive armies."
+msgstr "汉朝大规模使用弩手，同时拥有步弩手与骑弩手。标准对局开局拥有 1 名大臣（可提升建筑与单位效率的独特单位），并可建造朝廷来训练更多大臣。与波斯人和印度人一样，汉朝拥有 +10% 人口上限加成，便于组建庞大的军队。"
+
+#: simulation/templates/special/players/hele.xml:5
+msgid "Greeks"
+msgstr "希腊"
+
+#: simulation/templates/special/players/huns.xml:8
+msgid "Huns"
+msgstr "匈人"
+
+#: simulation/templates/special/players/huns.xml:9
+msgid "The Huns are the consummate rushing faction."
+msgstr "匈奴人是天生的速攻派系。"
+
+#: simulation/templates/special/players/iber.xml:8
+msgid "Iberians"
+msgstr "伊比利亚"
+
+#: simulation/templates/special/players/iber.xml:9
+msgid "The Iberians are the quintessential defensive faction, who start standard matches with a free circuit of defensive walls. They have good skirmishers and swordsmen and strong fortresses. Their Revered Monument boosts the attack of nearby soldiers and they can build forges in the village phase, earlier than most other factions."
+msgstr "伊比利亚人是典型的防御型派系，标准对局开局即免费拥有一圈防御城墙。他们拥有优秀的散兵与剑士以及坚固的堡垒；其圣碑可提升附近士兵的攻击力，且比大多数派系更早能在乡村阶段建造锻造工坊。"
+
+#: simulation/templates/special/players/imp.xml:8
+msgid "Imperial Romans"
+msgstr "帝国罗马"
+
+#: simulation/templates/special/players/imp.xml:9
+msgid "The Imperial, or Principate, Romans have a strong army, divided between Legions and Auxiliaries. They have a large technology tree and their wonder, the Flavian Aphitheater, aka The Colosseum, grants a large territory bonus while in the Empire phase. They have access to the Army Camp and Siege Walls, which can be built in enemy territory. They receive a free Temple of Vesta at the start of a match, which increases capture resistance of nearby buildings, and can build the Triumphal Arch, their Cult Statue, which also boosts their soldiers. Lastly, their navy is weak, but their siege weapons are very strong."
+msgstr "帝国（元首制）罗马人拥有强大的军队，分为罗马军团与辅助部队。他们拥有庞大的科技树，其奇观弗拉维圆形剧场（即罗马斗兽场）在帝国阶段可提供巨大的领土加成。他们可建造能在敌方领土内修筑的野战军营与围城壁垒；开局免费获得一座维斯塔神庙（提高附近建筑的抗占领能力），还可建造凯旋门神像来强化士兵。海军较弱，但攻城武器极其强大。"
+
+#: simulation/templates/special/players/kush.xml:8
+msgid "Kushites"
+msgstr "库施"
+
+#: simulation/templates/special/players/kush.xml:9
+msgid "The Kushites are an African kingdom known for its vast wealth, so they start a standard match with an extra free metal mine near their Civic Center. Their archers are excellent and their units are fast-moving, but have low armor. They build Meroitic Pyramids, which increase the territory influence of their settlements and they have access to fast light war elephants."
+msgstr "库施人是闻名遐迩的富裕非洲王国，因此标准对局开局会在市政中心附近免费获得一座额外的金属矿。他们的弓箭手极为优秀，单位移动迅速但护甲较低。他们可建造麦罗埃金字塔来扩大聚落的领土影响力，并拥有机动性强的轻型战象。"
+
+#: simulation/templates/special/players/mace.xml:8
+msgid "Macedonians"
+msgstr "马其顿"
+
+#: simulation/templates/special/players/mace.xml:9
+msgid "The Macedonians have access to pike infantry and a strong cavalry arm. Their champions and heroes are among the strongest in the game and they can build ranged siege weapons without having to research Ballistics. They receive a free Stoa building, which grants +20% health for all buildings, the Greek Theater, which increases territory influence, and the Library, which boosts technological research."
+msgstr "马其顿人拥有长枪步兵与强大的骑兵部队。他们的冠勇与英雄名列全游戏最强之列，且无需先研发弹道学即可建造远程攻城武器。他们开局免费获得一座柱廊（使所有建筑生命值 +20%），并可建造扩大领土影响力的希腊剧场以及加速科技研发的图书馆。"
+
+#: simulation/templates/special/players/maur.xml:15
+msgid "Maurya Indians"
+msgstr "孔雀印度"
+
+#: simulation/templates/special/players/maur.xml:16
+msgid "The Maurya Indians have excellent archers and a large number of champions, including war elephants, chariots, macemen, and Maiden Archers, who can swap weapons between sword and longbow. Their citizen infantry are low quality and cavalry are mediocre, but train quickly. Like the Chinese and Persians, the Indians have a +10% population cap bonus. Lastly, the Pillars of Ashoka boost nearby citizens."
+msgstr "孔雀印度人拥有优秀的弓箭手和众多冠勇单位，包括战象、战车、锤兵以及可在剑与长弓之间切换武器的少女弓箭手。其公民步兵素质较低、骑兵平庸，但训练迅速。与汉朝和波斯人一样，印度人拥有 +10% 人口上限加成。此外，阿育王石柱可增益附近的居民。"
+
+#: simulation/templates/special/players/noba.xml:8
+msgid "Nobas"
+msgstr "诺巴"
+
+#: simulation/templates/special/players/pers.xml:13
+msgid "Persians"
+msgstr "波斯"
+
+#: simulation/templates/special/players/pers.xml:14
+msgid "The Achaemenid Persians are a strong land trading and economic faction. Their standard infantry units are weak, but train fast for massed armies, while their cavalry arm is excellent. They can train Immortals and heroes from the Apadana Palace building, and can research the full tree of building and defensive technologies. Lastly, they have a +10% population cap bonus."
+msgstr "阿契美尼德波斯人是强大的陆路贸易与经济派系。其标准步兵较弱但训练迅速，适合人海战术；骑兵部队则极为出色。他们可在阿帕达纳宫殿中训练不死军与英雄，并可研发完整的建筑与防御科技树。此外，他们还拥有 +10% 人口上限加成。"
+
+#: simulation/templates/special/players/ptol.xml:16
+msgid "Ptolemaic Egyptians"
+msgstr "托勒密埃及"
+
+#: simulation/templates/special/players/ptol.xml:17
+msgid "The Ptolemaic Egyptians can train their mercenaries instantly and expand their territories with Military Colonies. They have strong buildings, pike infantry, towered war elephants, and begin a standard match with a free Cult Statue. They also receive the Lighthouse building, which grants a large vision range, and the Library, which boosts technological advancement, and half-cost tier-1 buildings, like houses and farmsteads."
+msgstr "托勒密埃及人可瞬间训练雇佣兵，并通过军事殖民地扩张领土。他们拥有坚固的建筑、长枪步兵和背负箭塔的战象，标准对局开局免费获得一座神像。此外，他们还可建造提供广阔视野的灯塔、加速科技研发的图书馆，以及半价的一级建筑（如住宅和粮仓）。"
+
+#: simulation/templates/special/players/rome.xml:8
+msgid "Republican Romans"
+msgstr "共和罗马"
+
+#: simulation/templates/special/players/rome.xml:9
+msgid "The Republican Romans have strong infantry, but weak cavalry. They have access to a large array of siege weapons and all warships. Their special buildings include the Army Camp and Siege Walls, both of which can be built even in enemy territory. They advance to the Town Phase by building the famous Temple of Vesta, and then advance to the City Phase by building the Temple of Mars. Lastly, they achieve Empire Phase by building the gigantic Temple of Jupiter."
+msgstr "共和罗马人拥有强大的步兵，但骑兵较弱。他们可使用种类繁多的攻城武器以及所有战舰；特殊建筑包括野战军营与围城壁垒，两者均可建在敌方领土内。他们通过建造著名的维斯塔神庙晋升城镇阶段，建造马尔斯神庙晋升城市阶段，最终通过建造宏伟的朱庇特神庙迈入帝国阶段。"
+
+#: simulation/templates/special/players/scyth.xml:8
+msgid "Scythians"
+msgstr "斯基泰"
+
+#: simulation/templates/special/players/scyth.xml:9
+msgid "The Scythians are a nomadic faction which can build its buildings anywhere on the map. Their buildings cost -50% resources and build time, but have -50% health and capture resistance. They have limited infantry, but a full roster of light and heavy cavalry. They have a raiding and looting bonus, and are excellent herders and hunters."
+msgstr "斯基泰人是游牧派系，可在地图任意位置建造建筑。其建筑造价与建造时间 -50%，但生命值与抗占领能力也 -50%。步兵选择有限，但拥有完整的轻重骑兵阵容；享有劫掠与战利品加成，且极其擅长放牧与狩猎。"
+
+#: simulation/templates/special/players/sele.xml:16
+msgid "Seleucids"
+msgstr "塞琉古"
+
+#: simulation/templates/special/players/sele.xml:17
+msgid "The Seleucids have a high quality, but expensive army, with access to nearly every unit type available, including scythe chariots, armored war elephants, heavy pike infantry, and cataphracts. They quickly expand their territory with Military Colonies and have access to the Library, which boosts technological progress."
+msgstr "塞琉古人拥有精良但昂贵的军队，几乎囊括所有可用兵种，包括镰刀战车、重甲战象、重装长枪步兵与具装骑兵。他们可通过军事殖民地迅速扩张领土，并可建造加速科技进步的图书馆。"
+
+#: simulation/templates/special/players/spart.xml:6
+msgid "Spartans"
+msgstr "斯巴达"
+
+#: simulation/templates/special/players/spart.xml:7
+msgid "The Spartans have some of the strongest infantry in the game, with Perioikoi hoplites and Spartiate champions, who both utilize the strong phalanx formation. They also receive a free Stoa building, which grants +20% health for all buildings, and the Greek Theater, which increases territory influence for their buildings. Lastly, they receive 1 free Spartiate champion at the start of a standard match."
+msgstr "斯巴达人拥有全游戏最强的步兵之一，包括边民重装步兵和斯巴达冠勇，两者皆可使用强力的方阵阵型。他们开局免费获得一座柱廊（使所有建筑生命值 +20%），并可建造扩大建筑领土影响力的希腊剧场。此外，标准对局开局还会免费获得 1 名斯巴达冠勇。"
+
+#: simulation/templates/special/players/sueb.xml:8
+msgid "Suebian Germans"
+msgstr "苏维汇日耳曼"
+
+#: simulation/templates/special/players/sueb.xml:9
+msgid "The Suebi (or Suebians, also spelled Suevi, Suavi) were a large group of Germanic peoples originally from the Elbe river region in what is now Germany and the Czech Republic. In the early Roman era they included many peoples with their own names such as the Marcomanni, Quadi, Hermunduri, Semnones, and Lombards. New groupings formed later, such as the Alamanni and Bavarians, and two kingdoms in the Migration Period were simply referred to as Suebian."
+msgstr "苏维汇人（Suebi，亦作 Suebians、Suevi、Suavi）是起源于易北河流域（今德国与捷克一带）的庞大日耳曼族群。在罗马早期，其中包含马科曼尼人、夸迪人、赫尔蒙杜里人、塞姆诺内斯人和伦巴第人等诸多部落；后来又形成阿拉曼人与巴伐利亚人等新群体，大迁徙时期的两个王国也直接以苏维汇为名。"
+
+#: simulation/templates/special/players/syrac.xml:8
+msgid "Syracusans"
+msgstr "叙拉古"
+
+#: simulation/templates/special/players/syrac.xml:9
+msgid "Syracuse, founded on the coast of the island of Sicily, grew to be one of the largest Greek cities in the Meditrranean basin, rivaling Athens in size by the end of the 5th century BC. Its storied history includes internal revolutions and external wars against emerging Mediterranean powers such as Carthage, Athens, and Rome, with a brief stint as part of the empire of Pyrrhus of Epirus and for a while as master of most of Sicily. Quinquiremes were invented there, as well as numerous siege engine innovations, due to the patronage of the city's famous tyrants. The city fell to the Romans in 212 BC after a 3-year siege and thereafter became capital of the Roman province of Sicily."
+msgstr "叙拉古建于西西里岛海岸，发展成为地中海盆地最大的希腊城邦之一，到公元前 5 世纪末其规模可与雅典比肩。其波澜壮阔的历史交织着内部革命与对迦太基、雅典、罗马等新兴地中海强权的战争，还曾短暂并入伊庇鲁斯的皮洛士帝国并一度称霸西西里大部。在著名僭主的资助下，五列桨座战船及众多攻城器械革新皆诞生于此。公元前 212 年经历三年围城后，叙拉古陷落于罗马人之手，此后成为罗马西西里行省的首府。"
+
+#: simulation/templates/special/players/theb.xml:6
+msgid "Thebans"
+msgstr "底比斯"
+
+#: simulation/templates/special/players/theb.xml:7
+msgid "The Thebans are a strong land power with access to the unique \\\"Fire Raiser\\\" siege weapon. Their hoplites utilize the strong phalanx formation and they receive 1 extra hoplite at the beginning of a standard match. They also receive a free Stoa building, which grants +20% health for all buildings, and the Greek Theater, which increases territory influence for their buildings."
+msgstr "底比斯人是强大的陆上强权，拥有独特的“喷火攻城器”攻城武器。其重装步兵可使用强力的方阵阵型，且标准对局开局额外获得 1 名重装步兵。他们开局还免费获得一座柱廊（使所有建筑生命值 +20%），并可建造扩大建筑领土影响力的希腊剧场。"
+
+#: simulation/templates/special/players/xion.xml:8
+msgid "Xiongnu"
+msgstr "匈奴"
+
+#: simulation/templates/special/players/xion.xml:9
+msgid "The Xiongnu are a nomadic faction with cheap, weak buildings which can be packed and moved to new areas. Their Women are capable hunters and part-time soldiers, and their Men are strong raiders and looters and full-time warriors. They start each skirmish map with a free Yurt, which helps their starting population limit, a free Wagon, which is a mobile dropsite, and a Warlord, a powerful champion."
+msgstr "匈奴是游牧派系，建筑造价低廉但较脆弱，且可打包迁移至新区域。其女性公民是出色的猎手并可兼任战士，男性则是强悍的劫掠者与专职武士。遭遇战开局免费拥有一顶穹庐（提升起始人口上限）、一辆篷车（移动资源存放点）以及一位强力冠勇“单于/战将（Warlord）”。"
+
+#: simulation/templates/special/players/yayo.xml:8
+msgid "Yamatai Japanese"
+msgstr "邪马台"
+
+#: simulation/templates/special/players/yayo.xml:9
+msgid "The Yamatai, also known as the Yayoi, are the first people identified as the ancestors of the modern Japanese, although the Jomon and Ainu preceded them. They created a highly structured society which traded freely with Korea and China. They rely almost exclusively upon Infantry and cheap Buildings in order to compete against other factions."
+msgstr "邪马台（又称弥生人）是被视为现代日本人祖先的首批族群，尽管绳文人与阿伊努人更早居于此地。他们建立了高度组织化的社会，并与朝鲜半岛及中国自由贸易。在与其他派系的竞争中，他们几乎完全依赖步兵与廉价建筑。"
+
+#: simulation/templates/special/players/zapo.xml:8
+msgid "Zapotecs"
+msgstr "萨波特克"
+
+#: simulation/templates/special/players/zapo.xml:9
+msgid "The Zapotec civilization was an indigenous pre-Columbian civilization that flourished in the Valley of Oaxaca in Mesoamerica."
+msgstr "萨波特克文明是兴盛于中美洲瓦哈卡谷地的前哥伦布时期原住民文明。"

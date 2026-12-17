@@ -1,0 +1,4343 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-templates-buildings).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 19:12+0000\n"
+"PO-Revision-Date: 2026-12-16 19:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: simulation/templates/structures/athen/arsenal.xml:5
+msgid "Skeuotheke"
+msgstr "军械库"
+
+#: simulation/templates/structures/athen/barracks.xml:19
+msgid "Gymnasieon"
+msgstr "体育馆"
+
+#: simulation/templates/structures/athen/barracks.xml:20
+msgid "Train Hoplites and Champions."
+msgstr "训练重装步兵和冠勇。"
+
+#: simulation/templates/structures/athen/barracks.xml:21
+#: simulation/templates/structures/spart/barracks.xml:29
+msgid "CivSpecific"
+msgstr "文明专属"
+
+#: simulation/templates/structures/athen/barracks.xml:21
+#: simulation/templates/structures/spart/barracks.xml:29
+msgid "Special"
+msgstr "特殊"
+
+#: simulation/templates/structures/athen/barracks.xml:21
+msgid "Gymnasium"
+msgstr "奥林匹克竞技场"
+
+#: simulation/templates/structures/athen/barracks.xml:26
+msgid ""
+"The gymnasium (derived from “gymnos”, a Greek term for nudity) was a facility for physical exercise. It essentially consisted of a large field functioning as an exercise area, surrounded by changing and practicing rooms. Gymnasia were constructed all over Greece, some smaller, some larger, sometimes even with spectator stands like stadiums. Many young men (it was exclusive to male citizens) spent large portions of their day at the gymnasium practicing all kinds of sports like jumping, wrestling, boxing, javelin and discus throwing. As the name suggests, in the gymnasium, it was customary for athletes to exercise completely naked. Contests in these various sports were also held, often on the occasion of religious rituals and festivals. The most infamous one, of course, being the Olympic Games in Olympia.\n"
+"\n"
+"Because the Ancient Greeks believed in a strong connection between education and sports, the gymnasium over time also became a place of intellectual endeavor where lectures and speeches were taken and an important center for philosophers. Specific gymnasia were often associated with specific schools of philosophy."
+msgstr ""
+"体育馆（Gymnasium，源自希腊语“gymnos”，意为赤身）是供体育锻炼的场所，主要由一片开阔的运动场地以及周边的更衣室和训练室组成。希腊各地普遍建有体育馆，规模大小不一，部分甚至设有类似竞技场的观众看台。许多青年男子（仅限男性公民）每天都会在体育馆内耗费大量时间练习跳跃、摔跤、拳击、掷标枪和掷铁饼等项目；正如其名所示，运动员通常赤身进行锻炼，并在宗教祭仪与节庆（其中最负盛名的是奥林匹亚的奥林匹克运动会）期间举办各类竞赛。\n"
+"\n"
+"由于古希腊人深信教育与体育密不可分，体育馆随着时间推移也逐渐成为举办讲座与演说的学术场所，以及哲学家的重要聚集地，许多体育馆甚至与特定的哲学学派紧密相连。"
+
+#: simulation/templates/structures/athen/barracks_2.xml:9
+#: simulation/templates/structures/epir/barracks.xml:12
+#: simulation/templates/structures/mace/barracks.xml:18
+#: simulation/templates/structures/ptol/barracks.xml:11
+#: simulation/templates/structures/sele/barracks.xml:12
+#: simulation/templates/structures/spart/barracks_2.xml:9
+#: simulation/templates/structures/syrac/barracks.xml:12
+#: simulation/templates/structures/theb/barracks.xml:12
+msgid "Stratopedon"
+msgstr "兵营"
+
+#: simulation/templates/structures/athen/civil_centre.xml:14
+#: simulation/templates/structures/epir/civil_centre.xml:8
+#: simulation/templates/structures/hele/civil_centre.xml:8
+#: simulation/templates/structures/mace/civil_centre.xml:8
+#: simulation/templates/structures/ptol/civil_centre.xml:9
+#: simulation/templates/structures/sele/civil_centre.xml:5
+#: simulation/templates/structures/spart/civil_centre.xml:8
+#: simulation/templates/structures/syrac/civil_centre.xml:8
+#: simulation/templates/structures/theb/civil_centre.xml:8
+msgid "Agora"
+msgstr "市政中心"
+
+#: simulation/templates/structures/athen/corral.xml:5
+#: simulation/templates/structures/epir/corral.xml:5
+#: simulation/templates/structures/mace/corral.xml:5
+#: simulation/templates/structures/ptol/corral.xml:9
+#: simulation/templates/structures/sele/corral.xml:9
+#: simulation/templates/structures/spart/corral.xml:5
+#: simulation/templates/structures/syrac/corral.xml:5
+#: simulation/templates/structures/theb/corral.xml:5
+msgid "Epaulos"
+msgstr "畜栏"
+
+#: simulation/templates/structures/athen/defense_tower.xml:5
+#: simulation/templates/structures/epir/defense_tower.xml:5
+#: simulation/templates/structures/mace/defense_tower.xml:9
+#: simulation/templates/structures/ptol/defense_tower.xml:9
+#: simulation/templates/structures/sele/defense_tower.xml:9
+#: simulation/templates/structures/spart/defense_tower.xml:9
+#: simulation/templates/structures/syrac/defense_tower.xml:9
+#: simulation/templates/structures/theb/defense_tower.xml:9
+msgid "Pyrgion"
+msgstr "边防箭塔"
+
+#: simulation/templates/structures/athen/dock.xml:9
+#: simulation/templates/structures/epir/dock.xml:12
+#: simulation/templates/structures/mace/dock.xml:9
+#: simulation/templates/structures/syrac/dock.xml:9
+msgid "Limen"
+msgstr "港口"
+
+#: simulation/templates/structures/athen/dock.xml:10
+msgid "Trade was vital for Athens' economy. The poor quality of the soil in Greece made it difficult for Athens to produce enough food for its population. To meet the high demand, the required grain was imported from Egypt and the Athenian colonies along the Black Sea. Fish from the nearby Aegean Sea was also a common way to supplement the Athenian diet."
+msgstr "贸易对雅典经济至关重要。希腊贫瘠的土壤使雅典难以生产足够的粮食来养活人口。为满足庞大需求，雅典不得不从埃及和黑海沿岸的雅典殖民地进口所需谷物，来自邻近爱琴海的鱼类也是雅典人日常饮食的重要补充。"
+
+#: simulation/templates/structures/athen/erechtheion.xml:8
+msgid "Erechtheion"
+msgstr "厄瑞克忒翁神庙"
+
+#: simulation/templates/structures/athen/farmstead.xml:12
+#: simulation/templates/structures/athen/granary.xml:12
+#: simulation/templates/structures/epir/farmstead.xml:12
+#: simulation/templates/structures/epir/granary.xml:12
+#: simulation/templates/structures/farmstead_greek.xml:10
+#: simulation/templates/structures/mace/farmstead.xml:12
+#: simulation/templates/structures/mace/granary.xml:12
+#: simulation/templates/structures/ptol/farmstead.xml:12
+#: simulation/templates/structures/ptol/granary.xml:12
+#: simulation/templates/structures/sele/farmstead.xml:12
+#: simulation/templates/structures/sele/granary.xml:12
+#: simulation/templates/structures/spart/farmstead.xml:12
+#: simulation/templates/structures/spart/granary.xml:12
+#: simulation/templates/structures/syrac/farmstead.xml:12
+#: simulation/templates/structures/syrac/granary.xml:12
+#: simulation/templates/structures/theb/farmstead.xml:12
+#: simulation/templates/structures/theb/granary.xml:12
+msgid "Epoikion"
+msgstr "粮仓"
+
+#: simulation/templates/structures/athen/field.xml:5
+#: simulation/templates/structures/epir/field.xml:5
+#: simulation/templates/structures/mace/field.xml:5
+#: simulation/templates/structures/ptol/field.xml:5
+#: simulation/templates/structures/spart/field.xml:5
+#: simulation/templates/structures/syrac/field.xml:5
+msgid "Agros"
+msgstr "农田"
+
+#: simulation/templates/structures/athen/field_cash_crops.xml:5
+#: simulation/templates/structures/brit/field_cash_crops.xml:5
+#: simulation/templates/structures/cart/field_cash_crops.xml:5
+#: simulation/templates/structures/epir/field_cash_crops.xml:5
+#: simulation/templates/structures/gala/field_cash_crops.xml:5
+#: simulation/templates/structures/gaul/field_cash_crops.xml:5
+#: simulation/templates/structures/goth/field_cash_crops.xml:5
+#: simulation/templates/structures/huns/field_cash_crops.xml:5
+#: simulation/templates/structures/iber/field_cash_crops.xml:5
+#: simulation/templates/structures/imp/field_cash_crops.xml:5
+#: simulation/templates/structures/kush/field_cash_crops.xml:5
+#: simulation/templates/structures/mace/field_cash_crops.xml:5
+#: simulation/templates/structures/ptol/field_cash_crops.xml:5
+#: simulation/templates/structures/rome/field_cash_crops.xml:5
+#: simulation/templates/structures/sele/field_cash_crops.xml:5
+#: simulation/templates/structures/spart/field_cash_crops.xml:5
+#: simulation/templates/structures/syrac/field_cash_crops.xml:5
+#: simulation/templates/structures/theb/field_cash_crops.xml:5
+#: simulation/templates/structures/xion/field_cash_crops.xml:5
+msgid "Ampelónas"
+msgstr "葡萄园"
+
+#: simulation/templates/structures/athen/forge.xml:5
+#: simulation/templates/structures/epir/forge.xml:5
+#: simulation/templates/structures/mace/forge.xml:5
+#: simulation/templates/structures/ptol/forge.xml:5
+#: simulation/templates/structures/sele/forge.xml:5
+#: simulation/templates/structures/syrac/forge.xml:9
+msgid "Chalkeōn"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/athen/fortress.xml:14
+#: simulation/templates/structures/epir/fortress.xml:9
+#: simulation/templates/structures/mace/fortress.xml:9
+#: simulation/templates/structures/ptol/fortress.xml:9
+#: simulation/templates/structures/sele/fortress.xml:9
+#: simulation/templates/structures/syrac/fortress.xml:9
+#: simulation/templates/structures/theb/fortress.xml:9
+msgid "Phrourion"
+msgstr "堡垒"
+
+#: simulation/templates/structures/athen/fortress.xml:15
+msgid "Train Scythian Mercenary Archers. Garrison up to 20 soldiers inside for stout defense."
+msgstr "训练斯基泰雇佣弓箭手。内部最多可驻扎 20 名士兵以提供坚固防御。"
+
+#: simulation/templates/structures/athen/house.xml:5
+#: simulation/templates/structures/epir/house.xml:5
+#: simulation/templates/structures/mace/house.xml:5
+#: simulation/templates/structures/ptol/house.xml:15
+#: simulation/templates/structures/sele/house.xml:8
+#: simulation/templates/structures/spart/house.xml:5
+#: simulation/templates/structures/syrac/house.xml:5
+#: simulation/templates/structures/theb/house.xml:5
+msgid "Oikos"
+msgstr "住宅"
+
+#: simulation/templates/structures/athen/house.xml:6
+msgid "Evidence shows that Athenian houses frequently had a second story and sometimes a sort of tower, however this latter feature was more likely to be found in the countryside. Inside the house, the walls were usually whitewashed, while the floor was made of simple packed earth or paving stones. Windows were small and built very close to the ceiling, ostensibly to allow heat to escape, but this also discouraged outsiders from invading the home.\\n\\nA Greek household, or oikos, usually housed extended family with grandparents, parents, sons, their wives, children, unmarried daughters, and slaves if they were wealthy enough to own them. However, only the most trusted slaves would live in the main house and the rest would be quartered in a separate building, possibly with the animals.\\n\\nThe houses of the middle and upper class were built around a central courtyard that led off to the different rooms such as storerooms, the andrôn where the man hosted his symposium (parties), and the gynaikôn or women’s quarters. It is debated whether the gynaikôn was where the women lived in to or whether it was where they worked and spent their free time. However, there is some literary evidence to support the former."
+msgstr "考古证据表明，雅典住宅通常建有二层，有时还带有类似塔楼的结构（后者多见于乡村）。屋内墙面多刷成白色，地面则由简单的夯土或石板铺成。窗户狭小且位置紧贴天花板，表面上是为了散热，同时也能防止外人闯入。\\n\\n 一个希腊家庭（oikos）通常由祖父母、父母、儿子及其妻子、子女、未婚女儿组成，富裕家庭还包括奴隶；不过只有最受信任的奴隶能住在主宅内，其余奴隶则被安置在单独的建筑中，有时甚至与牲畜同住。\\n\\n 中上阶层的住宅围绕中央庭院建造，四周通往储藏室、男主人举办宴饮（symposium）的男宾厅（andron）以及女眷内室（gynaikon）。关于女眷内室究竟是女性日常居住之处，还是仅作劳作与闲暇之所，学界尚有争论，但部分文献支持前一种说法。"
+
+#: simulation/templates/structures/athen/market.xml:5
+#: simulation/templates/structures/athen/market_stall.xml:5
+#: simulation/templates/structures/epir/market.xml:5
+#: simulation/templates/structures/epir/market_stall.xml:5
+#: simulation/templates/structures/mace/market.xml:5
+#: simulation/templates/structures/mace/market_stall.xml:5
+#: simulation/templates/structures/ptol/market.xml:9
+#: simulation/templates/structures/ptol/market_stall.xml:5
+#: simulation/templates/structures/sele/market.xml:9
+#: simulation/templates/structures/sele/market_stall.xml:5
+#: simulation/templates/structures/spart/market.xml:8
+#: simulation/templates/structures/spart/market_stall.xml:5
+#: simulation/templates/structures/syrac/market.xml:5
+#: simulation/templates/structures/syrac/market_stall.xml:5
+#: simulation/templates/structures/theb/market.xml:5
+#: simulation/templates/structures/theb/market_stall.xml:5
+msgid "Emporion"
+msgstr "集市"
+
+#: simulation/templates/structures/athen/market.xml:6
+msgid "Athenians traded at the agora, a large marketplace, or emporion, in the heart of the city. They bought staple foods, jewelry, slaves, and other commodities. In return, they sold local products such as olive oil, wine, grapes, honey, and silver. Athenian pottery was especially popular and widely sought after by customers from all throughout the known world, as it was renowned for its high artistic and functional qualities. The manufacture of this pottery was unique to the Greek, especially Athenian, culture."
+msgstr "雅典人在位于城市中心的大型市场——阿哥拉（agora）或商港集市（emporion）进行贸易。他们在此购买主食、珠宝、奴隶及其他商品，同时出售橄榄油、葡萄酒、葡萄、蜂蜜和白银等本地特产。雅典陶器以其卓越的艺术价值与实用性闻名遐迩，深受当时已知世界各地买家的追捧，其制作工艺更是希腊（尤其是雅典）文化的独特结晶。"
+
+#: simulation/templates/structures/athen/outpost.xml:5
+#: simulation/templates/structures/epir/outpost.xml:5
+#: simulation/templates/structures/mace/outpost.xml:5
+#: simulation/templates/structures/ptol/outpost.xml:5
+#: simulation/templates/structures/sele/outpost.xml:5
+#: simulation/templates/structures/spart/outpost.xml:5
+#: simulation/templates/structures/theb/outpost.xml:5
+msgid "Prophýlagma"
+msgstr "前哨塔"
+
+#: simulation/templates/structures/athen/outpost_stone.xml:5
+#: simulation/templates/structures/syrac/sentry_tower.xml:5
+msgid "Pyrgidion"
+msgstr "哨塔"
+
+#: simulation/templates/structures/athen/prytaneion.xml:33
+msgid "Prytaneion"
+msgstr "议会大厅"
+
+#: simulation/templates/structures/athen/prytaneion.xml:34
+msgid "Council Chamber"
+msgstr "议会大厅"
+
+#: simulation/templates/structures/athen/prytaneion.xml:35
+msgid "Council"
+msgstr "议会"
+
+#: simulation/templates/structures/athen/prytaneion.xml:35
+#: simulation/templates/structures/gala/assembly.xml:22
+#: simulation/templates/structures/gaul/assembly.xml:22
+#: simulation/templates/structures/han/gate.xml:16
+#: simulation/templates/structures/kush/pyramid_1.xml:37
+#: simulation/templates/structures/kush/pyramid_2.xml:37
+#: simulation/templates/structures/maur/elephant_stable.xml:15
+#: simulation/templates/structures/pers/ice_house.xml:31
+#: simulation/templates/structures/pyramid_meroitic_1.xml:41
+#: simulation/templates/structures/pyramid_meroitic_2.xml:41
+#: simulation/templates/structures/scyth/royal_yurt.xml:74
+#: simulation/templates/structures/syrac/library.xml:11
+#: simulation/templates/structures/xion/royal_yurt.xml:74
+msgid "-City"
+msgstr "-城市"
+
+#: simulation/templates/structures/athen/prytaneion.xml:35
+#: simulation/templates/structures/cimb/totem.xml:34
+#: simulation/templates/structures/gala/assembly.xml:22
+#: simulation/templates/structures/gala/defense_tower.xml:6
+#: simulation/templates/structures/gaul/assembly.xml:22
+#: simulation/templates/structures/gaul/defense_tower.xml:6
+#: simulation/templates/structures/iber/defense_tower.xml:12
+#: simulation/templates/structures/imp/barracks_aux.xml:23
+#: simulation/templates/structures/kush/pyramid_2.xml:37
+#: simulation/templates/structures/pyramid_meroitic_2.xml:41
+#: simulation/templates/structures/sueb/totem.xml:34
+#: simulation/templates/structures/syrac/library.xml:11
+#: simulation/templates/template_structure_civic_royal_stoa.xml:41
+#: simulation/templates/template_structure_civic_temple.xml:35
+#: simulation/templates/template_structure_economic_market.xml:51
+#: simulation/templates/template_structure_economic_market_stall.xml:44
+#: simulation/templates/template_structure_military_embassy.xml:24
+#: simulation/templates/template_structure_military_forge.xml:36
+#: simulation/templates/template_structure_military_kennel.xml:27
+#: simulation/templates/template_structure_resource_statue.xml:34
+msgid "Town"
+msgstr "城镇"
+
+#: simulation/templates/structures/athen/prytaneion.xml:44
+msgid "Train Heroes. Research special technologies. Garrison a Hero inside for fast healing."
+msgstr "训练英雄、研发特殊科技。将英雄驻扎在内可快速治疗。"
+
+#: simulation/templates/structures/athen/range.xml:9
+#: simulation/templates/structures/mace/range.xml:9
+#: simulation/templates/structures/sele/range.xml:9
+#: simulation/templates/structures/spart/range.xml:10
+#: simulation/templates/structures/syrac/range.xml:9
+#: simulation/templates/structures/theb/range.xml:9
+msgid "Stratopedon tōn Psilōn"
+msgstr "靶场"
+
+#: simulation/templates/structures/athen/shipyard.xml:15
+#: simulation/templates/structures/epir/shipyard.xml:12
+#: simulation/templates/structures/mace/shipyard.xml:12
+#: simulation/templates/structures/ptol/shipyard.xml:12
+#: simulation/templates/structures/sele/shipyard.xml:12
+#: simulation/templates/structures/spart/shipyard.xml:12
+#: simulation/templates/structures/syrac/shipyard.xml:12
+#: simulation/templates/structures/theb/shipyard.xml:12
+msgid "Neōsoikoi"
+msgstr "船棚"
+
+#: simulation/templates/structures/athen/stable.xml:5
+#: simulation/templates/structures/epir/stable.xml:5
+#: simulation/templates/structures/mace/stable.xml:5
+#: simulation/templates/structures/ptol/stable.xml:9
+#: simulation/templates/structures/sele/stable.xml:5
+#: simulation/templates/structures/spart/stable.xml:5
+#: simulation/templates/structures/syrac/stable.xml:5
+#: simulation/templates/structures/theb/stable.xml:5
+msgid "Hippōn"
+msgstr "马厩"
+
+#: simulation/templates/structures/athen/statue.xml:5
+msgid "Athena Promachos"
+msgstr "雅典娜·普罗玛科斯雕像"
+
+#: simulation/templates/structures/athen/stoa_buildable.xml:8
+msgid "Stoa Poikile"
+msgstr "绘廊"
+
+#: simulation/templates/structures/athen/stoa_buildable.xml:9
+msgid "Painted Stoa"
+msgstr "彩绘柱廊"
+
+#: simulation/templates/structures/athen/stoa_great.xml:9
+msgid "Stoa Basileios"
+msgstr "王政柱廊"
+
+#: simulation/templates/structures/athen/stoa_great.xml:10
+#: simulation/templates/template_structure_civic_royal_stoa.xml:33
+#: simulation/templates/template_structure_civic_royal_stoa.xml:34
+msgid "Royal Stoa"
+msgstr "皇家柱廊"
+
+#: simulation/templates/structures/athen/storehouse.xml:5
+#: simulation/templates/structures/epir/storehouse.xml:5
+#: simulation/templates/structures/mace/storehouse.xml:5
+#: simulation/templates/structures/ptol/storehouse.xml:9
+#: simulation/templates/structures/sele/storehouse.xml:5
+#: simulation/templates/structures/spart/storehouse.xml:9
+#: simulation/templates/structures/syrac/storehouse.xml:8
+#: simulation/templates/structures/theb/storehouse.xml:5
+msgid "Apothēkē"
+msgstr "仓库"
+
+#: simulation/templates/structures/athen/temple.xml:8
+#: simulation/templates/structures/ptol/temple.xml:12
+#: simulation/templates/structures/ptol/temple_2.xml:11
+#: simulation/templates/structures/sele/temple.xml:8
+#: simulation/templates/structures/shrine_greek_02.xml:9
+#: simulation/templates/structures/spart/temple.xml:8
+#: simulation/templates/structures/syrac/temple.xml:8
+#: simulation/templates/structures/syrac/temple_archaic.xml:8
+#: simulation/templates/structures/theb/temple.xml:8
+msgid "Naos"
+msgstr "神庙"
+
+#: simulation/templates/structures/athen/wall_gate.xml:9
+#: simulation/templates/structures/epir/wall_gate.xml:9
+#: simulation/templates/structures/mace/wall_gate.xml:9
+#: simulation/templates/structures/ptol/wall_gate.xml:9
+#: simulation/templates/structures/sele/wall_gate.xml:9
+#: simulation/templates/structures/spart/wall_gate.xml:9
+#: simulation/templates/structures/syrac/wall_gate.xml:9
+#: simulation/templates/structures/theb/wall_gate.xml:9
+msgid "Pylai"
+msgstr "城门"
+
+#: simulation/templates/structures/athen/wall_gate.xml:10
+#: simulation/templates/structures/athen/wall_long.xml:10
+#: simulation/templates/structures/athen/wall_medium.xml:10
+#: simulation/templates/structures/athen/wall_short.xml:10
+#: simulation/templates/structures/athen/wall_tower.xml:10
+#: simulation/templates/structures/athen/wallset_stone.xml:6
+msgid ""
+"The idea to build a corridor of walls from Athens to the sea was probably first proposed by the politician Themistocles after Athens was partially destroyed during the second Persian invasion. While the curtain walls around the city were constructed right away, the famous Long Walls would not come into being until 20 years later, around 460 BC.\n"
+"\n"
+"The two Long Walls each measuring 6 kilometers in length, stood parallel, 200 meters apart, protecting the passage to Athens' port, Piraeus. Another wall further to the east was also constructed towards another smaller port called Phaleron, forming a triangle enclosed by the walls and the shore that could be used for agriculture. The entire Athenian wall system was over 25 kilometers long, around 3 meters wide, and 9 meters high, and became a majestic symbol for Athens' power and dominance.\n"
+"\n"
+"The walls formed a key point in their war strategy; the Athenians could avoid fighting their enemies on land and instead rely on their powerful navy to engage in combat with them on the open sea or to raid the enemy coastline. And in case of a siege, Athens' naval superiority ensured access to grain shipments from the Athenian colonies along the Black Sea, making the city nigh impregnable.\n"
+"\n"
+"This strategy worked well, however, only as long as Athenian ships were able to provide a constant inflow of food. For example, when the Athenian fleet was annihilated at Aegospotami (405 BC) in the Peloponnesian War, the besieged city of Athens' was cut off from food supplies and had no choice but to surrender."
+msgstr ""
+"修建一条从雅典通往海滨的城墙走廊的构想，最早可能由政治家地米斯托克利在第二次波斯入侵部分摧毁雅典后提出。虽然城周的幕墙随即动工，但著名的“长墙”直到约 20 年后（公元前 460 年前后）才正式建成。\n"
+"\n"
+"两条长墙各自长约 6 公里，相距 200 米平行延伸，守护着通往雅典港口比雷埃夫斯的通道；东侧还另筑一墙通往小港法勒隆，与海岸线围成一片可用于耕作的三角形地带。整套雅典城墙体系全长逾 25 公里、宽约 3 米、高约 9 米，成为雅典强盛霸权的宏伟象征。\n"
+"\n"
+"这套城墙是雅典战争战略的核心支柱：雅典人得以避开陆地决战，转而依靠强大的海军在公海迎敌或袭扰敌方海岸；即便遭遇围城，海上优势也能确保黑海殖民地的运粮船源源不断驶入，使雅典几乎固若金汤。\n"
+"\n"
+"然而，这一战略唯有在雅典舰队能够持续保障粮食输入时才奏效。当伯罗奔尼撒战争中雅典舰队于埃戈斯波塔米战役（公元前 405 年）全军覆没后，被围困的雅典城断绝了粮道，最终别无选择只能投降。"
+
+#: simulation/templates/structures/athen/wall_long.xml:9
+#: simulation/templates/structures/athen/wall_medium.xml:9
+#: simulation/templates/structures/athen/wall_short.xml:9
+#: simulation/templates/structures/athen/wallset_stone.xml:5
+#: simulation/templates/structures/epir/wall_long.xml:10
+#: simulation/templates/structures/epir/wall_medium.xml:10
+#: simulation/templates/structures/epir/wall_short.xml:10
+#: simulation/templates/structures/epir/wallset_stone.xml:5
+#: simulation/templates/structures/mace/wall_long.xml:9
+#: simulation/templates/structures/mace/wall_medium.xml:9
+#: simulation/templates/structures/mace/wall_short.xml:9
+#: simulation/templates/structures/mace/wallset_stone.xml:5
+#: simulation/templates/structures/ptol/wall_long.xml:9
+#: simulation/templates/structures/ptol/wall_medium.xml:9
+#: simulation/templates/structures/ptol/wall_short.xml:9
+#: simulation/templates/structures/ptol/wallset_stone.xml:5
+#: simulation/templates/structures/sele/wall_long.xml:9
+#: simulation/templates/structures/sele/wall_medium.xml:9
+#: simulation/templates/structures/sele/wall_short.xml:9
+#: simulation/templates/structures/spart/wall_long.xml:9
+#: simulation/templates/structures/spart/wall_medium.xml:9
+#: simulation/templates/structures/spart/wall_short.xml:9
+#: simulation/templates/structures/spart/wallset_stone.xml:5
+#: simulation/templates/structures/syrac/wall_long.xml:9
+#: simulation/templates/structures/syrac/wall_medium.xml:9
+#: simulation/templates/structures/syrac/wall_short.xml:9
+#: simulation/templates/structures/syrac/wallset_stone.xml:5
+#: simulation/templates/structures/theb/wall_long.xml:9
+#: simulation/templates/structures/theb/wall_medium.xml:9
+#: simulation/templates/structures/theb/wall_short.xml:9
+#: simulation/templates/structures/theb/wallset_stone.xml:5
+msgid "Teichos"
+msgstr "城墙"
+
+#: simulation/templates/structures/athen/wall_tower.xml:9
+#: simulation/templates/structures/epir/wall_tower.xml:9
+#: simulation/templates/structures/mace/wall_tower.xml:9
+#: simulation/templates/structures/ptol/wall_tower.xml:9
+#: simulation/templates/structures/sele/wall_tower.xml:9
+#: simulation/templates/structures/spart/wall_tower.xml:9
+#: simulation/templates/structures/syrac/wall_tower.xml:9
+#: simulation/templates/structures/theb/wall_tower.xml:9
+msgid "Pyrgos"
+msgstr "城垣塔"
+
+#: simulation/templates/structures/athen/wonder.xml:9
+msgid "Parthenōn"
+msgstr "帕特农神庙"
+
+#: simulation/templates/structures/brit/arsenal.xml:12
+#: simulation/templates/structures/gala/arsenal.xml:12
+#: simulation/templates/structures/gaul/arsenal.xml:12
+msgid "Miletucerdon"
+msgstr "攻城军械库"
+
+#: simulation/templates/structures/brit/barracks.xml:12
+msgid "Coriosessa"
+msgstr "兵营"
+
+#: simulation/templates/structures/brit/civil_centre.xml:12
+msgid "Tigernotreba"
+msgstr "市政中心"
+
+#: simulation/templates/structures/brit/corral.xml:9
+#: simulation/templates/structures/gala/corral.xml:9
+#: simulation/templates/structures/gaul/corral.xml:9
+msgid "Cagion"
+msgstr "畜栏"
+
+#: simulation/templates/structures/brit/crannog.xml:12
+msgid "Island Settlement"
+msgstr "海岛市政厅"
+
+#: simulation/templates/structures/brit/crannog.xml:15
+msgid "Increase population limit and defend waterways."
+msgstr "提升人口上限并保卫水道。"
+
+#: simulation/templates/structures/brit/crannog.xml:16
+msgid "Cranogion"
+msgstr "海岛市政厅"
+
+#: simulation/templates/structures/brit/defense_tower.xml:5
+#: simulation/templates/structures/brit/wall_tower.xml:10
+#: simulation/templates/structures/gala/defense_tower.xml:5
+#: simulation/templates/structures/gala/wall_tower.xml:10
+#: simulation/templates/structures/gaul/defense_tower.xml:5
+#: simulation/templates/structures/gaul/wall_tower.xml:10
+msgid "Uxelon"
+msgstr "防御塔"
+
+#: simulation/templates/structures/brit/dock.xml:12
+#: simulation/templates/structures/gala/dock.xml:12
+#: simulation/templates/structures/gaul/dock.xml:12
+#: simulation/templates/structures/huns/dock.xml:12
+#: simulation/templates/structures/xion/dock.xml:12
+msgid "Counos"
+msgstr "码头"
+
+#: simulation/templates/structures/brit/dock.xml:13
+#: simulation/templates/structures/gala/dock.xml:13
+#: simulation/templates/structures/gaul/dock.xml:13
+#: simulation/templates/structures/iber/dock.xml:13
+#: simulation/templates/structures/kush/dock.xml:10
+#: simulation/templates/template_structure_military.xml:5
+#: simulation/templates/template_structure_military_army_camp.xml:63
+#: simulation/templates/template_structure_military_shipyard.xml:35
+msgid "Military"
+msgstr "军事"
+
+#: simulation/templates/structures/brit/dock.xml:13
+#: simulation/templates/structures/gala/dock.xml:13
+#: simulation/templates/structures/gaul/dock.xml:13
+#: simulation/templates/structures/iber/dock.xml:13
+#: simulation/templates/structures/kush/dock.xml:10
+#: simulation/templates/template_structure_military_shipyard.xml:35
+msgid "Shipyard"
+msgstr "造船厂"
+
+#: simulation/templates/structures/brit/farmstead.xml:5
+#: simulation/templates/structures/brit/granary.xml:5
+#: simulation/templates/structures/gala/farmstead.xml:5
+#: simulation/templates/structures/gala/granary.xml:5
+#: simulation/templates/structures/gaul/farmstead.xml:5
+#: simulation/templates/structures/gaul/granary.xml:5
+msgid "Buta"
+msgstr "粮仓"
+
+#: simulation/templates/structures/brit/field.xml:5
+#: simulation/templates/structures/gala/field.xml:5
+#: simulation/templates/structures/gaul/field.xml:5
+msgid "Olca"
+msgstr "农田"
+
+#: simulation/templates/structures/brit/forge.xml:5
+#: simulation/templates/structures/gala/forge.xml:5
+#: simulation/templates/structures/gaul/forge.xml:5
+msgid "Gobanion"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/brit/forge.xml:12
+#: simulation/templates/structures/gala/forge.xml:12
+#: simulation/templates/structures/gaul/forge.xml:12
+#: simulation/templates/structures/iber/forge.xml:6
+#: simulation/templates/structures/imp/temple_vesta.xml:37
+#: simulation/templates/structures/rome/temple_vesta.xml:37
+msgid "-Town"
+msgstr "-城镇"
+
+#: simulation/templates/structures/brit/forge.xml:12
+#: simulation/templates/structures/gala/forge.xml:12
+#: simulation/templates/structures/gaul/forge.xml:12
+#: simulation/templates/structures/han/gate.xml:16
+#: simulation/templates/structures/huns/house.xml:18
+#: simulation/templates/structures/huns/palisades_rocks_fort.xml:45
+#: simulation/templates/structures/iber/forge.xml:6
+#: simulation/templates/structures/imp/temple_vesta.xml:37
+#: simulation/templates/structures/kush/pyramid_1.xml:37
+#: simulation/templates/structures/maur/elephant_stable.xml:15
+#: simulation/templates/structures/pers/ice_house.xml:31
+#: simulation/templates/structures/pyramid_meroitic_1.xml:41
+#: simulation/templates/structures/rome/temple_vesta.xml:37
+#: simulation/templates/structures/scyth/palisades_rocks_fort.xml:45
+#: simulation/templates/structures/scyth/royal_yurt.xml:74
+#: simulation/templates/structures/xion/house.xml:18
+#: simulation/templates/structures/xion/palisades_rocks_fort.xml:45
+#: simulation/templates/structures/xion/royal_yurt.xml:74
+#: simulation/templates/template_structure_civic_house.xml:37
+#: simulation/templates/template_structure_defensive_defense_tower.xml:83
+#: simulation/templates/template_structure_defensive_outpost.xml:83
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:42
+#: simulation/templates/template_structure_economic_dock.xml:37
+#: simulation/templates/template_structure_economic_farmstead.xml:48
+#: simulation/templates/template_structure_economic_granary.xml:48
+#: simulation/templates/template_structure_economic_storehouse.xml:44
+#: simulation/templates/template_structure_military_barracks.xml:36
+#: simulation/templates/template_structure_military_range.xml:39
+#: simulation/templates/template_structure_military_shipyard.xml:35
+#: simulation/templates/template_structure_military_stable.xml:39
+#: simulation/templates/template_structure_resource_corral.xml:37
+msgid "Village"
+msgstr "乡村"
+
+#: simulation/templates/structures/brit/fortress.xml:12
+msgid "Broch"
+msgstr "石塔"
+
+#: simulation/templates/structures/brit/fortress.xml:13
+msgid "Train Brythonic heroes and champions. Construct siege rams."
+msgstr "训练不列颠英雄和冠勇。制造攻城车。"
+
+#: simulation/templates/structures/brit/house.xml:9
+#: simulation/templates/structures/gala/house.xml:9
+#: simulation/templates/structures/gaul/house.xml:9
+msgid "Tegia"
+msgstr "住宅"
+
+#: simulation/templates/structures/brit/kennel.xml:5
+msgid "Cunattegia"
+msgstr "军犬营"
+
+#: simulation/templates/structures/brit/market.xml:12
+#: simulation/templates/structures/brit/market_stall.xml:5
+#: simulation/templates/structures/gala/market.xml:12
+#: simulation/templates/structures/gala/market_stall.xml:5
+#: simulation/templates/structures/gaul/market.xml:12
+#: simulation/templates/structures/gaul/market_stall.xml:5
+msgid "Magos"
+msgstr "集市"
+
+#: simulation/templates/structures/brit/outpost.xml:5
+#: simulation/templates/structures/gala/outpost.xml:5
+#: simulation/templates/structures/gaul/outpost.xml:5
+msgid "Antosolicon"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/brit/range.xml:9
+#: simulation/templates/structures/gala/range.xml:9
+#: simulation/templates/structures/gaul/range.xml:9
+msgid "Budinadon"
+msgstr "靶场"
+
+#: simulation/templates/structures/brit/rotarymill.xml:5
+#: simulation/templates/structures/farmstead_temperate_europe.xml:9
+msgid "Melonas"
+msgstr "磨坊"
+
+#: simulation/templates/structures/brit/stable.xml:5
+#: simulation/templates/structures/gala/stable.xml:9
+#: simulation/templates/structures/gaul/stable.xml:9
+msgid "Eposton"
+msgstr "马厩"
+
+#: simulation/templates/structures/brit/statue.xml:6
+#: simulation/templates/structures/cart/statue.xml:6
+#: simulation/templates/structures/gala/statue.xml:6
+#: simulation/templates/structures/gaul/statue.xml:6
+#: simulation/templates/structures/huns/temple.xml:7
+#: simulation/templates/structures/huns/temple.xml:20
+#: simulation/templates/structures/yayo/shrine_statue.xml:27
+#: simulation/templates/template_structure_resource_statue.xml:9
+#: simulation/templates/template_structure_resource_statue.xml:34
+msgid "CultStatue"
+msgstr "神像"
+
+#: simulation/templates/structures/brit/statue.xml:16
+#: simulation/templates/structures/gala/statue.xml:16
+#: simulation/templates/structures/gaul/statue.xml:16
+msgid "Deluos"
+msgstr "圣祠"
+
+#: simulation/templates/structures/brit/stonehenge.xml:9
+#: simulation/templates/structures/goth/wonder.xml:9
+#: simulation/templates/structures/wonders/stonehenge.xml:8
+msgid "Stonehenge"
+msgstr "巨石阵"
+
+#: simulation/templates/structures/brit/storehouse.xml:5
+#: simulation/templates/structures/gala/storehouse.xml:5
+#: simulation/templates/structures/gaul/storehouse.xml:5
+msgid "Capanon"
+msgstr "仓库"
+
+#: simulation/templates/structures/brit/temple.xml:17
+#: simulation/templates/structures/gala/temple.xml:17
+#: simulation/templates/structures/gaul/temple.xml:17
+msgid "Nemeton"
+msgstr "神庙"
+
+#: simulation/templates/structures/brit/wall_gate.xml:9
+#: simulation/templates/structures/gala/wall_gate.xml:9
+#: simulation/templates/structures/gaul/wall_gate.xml:9
+#: simulation/templates/structures/goth/wall_gate.xml:9
+msgid "Duoricos"
+msgstr "城门"
+
+#: simulation/templates/structures/brit/wall_long.xml:9
+#: simulation/templates/structures/brit/wall_medium.xml:9
+#: simulation/templates/structures/brit/wall_short.xml:9
+#: simulation/templates/structures/brit/wallset_stone.xml:5
+#: simulation/templates/structures/gala/wall_long.xml:9
+#: simulation/templates/structures/gala/wall_medium.xml:9
+#: simulation/templates/structures/gala/wall_short.xml:9
+#: simulation/templates/structures/gala/wallset_stone.xml:5
+#: simulation/templates/structures/gaul/wall_long.xml:9
+#: simulation/templates/structures/gaul/wall_medium.xml:9
+#: simulation/templates/structures/gaul/wall_short.xml:9
+#: simulation/templates/structures/gaul/wallset_stone.xml:5
+#: simulation/templates/structures/goth/wall_long.xml:9
+#: simulation/templates/structures/goth/wall_medium.xml:9
+msgid "Rate"
+msgstr "城墙"
+
+#: simulation/templates/structures/brit/wonder.xml:9
+#: simulation/templates/structures/wonders/uffington_horse.xml:9
+msgid "Uffington White Horse"
+msgstr "乌弗顿白马"
+
+#: simulation/templates/structures/cart/arsenal.xml:9
+msgid "Carthaginian Arsenal"
+msgstr "迦太基兵工厂"
+
+#: simulation/templates/structures/cart/barracks.xml:15
+msgid "Citizen Barracks"
+msgstr "公民兵营"
+
+#: simulation/templates/structures/cart/barracks.xml:16
+msgid "Maḥanēt"
+msgstr "兵营"
+
+#: simulation/templates/structures/cart/barracks.xml:17
+msgid "Train North African citizen-soldiers. Research improvements for North African units."
+msgstr "训练北非公民士兵。研发北非单位的强化科技。"
+
+#: simulation/templates/structures/cart/civil_centre.xml:8
+msgid "Merkāz"
+msgstr "市政中心"
+
+#: simulation/templates/structures/cart/corral.xml:9
+msgid "Rēfet"
+msgstr "畜栏"
+
+#: simulation/templates/structures/cart/defense_tower.xml:5
+#: simulation/templates/structures/cart/wall_tower.xml:12
+msgid "Mijdil"
+msgstr "边防箭塔"
+
+#: simulation/templates/structures/cart/dock.xml:12
+msgid "Namel"
+msgstr "码头"
+
+#: simulation/templates/structures/cart/elephant_stable.xml:5
+msgid "Carthaginian Elephant Stables"
+msgstr "迦太基象厩"
+
+#: simulation/templates/structures/cart/embassy.xml:19
+#: simulation/templates/structures/cart/embassy.xml:20
+#: simulation/templates/template_structure_military_embassy.xml:24
+#: simulation/templates/template_structure_military_embassy.xml:32
+#: simulation/templates/template_structure_military_embassy.xml:33
+msgid "Embassy"
+msgstr "联盟使馆"
+
+#: simulation/templates/structures/cart/embassy.xml:21
+msgid "Hire mercenaries."
+msgstr "雇佣雇佣兵。"
+
+#: simulation/templates/structures/cart/embassy_celtic.xml:20
+msgid "Celtic Embassy"
+msgstr "凯尔特使馆"
+
+#: simulation/templates/structures/cart/embassy_celtic.xml:21
+msgid "Celtic"
+msgstr "凯尔特"
+
+#: simulation/templates/structures/cart/embassy_celtic.xml:24
+msgid "Build one to unlock hiring Celtic mercenaries. Research improvements for these mercenaries. Can be built in Allied territory."
+msgstr "建造一座以解锁雇佣凯尔特雇佣兵。研发这些雇佣兵的强化科技。可建在盟友领土内。"
+
+#: simulation/templates/structures/cart/embassy_iberian.xml:13
+msgid "Iberian Embassy"
+msgstr "伊比利亚使馆"
+
+#: simulation/templates/structures/cart/embassy_iberian.xml:14
+msgid "Build one to unlock hiring Iberian mercenaries. Research improvements for these mercenaries. Can be built in Allied territory."
+msgstr "建造一座以解锁雇佣伊比利亚雇佣兵。研发这些雇佣兵的强化科技。可建在盟友领土内。"
+
+#: simulation/templates/structures/cart/embassy_iberian.xml:16
+msgid "Iberian"
+msgstr "伊比利亚"
+
+#: simulation/templates/structures/cart/embassy_italic.xml:17
+msgid "Italian Embassy"
+msgstr "意大利大使馆"
+
+#: simulation/templates/structures/cart/embassy_italic.xml:18
+#: simulation/templates/structures/merc/camp_italy.xml:5
+msgid "Italian"
+msgstr "意大利语"
+
+#: simulation/templates/structures/cart/embassy_italic.xml:21
+msgid "Build one to unlock hiring Italian mercenaries. Research improvements for these mercenaries. Can be built in Allied territory."
+msgstr "建造一座以解锁雇佣意大利雇佣兵。研发这些雇佣兵的强化科技。可建在盟友领土内。"
+
+#: simulation/templates/structures/cart/farmstead.xml:10
+#: simulation/templates/structures/cart/granary.xml:10
+msgid "Aḥuzāh"
+msgstr "粮仓"
+
+#: simulation/templates/structures/cart/field.xml:5
+msgid "Šadd"
+msgstr "农田"
+
+#: simulation/templates/structures/cart/fortress.xml:9
+msgid "Blockhouse Fort"
+msgstr "木垒"
+
+#: simulation/templates/structures/cart/fortress.xml:10
+msgid "Ḥamet"
+msgstr "要塞"
+
+#: simulation/templates/structures/cart/house.xml:9
+msgid "Bet"
+msgstr "住宅"
+
+#: simulation/templates/structures/cart/house.xml:17
+msgid "Upgrade this house to an Apartment bloc, which has greater health and population bonus."
+msgstr "将此住宅升级为公寓楼，拥有更高的生命值与人口加成。"
+
+#: simulation/templates/structures/cart/house_apartment.xml:13
+msgid "Apartment Building"
+msgstr "双层住宅楼"
+
+#: simulation/templates/structures/cart/market.xml:12
+#: simulation/templates/structures/cart/market_stall.xml:5
+msgid "Šūq"
+msgstr "集市"
+
+#: simulation/templates/structures/cart/outpost.xml:5
+msgid "Attuna"
+msgstr "粮仓"
+
+#: simulation/templates/structures/cart/range.xml:12
+msgid "?"
+msgstr "?"
+
+#: simulation/templates/structures/cart/s_wall_long.xml:10
+#: simulation/templates/structures/cart/s_wall_medium.xml:10
+#: simulation/templates/structures/cart/s_wall_short.xml:10
+#: simulation/templates/structures/cart/s_wall_tower.xml:10
+#: simulation/templates/structures/cart/wallset_short.xml:6
+msgid "Low Wall"
+msgstr "城墙"
+
+#: simulation/templates/structures/cart/s_wall_long.xml:11
+#: simulation/templates/structures/cart/s_wall_medium.xml:11
+#: simulation/templates/structures/cart/s_wall_short.xml:11
+#: simulation/templates/structures/cart/s_wall_tower.xml:11
+#: simulation/templates/structures/zapo/wallset_stone.xml:5
+#: simulation/templates/template_structure_defensive_wall.xml:33
+#: simulation/templates/template_structure_defensive_wall.xml:34
+msgid "Stone Wall"
+msgstr "石墙"
+
+#: simulation/templates/structures/cart/shipyard.xml:29
+msgid "Cothon"
+msgstr "船坞"
+
+#: simulation/templates/structures/cart/stable.xml:9
+msgid "Cavalry Stables"
+msgstr "骑兵马厩"
+
+#: simulation/templates/structures/cart/statue.xml:26
+msgid "Cenotaph"
+msgstr "纪念碑"
+
+#: simulation/templates/structures/cart/storehouse.xml:9
+msgid "Maḥṣabah"
+msgstr "仓库"
+
+#: simulation/templates/structures/cart/temple.xml:13
+msgid "Maqdaš"
+msgstr "圣殿"
+
+#: simulation/templates/structures/cart/temple.xml:14
+msgid "Train Priestesses to heal your troops. Train Sacred Band Infantry and Cavalry. Garrison up to 15 units to heal them at a quick rate."
+msgstr "训练女祭司以治疗你的部队。训练神圣军团步兵与骑兵。内部最多可驻扎 15 个单位进行快速治疗。"
+
+#: simulation/templates/structures/cart/tophet.xml:17
+msgid "Sacrificial Temple"
+msgstr "祭祀庙"
+
+#: simulation/templates/structures/cart/tophet.xml:18
+msgid "Tophet"
+msgstr "托斐特祭坛"
+
+#: simulation/templates/structures/cart/tophet.xml:19
+msgid "Train physicians and Sacred Band Cavalrymen."
+msgstr "训练医师和神圣军团骑兵。"
+
+#: simulation/templates/structures/cart/wall.xml:15
+#: simulation/templates/structures/cart/wallset_stone.xml:5
+msgid "Jdar"
+msgstr "城墙"
+
+#: simulation/templates/structures/cart/wall_gate.xml:9
+msgid "Mijdil-šaʿar"
+msgstr "城门"
+
+#: simulation/templates/structures/cart/wall_long.xml:9
+#: simulation/templates/structures/cart/wall_medium.xml:9
+#: simulation/templates/structures/cart/wall_short.xml:9
+msgid "Homah"
+msgstr "霍玛圣坛"
+
+#: simulation/templates/structures/cart/wallset_short.xml:5
+msgid "Stone Palisade"
+msgstr "石基木墙"
+
+#: simulation/templates/structures/cart/wonder.xml:9
+msgid "Temple of Ba'al Hammon"
+msgstr "巴尔·哈蒙神殿"
+
+#: simulation/templates/structures/cimb/arsenal.xml:5
+#: simulation/templates/structures/cimb/blacksmith.xml:9
+#: simulation/templates/structures/sueb/arsenal.xml:5
+#: simulation/templates/structures/sueb/blacksmith.xml:9
+msgid "Wēpnasfriþuz"
+msgstr "祭祀坛"
+
+#: simulation/templates/structures/cimb/barracks.xml:12
+#: simulation/templates/structures/goth/barracks.xml:12
+#: simulation/templates/structures/sueb/barracks.xml:12
+msgid "Druthislegra"
+msgstr "长老会议"
+
+#: simulation/templates/structures/cimb/civil_centre.xml:11
+#: simulation/templates/structures/sueb/civil_centre.xml:11
+msgid "Fulkasrēdaz"
+msgstr "长老会议"
+
+#: simulation/templates/structures/cimb/corral.xml:8
+#: simulation/templates/structures/cimb/granary.xml:12
+#: simulation/templates/structures/goth/corral.xml:8
+#: simulation/templates/structures/goth/granary.xml:12
+#: simulation/templates/structures/sueb/corral.xml:8
+#: simulation/templates/structures/sueb/farmstead.xml:16
+#: simulation/templates/structures/sueb/granary.xml:12
+msgid "Kurnahūsą"
+msgstr "哨塔"
+
+#: simulation/templates/structures/cimb/defense_tower.xml:5
+#: simulation/templates/structures/cimb/defense_tower_stone.xml:5
+#: simulation/templates/structures/cimb/outpost_stone.xml:5
+#: simulation/templates/structures/cimb/sentry_tower.xml:5
+#: simulation/templates/structures/goth/outpost_stone.xml:5
+#: simulation/templates/structures/sueb/defense_tower.xml:5
+#: simulation/templates/structures/sueb/defense_tower_stone.xml:5
+#: simulation/templates/structures/sueb/outpost_stone.xml:5
+#: simulation/templates/structures/sueb/sentry_tower.xml:5
+msgid "Warīnīz Staupilaz"
+msgstr "边防箭塔"
+
+#: simulation/templates/structures/cimb/dock.xml:12
+#: simulation/templates/structures/goth/dock.xml:12
+#: simulation/templates/structures/sueb/dock.xml:12
+msgid "Habanō"
+msgstr "粮仓"
+
+#: simulation/templates/structures/cimb/encampment.xml:9
+#: simulation/templates/structures/maur/palace.xml:6
+#: simulation/templates/structures/maur/palace_small.xml:6
+#: simulation/templates/structures/noba/civil_centre.xml:6
+#: simulation/templates/structures/noba/field.xml:5
+#: simulation/templates/structures/scyth/field.xml:7
+#: simulation/templates/structures/scyth/royal_yurt.xml:44
+#: simulation/templates/structures/sueb/encampment.xml:9
+#: simulation/templates/structures/xion/field.xml:7
+#: simulation/templates/structures/xion/royal_yurt.xml:44
+#: simulation/templates/template_structure_civic_civil_centre.xml:49
+#: simulation/templates/template_structure_civic_civil_centre.xml:98
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:6
+#: simulation/templates/template_structure_defensive_wall.xml:10
+msgid "CivicCenter"
+msgstr "市政中心"
+
+#: simulation/templates/structures/cimb/encampment.xml:27
+#: simulation/templates/structures/sueb/encampment.xml:27
+msgid "Wagon Encampment"
+msgstr "辎车营垒"
+
+#: simulation/templates/structures/cimb/encampment.xml:28
+#: simulation/templates/structures/sueb/encampment.xml:28
+msgid "Wagenlager"
+msgstr "战车营寨"
+
+#: simulation/templates/structures/cimb/encampment.xml:36
+#: simulation/templates/structures/sueb/encampment.xml:36
+msgid "-CivicCenter"
+msgstr "-市政中心"
+
+#: simulation/templates/structures/cimb/encampment.xml:36
+#: simulation/templates/structures/sueb/encampment.xml:36
+msgid "Encampment"
+msgstr "固防辎车营垒"
+
+#: simulation/templates/structures/cimb/encampment.xml:37
+#: simulation/templates/structures/sueb/encampment.xml:37
+msgid "This is a type of expansion building, halfway between a Military Colony and a Roman Army Camp. Train Citizens, Supply Wagons, and some Soldiers. Casts no territory effect and fires no arrows. Can be Upgraded to a Fortified Encampment."
+msgstr "一种介于军事殖民地与罗马野战军营之间的扩张建筑。可训练居民、补给车和部分士兵。不产生领土影响力，也不发射箭矢。可升级为加固营寨。"
+
+#: simulation/templates/structures/cimb/encampment.xml:38
+#: simulation/templates/structures/sueb/encampment.xml:38
+msgid "Germanic and Nomadic peoples were known to circle their wagon trains at night as a kind of walled camp."
+msgstr "日耳曼人与游牧民族素以在夜间将货车队列围成圆阵作为环形营垒而闻名。"
+
+#: simulation/templates/structures/cimb/encampment.xml:76
+#: simulation/templates/structures/sueb/encampment.xml:76
+msgid "Reinforce the Wagon Encampment with a spiked log palisade. This increases the Encampment's health by +50% and adds +5 hack resistance."
+msgstr "用带尖刺的木栅栏加固战车营寨，使其生命值 +50% 并增加 +5 砍杀护甲。"
+
+#: simulation/templates/structures/cimb/encampment_fortified.xml:10
+#: simulation/templates/structures/sueb/encampment_fortified.xml:10
+msgid "Fortified Wagon Encampment"
+msgstr "固防辎车营垒"
+
+#: simulation/templates/structures/cimb/encampment_fortified.xml:11
+#: simulation/templates/structures/sueb/encampment_fortified.xml:11
+msgid "Fortified"
+msgstr "固防辎车营垒"
+
+#: simulation/templates/structures/cimb/field.xml:5
+#: simulation/templates/structures/sueb/field.xml:5
+#: simulation/templates/structures/sueb/field_cash_crops.xml:5
+msgid "Fuldō"
+msgstr "农田"
+
+#: simulation/templates/structures/cimb/forge.xml:5
+#: simulation/templates/structures/goth/forge.xml:5
+#: simulation/templates/structures/sueb/forge.xml:5
+msgid "Smiþjǭ"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/cimb/fortress.xml:19
+#: simulation/templates/structures/goth/fortress.xml:19
+#: simulation/templates/structures/sueb/fortress.xml:19
+msgid "Burgz"
+msgstr "要塞"
+
+#: simulation/templates/structures/cimb/great_hall.xml:20
+#: simulation/templates/structures/sueb/great_hall.xml:12
+msgid "Great Hall"
+msgstr "议会殿堂"
+
+#: simulation/templates/structures/cimb/great_hall.xml:21
+#: simulation/templates/structures/sueb/great_hall.xml:13
+msgid "Kuningashallō"
+msgstr "议会殿堂"
+
+#: simulation/templates/structures/cimb/great_hall.xml:22
+#: simulation/templates/structures/sueb/great_hall.xml:14
+msgid "Train Champions and Heroes."
+msgstr "训练冠勇和英雄。"
+
+#: simulation/templates/structures/cimb/house.xml:12
+#: simulation/templates/structures/goth/house.xml:12
+#: simulation/templates/structures/sueb/house.xml:12
+msgid "Hūsą"
+msgstr "住宅"
+
+#: simulation/templates/structures/cimb/market.xml:12
+#: simulation/templates/structures/cimb/market_stall.xml:5
+#: simulation/templates/structures/goth/market.xml:12
+#: simulation/templates/structures/sueb/market.xml:12
+#: simulation/templates/structures/sueb/market_stall.xml:5
+msgid "Kaupôsbōþlą"
+msgstr "集市"
+
+#: simulation/templates/structures/cimb/outpost.xml:5
+#: simulation/templates/structures/goth/outpost.xml:5
+#: simulation/templates/structures/sueb/outpost.xml:5
+msgid "Staupilaz"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/cimb/range.xml:8
+#: simulation/templates/structures/goth/range.xml:8
+#: simulation/templates/structures/sueb/range.xml:8
+msgid "Übungsbereich"
+msgstr "演武场"
+
+#: simulation/templates/structures/cimb/shipyard.xml:12
+#: simulation/templates/structures/sueb/shipyard.xml:12
+msgid "Werft"
+msgstr "造船厂"
+
+#: simulation/templates/structures/cimb/stable.xml:9
+#: simulation/templates/structures/goth/stable.xml:9
+#: simulation/templates/structures/sueb/stable.xml:9
+msgid "Stallaz"
+msgstr "马厩"
+
+#: simulation/templates/structures/cimb/statue.xml:18
+#: simulation/templates/structures/cimb/totem.xml:31
+#: simulation/templates/structures/sueb/statue.xml:18
+#: simulation/templates/structures/sueb/totem.xml:31
+msgid "Cerannus Totem"
+msgstr "鹿角图腾"
+
+#: simulation/templates/structures/cimb/statue.xml:19
+#: simulation/templates/structures/cimb/totem.xml:32
+#: simulation/templates/structures/sueb/statue.xml:19
+#: simulation/templates/structures/sueb/totem.xml:32
+msgid "Irminsu"
+msgstr "至高神柱"
+
+#: simulation/templates/structures/cimb/storehouse.xml:8
+#: simulation/templates/structures/goth/storehouse.xml:8
+#: simulation/templates/structures/sueb/storehouse.xml:8
+msgid "Skattasfriþuz"
+msgstr "仓库"
+
+#: simulation/templates/structures/cimb/temple.xml:17
+#: simulation/templates/structures/goth/temple.xml:17
+#: simulation/templates/structures/sueb/temple.xml:17
+msgid "Hailagastadiz"
+msgstr "圣地"
+
+#: simulation/templates/structures/cimb/totem.xml:9
+#: simulation/templates/structures/cimb/totem.xml:34
+#: simulation/templates/structures/iber/monument.xml:33
+#: simulation/templates/structures/iber/statue.xml:19
+#: simulation/templates/structures/sueb/totem.xml:9
+#: simulation/templates/structures/sueb/totem.xml:34
+msgid "Monument"
+msgstr "鹿角图腾"
+
+#: simulation/templates/structures/cimb/wall_gate.xml:9
+#: simulation/templates/structures/sueb/wall_gate.xml:9
+msgid "Stadttor"
+msgstr "城门"
+
+#: simulation/templates/structures/cimb/wall_long.xml:9
+#: simulation/templates/structures/cimb/wall_medium.xml:9
+#: simulation/templates/structures/cimb/wall_short.xml:9
+#: simulation/templates/structures/cimb/wallset_stone.xml:5
+#: simulation/templates/structures/sueb/wall_long.xml:9
+#: simulation/templates/structures/sueb/wall_medium.xml:9
+#: simulation/templates/structures/sueb/wall_short.xml:9
+#: simulation/templates/structures/sueb/wallset_stone.xml:5
+msgid "Wallaz"
+msgstr "城墙"
+
+#: simulation/templates/structures/cimb/wall_tower.xml:9
+#: simulation/templates/structures/sueb/wall_tower.xml:9
+msgid "Wallaz Staupilaz"
+msgstr "城垣塔"
+
+#: simulation/templates/structures/cimb/wonder.xml:9
+#: simulation/templates/structures/sueb/wonder.xml:9
+msgid "Germania Triumphant"
+msgstr "凯旋圣殿"
+
+#: simulation/templates/structures/cult/statue.xml:9
+#: simulation/templates/structures/maur/statue.xml:5
+msgid "Pratima"
+msgstr "神像"
+
+#: simulation/templates/structures/epir/arsenal.xml:5
+#: simulation/templates/structures/mace/arsenal.xml:12
+#: simulation/templates/structures/ptol/arsenal.xml:5
+#: simulation/templates/structures/sele/arsenal.xml:5
+#: simulation/templates/structures/spart/arsenal.xml:5
+#: simulation/templates/structures/syrac/arsenal.xml:5
+#: simulation/templates/structures/theb/arsenal.xml:5
+msgid "Hoplothēkē"
+msgstr "攻城军械库"
+
+#: simulation/templates/structures/epir/elephant_stable.xml:5
+#: simulation/templates/structures/mace/elephant_stable.xml:5
+#: simulation/templates/structures/ptol/elephant_stable.xml:5
+#: simulation/templates/structures/sele/elephant_stable.xml:5
+msgid "Stathmos tōn Elepantōn"
+msgstr "象厩司"
+
+#: simulation/templates/structures/epir/outpost_stone.xml:4
+#: simulation/templates/structures/spart/outpost_stone.xml:4
+msgid "Karavokyrós"
+msgstr "船坞"
+
+#: simulation/templates/structures/epir/range.xml:9
+msgid "Toxobolia"
+msgstr "靶场"
+
+#: simulation/templates/structures/epir/temple.xml:8
+msgid "Asklepeion"
+msgstr "阿斯克勒庇俄斯神庙"
+
+#: simulation/templates/structures/epir/wonder.xml:9
+msgid "Oracle Shrine at Dodona"
+msgstr "多多纳神谕圣祠"
+
+#: simulation/templates/structures/farmstead_cash_crops_vineyard.xml:6
+msgid "Vineyard"
+msgstr "葡萄园"
+
+#: simulation/templates/structures/farmstead_chinese.xml:10
+#: simulation/templates/structures/han/farmstead.xml:10
+#: simulation/templates/structures/han/granary.xml:10
+msgid "Cāng"
+msgstr "仓"
+
+#: simulation/templates/structures/farmstead_desert.xml:10
+#: simulation/templates/structures/farmstead_noba.xml:10
+#: simulation/templates/structures/farmstead_saharan.xml:10
+#: simulation/templates/structures/kush/farmstead.xml:10
+#: simulation/templates/structures/kush/granary.xml:10
+#: simulation/templates/structures/noba/granary.xml:14
+msgid "snwt"
+msgstr "粮仓"
+
+#: simulation/templates/structures/farmstead_field_millet.xml:6
+#: simulation/templates/structures/han/field.xml:6
+#: simulation/templates/structures/xion/field.xml:14
+msgid "Millet Field"
+msgstr "粟田"
+
+#: simulation/templates/structures/farmstead_field_wheat.xml:6
+#: simulation/templates/structures/generic_field.xml:5
+msgid "Wheat Field"
+msgstr "农田"
+
+#: simulation/templates/structures/farmstead_indian.xml:9
+#: simulation/templates/structures/maur/farmstead.xml:13
+#: simulation/templates/structures/maur/granary.xml:13
+msgid "Kantu"
+msgstr "粮仓"
+
+#: simulation/templates/structures/farmstead_italian.xml:10
+msgid "Villa"
+msgstr "粮仓"
+
+#: simulation/templates/structures/farmstead_japanese.xml:10
+#: simulation/templates/structures/yayo/farmstead.xml:12
+#: simulation/templates/structures/yayo/granary.xml:12
+#: simulation/templates/structures/yayo/storehouse.xml:9
+msgid "Kura"
+msgstr "仓"
+
+#: simulation/templates/structures/farmstead_middle_eastern.xml:10
+#: simulation/templates/structures/pers/farmstead.xml:13
+#: simulation/templates/structures/pers/granary.xml:13
+msgid "Kaštašta"
+msgstr "粮仓"
+
+#: simulation/templates/structures/fence_long.xml:18
+#: simulation/templates/structures/fence_short.xml:18
+#: simulation/templates/structures/fence_wattle_long.xml:18
+#: simulation/templates/structures/fence_wattle_medium.xml:18
+#: simulation/templates/structures/fence_wattle_short.xml:18
+#: simulation/templates/structures/noba/fence_wattle_long.xml:12
+#: simulation/templates/structures/noba/fence_wattle_medium.xml:12
+#: simulation/templates/structures/noba/fence_wattle_short.xml:12
+msgid "Fence"
+msgstr "篱笆"
+
+#: simulation/templates/structures/fence_long.xml:19
+msgid "Long Wooden Fence"
+msgstr "长木栅栏"
+
+#: simulation/templates/structures/fence_short.xml:19
+msgid "Short Wooden Fence"
+msgstr "矮木栅栏"
+
+#: simulation/templates/structures/fence_stone.xml:18
+#: simulation/templates/structures/fence_stone.xml:19
+msgid "Stone Fence"
+msgstr "石砌围栏"
+
+#: simulation/templates/structures/fence_wattle_long.xml:19
+#: simulation/templates/structures/noba/fence_wattle_long.xml:13
+msgid "Long Wattle Fence"
+msgstr "长编篱"
+
+#: simulation/templates/structures/fence_wattle_medium.xml:19
+#: simulation/templates/structures/noba/fence_wattle_medium.xml:13
+msgid "Medium Wattle Fence"
+msgstr "中编篱"
+
+#: simulation/templates/structures/fence_wattle_short.xml:19
+#: simulation/templates/structures/noba/fence_wattle_short.xml:13
+msgid "Short Wattle Fence"
+msgstr "短编篱"
+
+#: simulation/templates/structures/fence_wicker_long.xml:12
+#: simulation/templates/structures/fence_wicker_long.xml:13
+#: simulation/templates/structures/fence_wicker_medium.xml:12
+#: simulation/templates/structures/fence_wicker_medium.xml:13
+#: simulation/templates/structures/fence_wicker_short.xml:12
+#: simulation/templates/structures/fence_wicker_short.xml:13
+msgid "Wicker Fence"
+msgstr "柳条篱笆"
+
+#: simulation/templates/structures/fence_wood_long.xml:12
+#: simulation/templates/structures/fence_wood_long.xml:13
+#: simulation/templates/structures/fence_wood_medium.xml:12
+#: simulation/templates/structures/fence_wood_medium.xml:13
+#: simulation/templates/structures/fence_wood_short.xml:12
+#: simulation/templates/structures/fence_wood_short.xml:13
+msgid "Wood Fence"
+msgstr "木栅篱"
+
+#: simulation/templates/structures/gala/assembly.xml:20
+#: simulation/templates/structures/gaul/assembly.xml:20
+msgid "Assembly of Princes"
+msgstr "同盟议会"
+
+#: simulation/templates/structures/gala/assembly.xml:21
+#: simulation/templates/structures/gaul/assembly.xml:21
+msgid "Remogantion"
+msgstr "同盟议会"
+
+#: simulation/templates/structures/gala/assembly.xml:22
+#: simulation/templates/structures/gaul/assembly.xml:22
+msgid "Assembly"
+msgstr "集会所"
+
+#: simulation/templates/structures/gala/assembly.xml:27
+#: simulation/templates/structures/gaul/assembly.xml:27
+msgid "Train Mounted Heroes and the Carnyx special soldier."
+msgstr "训练骑乘英雄和卡尔尼克斯特殊士兵。"
+
+#: simulation/templates/structures/gala/barracks.xml:12
+#: simulation/templates/structures/gaul/barracks.xml:12
+msgid "Coriosedlon"
+msgstr "兵营"
+
+#: simulation/templates/structures/gala/civil_centre.xml:9
+#: simulation/templates/structures/gaul/civil_centre.xml:9
+msgid "Lissos"
+msgstr "市政中心"
+
+#: simulation/templates/structures/gala/defense_tower.xml:6
+#: simulation/templates/structures/gaul/defense_tower.xml:6
+#: simulation/templates/structures/iber/defense_tower.xml:12
+#: simulation/templates/structures/imp/tenement.xml:27
+msgid "-Village"
+msgstr "-乡村"
+
+#: simulation/templates/structures/gala/fortress.xml:5
+#: simulation/templates/structures/gaul/fortress.xml:5
+msgid "Dunon"
+msgstr "要塞"
+
+#: simulation/templates/structures/gala/fortress.xml:6
+msgid "Defend your territory. Train Galatian Champions."
+msgstr "保卫你的领土。训练加拉太冠勇。"
+
+#: simulation/templates/structures/gala/rotarymill.xml:5
+#: simulation/templates/structures/gaul/rotarymill.xml:5
+msgid "Brauon"
+msgstr "磨坊"
+
+#: simulation/templates/structures/gala/wonder.xml:9
+msgid "Drunemeton"
+msgstr "德鲁伊圣林"
+
+#: simulation/templates/structures/gaul/fortress.xml:6
+msgid "Train Gallic Champions."
+msgstr "训练高卢冠勇。"
+
+#: simulation/templates/structures/gaul/wonder.xml:9
+msgid "Sanctuary of Corent"
+msgstr "奇观"
+
+#: simulation/templates/structures/goth/arsenal.xml:12
+msgid "die Werkstatt"
+msgstr "工坊"
+
+#: simulation/templates/structures/goth/civil_centre.xml:9
+msgid "das Stadtzentrum"
+msgstr "市政中心"
+
+#: simulation/templates/structures/goth/defense_tower.xml:9
+msgid "Turm"
+msgstr "塔楼"
+
+#: simulation/templates/structures/goth/farmstead.xml:9
+msgid "der Getreidespeicher"
+msgstr "粮仓"
+
+#: simulation/templates/structures/goth/field.xml:5
+msgid "Bauernfeld"
+msgstr "农田"
+
+#: simulation/templates/structures/goth/market_stall.xml:5
+msgid "der Marktplatz"
+msgstr "集市"
+
+#: simulation/templates/structures/goth/statue.xml:18
+msgid "Ruhmesstatue"
+msgstr "荣耀神像"
+
+#: simulation/templates/structures/goth/wall_short.xml:10
+msgid "Palisadenwand"
+msgstr "木墙"
+
+#: simulation/templates/structures/goth/wall_tower.xml:17
+msgid "das Türmchen"
+msgstr "哨塔"
+
+#: simulation/templates/structures/goth/wall_tower.xml:18
+msgid "Does not shoot or garrison."
+msgstr "无法射击或驻扎。"
+
+#: simulation/templates/structures/goth/wallset_stone.xml:5
+msgid "Stadtmauer"
+msgstr "城墙"
+
+#: simulation/templates/structures/han/academy.xml:5
+msgid "Imperial Academy"
+msgstr "六郡建章营"
+
+#: simulation/templates/structures/han/academy.xml:6
+#: simulation/templates/structures/xion/royal_yurt.xml:72
+msgid "Dìguó Xuéyuàn"
+msgstr "太学（帝国学院）"
+
+#: simulation/templates/structures/han/arsenal.xml:5
+msgid "Bīnggōngchǎng"
+msgstr "兵工厂"
+
+#: simulation/templates/structures/han/barracks.xml:5
+msgid "Jūn Yíng"
+msgstr "兵营"
+
+#: simulation/templates/structures/han/civil_centre.xml:12
+msgid "Gōngdiàn"
+msgstr "司农殿"
+
+#: simulation/templates/structures/han/civil_centre.xml:34
+msgid "Greatly increase the health, capture resistance, and garrison capacity of this Civic Center."
+msgstr "大幅提升此市政中心的生命值、抗占领能力与驻扎容量。"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:17
+msgid "Imperial Court"
+msgstr "古汉台行宫"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:18
+msgid "Cháotíng"
+msgstr "古汉台行宫"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:19
+#: simulation/templates/template_structure_defensive.xml:5
+#: simulation/templates/template_structure_military_fortress.xml:80
+msgid "Defensive"
+msgstr "城防"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:19
+msgid "ImperialCourt"
+msgstr "古汉台行宫"
+
+#: simulation/templates/structures/han/civil_centre_court.xml:19
+#: simulation/templates/structures/imp/tenement.xml:27
+#: simulation/templates/template_structure_civic_civil_centre.xml:98
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:26
+#: simulation/templates/template_structure_military_academy.xml:37
+#: simulation/templates/template_structure_military_arsenal.xml:43
+#: simulation/templates/template_structure_military_fortress.xml:80
+#: simulation/templates/template_structure_military_stable_elephant.xml:39
+#: simulation/templates/template_structure_special.xml:32
+#: simulation/templates/template_structure_wonder.xml:36
+msgid "City"
+msgstr "城市"
+
+#: simulation/templates/structures/han/corral.xml:9
+msgid "Xù Lán"
+msgstr "畜栏"
+
+#: simulation/templates/structures/han/defense_tower.xml:9
+msgid "Fángyù tǎ"
+msgstr "防御塔"
+
+#: simulation/templates/structures/han/defense_tower_great.xml:28
+msgid "Great Tower"
+msgstr "主堡塔楼"
+
+#: simulation/templates/structures/han/defense_tower_great.xml:29
+msgid "Dà Fángyù Tǎ"
+msgstr "主堡塔楼"
+
+#: simulation/templates/structures/han/defense_tower_great.xml:31
+msgid "GreatTower"
+msgstr "主堡塔楼"
+
+#: simulation/templates/structures/han/defense_tower_stone.xml:6
+msgid "This tower has greater range, greater attack, and greater health."
+msgstr "此塔楼拥有更远射程、更高攻击力和更高生命值。"
+
+#: simulation/templates/structures/han/dock.xml:9
+msgid "Mǎtóu"
+msgstr "码头"
+
+#: simulation/templates/structures/han/field.xml:5
+#: simulation/templates/structures/han/field_grain.xml:5
+#: simulation/templates/structures/xion/field.xml:13
+msgid "Tián"
+msgstr "田"
+
+#: simulation/templates/structures/han/field_cash_crops.xml:18
+msgid "Dàotián"
+msgstr "稻田"
+
+#: simulation/templates/structures/han/field_cash_crops.xml:19
+#: simulation/templates/structures/maur/field_cash_crops.xml:19
+#: simulation/templates/structures/yayo/field.xml:10
+msgid "Rice Paddy"
+msgstr "稻田"
+
+#: simulation/templates/structures/han/field_cash_crops.xml:20
+msgid "Rice was the staple grain in Ancient China. It was eaten by everyone from the peasants to the emperor himself. Rice required a lot of water to grow so the Chinese flooded the rice paddies."
+msgstr "稻米是古代中国的主要粮食作物，上至天子、下至农夫皆以之为食。水稻生长需要大量水分，因此古代中国人会引水漫灌稻田。"
+
+#: simulation/templates/structures/han/field_cash_crops.xml:22
+msgid "Build in neutral or own territory to harvest cash crops for coin. Build near a captured Farmstead for a +100% farming boost. There is a diminishing return effect where it is more efficient to use fewer gatherers per field. Max gatherers: 3."
+msgstr "可建在中立或己方领土内种植经济作物以获取钱币。建在被占领的粮仓附近可获得 +100% 耕作加成。存在收益递减机制，每块田地分配较少的采集者效率更高。最多采集者：3。"
+
+#: simulation/templates/structures/han/forge.xml:9
+msgid "Duànzào"
+msgstr "锻造坊"
+
+#: simulation/templates/structures/han/fortress.xml:15
+#: simulation/templates/structures/xion/fortress.xml:18
+msgid "Bǎolěi"
+msgstr "边防卫城"
+
+#: simulation/templates/structures/han/gate.xml:14
+msgid "District Gateway"
+msgstr "里坊门"
+
+#: simulation/templates/structures/han/gate.xml:15
+msgid "Páifāng"
+msgstr "牌坊"
+
+#: simulation/templates/structures/han/gate.xml:20
+msgid "This structure grants a free trickle of Coin as long as it stands. This is a free starting structure and cannot be rebuilt."
+msgstr "只要此建筑屹立，便会持续免费产出钱币。这是开局免费建筑，被毁后无法重建。"
+
+#: simulation/templates/structures/han/house.xml:5
+msgid "Zhùzhái"
+msgstr "住宅"
+
+#: simulation/templates/structures/han/market.xml:9
+msgid "Shìchǎng"
+msgstr "市场"
+
+#: simulation/templates/structures/han/market_stall.xml:5
+#: simulation/templates/structures/huns/market_stall.xml:8
+#: simulation/templates/structures/xion/market_stall.xml:8
+msgid "Shì"
+msgstr "市"
+
+#: simulation/templates/structures/han/ministry.xml:34
+msgid "Imperial Ministry"
+msgstr "九卿司农机构"
+
+#: simulation/templates/structures/han/ministry.xml:35
+msgid "Guān Shǔ"
+msgstr "市政中心"
+
+#: simulation/templates/structures/han/ministry.xml:36
+msgid "Research"
+msgstr "研究"
+
+#: simulation/templates/structures/han/ministry.xml:36
+msgid "ImperialMinistry"
+msgstr "九卿司农机构"
+
+#: simulation/templates/structures/han/ministry.xml:45
+msgid "Build to unlock the Town Phase for the Han Chinese. Train the Nine Ministers. Research a powerful suite of Administrative technologies."
+msgstr "建造此建筑以解锁汉朝的城镇阶段。训练九卿大臣。研发一系列强大的政务科技。"
+
+#: simulation/templates/structures/han/outpost.xml:5
+msgid "Wànglóu"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/han/palisades_curve.xml:10
+#: simulation/templates/structures/han/palisades_long.xml:4
+#: simulation/templates/structures/han/palisades_medium.xml:4
+#: simulation/templates/structures/han/palisades_short.xml:4
+msgid "Bamboo Stockade"
+msgstr "竹墙"
+
+#: simulation/templates/structures/han/palisades_gate.xml:4
+msgid "Bamboo Stockade Gate"
+msgstr "竹寨门"
+
+#: simulation/templates/structures/han/palisades_long.xml:9
+msgid "Allow units access through Palisades. Can be locked to prevent access."
+msgstr "允许单位通过，也可以锁定木门禁止通过"
+
+#: simulation/templates/structures/han/palisades_tower.xml:4
+msgid "Bamboo Stockade Tower"
+msgstr "竹基柱"
+
+#: simulation/templates/structures/han/range.xml:9
+msgid "Bǎ Chǎng"
+msgstr "靶场"
+
+#: simulation/templates/structures/han/shipyard.xml:9
+msgid "Chuánchǎng"
+msgstr "船厂"
+
+#: simulation/templates/structures/han/stable.xml:9
+msgid "Mǎ hào"
+msgstr "马号"
+
+#: simulation/templates/structures/han/statue.xml:15
+msgid "Bixie"
+msgstr "辟邪"
+
+#: simulation/templates/structures/han/storehouse.xml:9
+msgid "Kù"
+msgstr "库"
+
+#: simulation/templates/structures/han/temple.xml:8
+msgid "Sìmiào"
+msgstr "白马寺"
+
+#: simulation/templates/structures/han/wall_gate.xml:9
+msgid "Chéng Mén"
+msgstr "城门"
+
+#: simulation/templates/structures/han/wall_long.xml:10
+msgid "Chéng Yuán"
+msgstr "城垣"
+
+#: simulation/templates/structures/han/wall_medium.xml:10
+#: simulation/templates/structures/han/wall_short.xml:10
+#: simulation/templates/structures/han/wallset_stone.xml:5
+msgid "Yōng"
+msgstr "城墙"
+
+#: simulation/templates/structures/han/wall_tower.xml:9
+msgid "Chéng Lóu"
+msgstr "城垣塔"
+
+#: simulation/templates/structures/han/wonder.xml:9
+msgid "Mingtang Piyong"
+msgstr "明堂辟雍"
+
+#: simulation/templates/structures/hellenic_propylaea.xml:24
+#: simulation/templates/structures/wonders/acropolis_propylaea.xml:24
+msgid "Portico"
+msgstr "门廊"
+
+#: simulation/templates/structures/hellenic_propylaea.xml:25
+#: simulation/templates/structures/wonders/acropolis_propylaea.xml:25
+msgid "Propylaea"
+msgstr "通廊"
+
+#: simulation/templates/structures/hellenic_propylaea.xml:26
+#: simulation/templates/structures/hellenic_stoa.xml:26
+#: simulation/templates/structures/wonders/acropolis_propylaea.xml:26
+msgid "Add +10 to Population Cap."
+msgstr "人口上限 +10。"
+
+#: simulation/templates/structures/hellenic_stoa.xml:24
+#: simulation/templates/structures/syrac/royal_stoa.xml:5
+#: simulation/templates/template_structure_civic_royal_stoa.xml:41
+#: simulation/templates/template_structure_special_stoa.xml:34
+msgid "Stoa"
+msgstr "柱廊"
+
+#: simulation/templates/structures/hellenic_stoa.xml:25
+msgid "Hellenic Stoa"
+msgstr "希腊柱廊"
+
+#: simulation/templates/structures/huns/barracks.xml:21
+#: simulation/templates/structures/huns/barracks_empty.xml:21
+#: simulation/templates/structures/xion/barracks.xml:21
+msgid "Training Grounds"
+msgstr "演武场"
+
+#: simulation/templates/structures/huns/barracks.xml:22
+#: simulation/templates/structures/scyth/barracks.xml:16
+#: simulation/templates/structures/xion/barracks.xml:22
+#: simulation/templates/template_structure_military_range.xml:39
+msgid "Range"
+msgstr "射击场"
+
+#: simulation/templates/structures/huns/civil_centre.xml:13
+#: simulation/templates/structures/xion/civil_centre.xml:26
+msgid "Chanyu's Hall"
+msgstr "单于庭"
+
+#: simulation/templates/structures/huns/field.xml:5
+#: simulation/templates/structures/sele/field.xml:5
+msgid "Agrós"
+msgstr "农田"
+
+#: simulation/templates/structures/huns/forge.xml:12
+#: simulation/templates/structures/scyth/fortress.xml:11
+#: simulation/templates/structures/xion/forge.xml:12
+msgid "SiegeWorkshop"
+msgstr "攻城工坊"
+
+#: simulation/templates/structures/huns/house.xml:17
+#: simulation/templates/structures/huns/house.xml:18
+#: simulation/templates/structures/scyth/house.xml:6
+#: simulation/templates/structures/scyth/house.xml:18
+#: simulation/templates/structures/xion/house.xml:17
+#: simulation/templates/structures/xion/house.xml:18
+msgid "Yurt"
+msgstr "穹庐"
+
+#: simulation/templates/structures/huns/house.xml:18
+#: simulation/templates/structures/xion/house.xml:18
+#: simulation/templates/template_structure_civic_house.xml:32
+#: simulation/templates/template_structure_civic_house.xml:33
+#: simulation/templates/template_structure_civic_house.xml:37
+msgid "House"
+msgstr "住宅"
+
+#: simulation/templates/structures/huns/market.xml:16
+msgid "Hun Slave Market"
+msgstr "匈奴奴隶市场"
+
+#: simulation/templates/structures/huns/outpost.xml:6
+#: simulation/templates/structures/xion/outpost.xml:9
+msgid "Prophylax"
+msgstr "前哨"
+
+#: simulation/templates/structures/huns/palisades_angle_spike.xml:19
+#: simulation/templates/structures/scyth/palisades_angle_spike.xml:19
+#: simulation/templates/structures/xion/palisades_angle_spike.xml:19
+msgid "Palisade Angle Spike"
+msgstr "栅栏转角尖刺"
+
+#: simulation/templates/structures/huns/palisades_angle_spike.xml:20
+#: simulation/templates/structures/scyth/palisades_angle_spike.xml:20
+#: simulation/templates/structures/xion/palisades_angle_spike.xml:20
+msgid "Big Spike"
+msgstr "大型尖刺"
+
+#: simulation/templates/structures/huns/palisades_angle_spike.xml:21
+#: simulation/templates/structures/huns/palisades_rocks_curve.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_end.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_gate.xml:27
+#: simulation/templates/structures/huns/palisades_rocks_long.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_medium.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_outpost.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_short.xml:42
+#: simulation/templates/structures/huns/palisades_rocks_straight.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/huns/palisades_small_spikes.xml:21
+#: simulation/templates/structures/huns/palisades_tall_spikes.xml:21
+#: simulation/templates/structures/scyth/palisades_angle_spike.xml:21
+#: simulation/templates/structures/scyth/palisades_rocks_curve.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_end.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_gate.xml:27
+#: simulation/templates/structures/scyth/palisades_rocks_long.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_medium.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_outpost.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_short.xml:42
+#: simulation/templates/structures/scyth/palisades_rocks_straight.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/scyth/palisades_small_spikes.xml:21
+#: simulation/templates/structures/scyth/palisades_tall_spikes.xml:21
+#: simulation/templates/structures/xion/palisades_angle_spike.xml:21
+#: simulation/templates/structures/xion/palisades_rocks_curve.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_end.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_gate.xml:27
+#: simulation/templates/structures/xion/palisades_rocks_long.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_medium.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_outpost.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_short.xml:42
+#: simulation/templates/structures/xion/palisades_rocks_straight.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/xion/palisades_small_spikes.xml:21
+#: simulation/templates/structures/xion/palisades_tall_spikes.xml:21
+msgid "-StoneWall"
+msgstr "-石墙"
+
+#: simulation/templates/structures/huns/palisades_angle_spike.xml:21
+#: simulation/templates/structures/huns/palisades_rocks_curve.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_end.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_gate.xml:27
+#: simulation/templates/structures/huns/palisades_rocks_long.xml:41
+#: simulation/templates/structures/huns/palisades_rocks_long.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_medium.xml:41
+#: simulation/templates/structures/huns/palisades_rocks_medium.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_outpost.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_short.xml:40
+#: simulation/templates/structures/huns/palisades_rocks_short.xml:42
+#: simulation/templates/structures/huns/palisades_rocks_straight.xml:18
+#: simulation/templates/structures/huns/palisades_rocks_straight.xml:20
+#: simulation/templates/structures/huns/palisades_rocks_tower.xml:41
+#: simulation/templates/structures/huns/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/huns/palisades_small_spikes.xml:21
+#: simulation/templates/structures/huns/palisades_tall_spikes.xml:21
+#: simulation/templates/structures/huns/wallset_palisade.xml:6
+#: simulation/templates/structures/palisades_long.xml:17
+#: simulation/templates/structures/palisades_medium.xml:17
+#: simulation/templates/structures/palisades_short.xml:17
+#: simulation/templates/structures/palisades_straight.xml:14
+#: simulation/templates/structures/palisades_tower.xml:17
+#: simulation/templates/structures/scyth/palisades_angle_spike.xml:21
+#: simulation/templates/structures/scyth/palisades_rocks_curve.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_end.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_gate.xml:27
+#: simulation/templates/structures/scyth/palisades_rocks_long.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_medium.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_outpost.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_short.xml:42
+#: simulation/templates/structures/scyth/palisades_rocks_straight.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/scyth/palisades_small_spikes.xml:21
+#: simulation/templates/structures/scyth/palisades_tall_spikes.xml:21
+#: simulation/templates/structures/wallset_palisade.xml:6
+#: simulation/templates/structures/xion/palisades_angle_spike.xml:21
+#: simulation/templates/structures/xion/palisades_rocks_curve.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_end.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_gate.xml:27
+#: simulation/templates/structures/xion/palisades_rocks_long.xml:41
+#: simulation/templates/structures/xion/palisades_rocks_long.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_medium.xml:41
+#: simulation/templates/structures/xion/palisades_rocks_medium.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_outpost.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_short.xml:40
+#: simulation/templates/structures/xion/palisades_rocks_short.xml:42
+#: simulation/templates/structures/xion/palisades_rocks_straight.xml:18
+#: simulation/templates/structures/xion/palisades_rocks_straight.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_tower.xml:41
+#: simulation/templates/structures/xion/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/xion/palisades_small_spikes.xml:21
+#: simulation/templates/structures/xion/palisades_tall_spikes.xml:21
+#: simulation/templates/structures/xion/wallset_palisade.xml:6
+#: simulation/templates/template_structure_defensive_palisade.xml:20
+#: simulation/templates/template_structure_defensive_palisade.xml:22
+msgid "Palisade"
+msgstr "木墙"
+
+#: simulation/templates/structures/huns/palisades_rocks_curve.xml:18
+#: simulation/templates/structures/palisades_curve.xml:14
+#: simulation/templates/structures/scyth/palisades_rocks_curve.xml:18
+#: simulation/templates/structures/xion/palisades_rocks_curve.xml:18
+msgid "Palisade Curve"
+msgstr "弧形栅栏"
+
+#: simulation/templates/structures/huns/palisades_rocks_curve.xml:19
+#: simulation/templates/structures/scyth/palisades_rocks_curve.xml:19
+#: simulation/templates/structures/xion/palisades_rocks_curve.xml:19
+msgid "Wooden Wall Corner"
+msgstr "木墙转角"
+
+#: simulation/templates/structures/huns/palisades_rocks_end.xml:18
+#: simulation/templates/structures/palisades_end.xml:14
+#: simulation/templates/structures/scyth/palisades_rocks_end.xml:18
+#: simulation/templates/structures/xion/palisades_rocks_end.xml:18
+msgid "Palisade End"
+msgstr "栅栏末端"
+
+#: simulation/templates/structures/huns/palisades_rocks_end.xml:19
+#: simulation/templates/structures/scyth/palisades_rocks_end.xml:19
+#: simulation/templates/structures/xion/palisades_rocks_end.xml:19
+msgid "Wooden Wall End"
+msgstr "木墙末端"
+
+#: simulation/templates/structures/huns/palisades_rocks_fort.xml:41
+#: simulation/templates/structures/scyth/palisades_rocks_fort.xml:41
+#: simulation/templates/structures/xion/palisades_rocks_fort.xml:41
+msgid "Palisade Fort"
+msgstr "栅栏堡垒"
+
+#: simulation/templates/structures/huns/palisades_rocks_fort.xml:42
+#: simulation/templates/structures/scyth/palisades_rocks_fort.xml:42
+#: simulation/templates/structures/xion/palisades_rocks_fort.xml:42
+msgid "Wooden Tower"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/huns/palisades_rocks_fort.xml:45
+#: simulation/templates/structures/scyth/palisades_rocks_fort.xml:45
+#: simulation/templates/structures/xion/palisades_rocks_fort.xml:45
+#: simulation/templates/template_structure_defensive_defense_tower.xml:46
+#: simulation/templates/template_structure_defensive_defense_tower.xml:83
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:42
+msgid "DefenseTower"
+msgstr "防御塔"
+
+#: simulation/templates/structures/huns/palisades_rocks_gate.xml:25
+#: simulation/templates/structures/palisades_gate.xml:21
+#: simulation/templates/structures/scyth/palisades_rocks_gate.xml:25
+#: simulation/templates/structures/xion/palisades_rocks_gate.xml:25
+msgid "Palisade Gate"
+msgstr "木门"
+
+#: simulation/templates/structures/huns/palisades_rocks_gate.xml:26
+#: simulation/templates/structures/scyth/palisades_rocks_gate.xml:26
+#: simulation/templates/structures/xion/palisades_rocks_gate.xml:26
+msgid "Wooden Gate"
+msgstr "木门"
+
+#: simulation/templates/structures/huns/palisades_rocks_long.xml:42
+#: simulation/templates/structures/huns/palisades_rocks_medium.xml:42
+#: simulation/templates/structures/huns/palisades_rocks_short.xml:41
+#: simulation/templates/structures/huns/palisades_rocks_straight.xml:19
+#: simulation/templates/structures/huns/palisades_rocks_tower.xml:42
+#: simulation/templates/structures/huns/wallset_palisade.xml:5
+#: simulation/templates/structures/scyth/palisades_rocks_long.xml:42
+#: simulation/templates/structures/scyth/palisades_rocks_medium.xml:42
+#: simulation/templates/structures/scyth/palisades_rocks_short.xml:41
+#: simulation/templates/structures/scyth/palisades_rocks_straight.xml:19
+#: simulation/templates/structures/scyth/palisades_rocks_tower.xml:42
+#: simulation/templates/structures/scyth/wallset_palisade.xml:10
+#: simulation/templates/structures/wallset_palisade.xml:5
+#: simulation/templates/structures/xion/palisades_rocks_long.xml:42
+#: simulation/templates/structures/xion/palisades_rocks_medium.xml:42
+#: simulation/templates/structures/xion/palisades_rocks_short.xml:41
+#: simulation/templates/structures/xion/palisades_rocks_straight.xml:19
+#: simulation/templates/structures/xion/palisades_rocks_tower.xml:42
+#: simulation/templates/structures/xion/wallset_palisade.xml:5
+#: simulation/templates/template_structure_defensive_palisade.xml:19
+msgid "Wooden Wall"
+msgstr "木墙"
+
+#: simulation/templates/structures/huns/palisades_rocks_outpost.xml:18
+#: simulation/templates/structures/scyth/palisades_rocks_outpost.xml:18
+#: simulation/templates/structures/xion/palisades_rocks_outpost.xml:18
+#: simulation/templates/template_structure_defensive_outpost.xml:78
+#: simulation/templates/template_structure_defensive_outpost.xml:79
+#: simulation/templates/template_structure_defensive_outpost.xml:83
+msgid "Outpost"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/huns/palisades_rocks_outpost.xml:19
+#: simulation/templates/structures/huns/palisades_rocks_watchtower.xml:19
+#: simulation/templates/structures/scyth/palisades_rocks_outpost.xml:19
+#: simulation/templates/structures/scyth/palisades_rocks_watchtower.xml:19
+#: simulation/templates/structures/xion/palisades_rocks_outpost.xml:19
+#: simulation/templates/structures/xion/palisades_rocks_watchtower.xml:19
+msgid "Wooden Watch Tower"
+msgstr "木制瞭望塔"
+
+#: simulation/templates/structures/huns/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/huns/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/scyth/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/scyth/palisades_rocks_watchtower.xml:20
+#: simulation/templates/structures/xion/palisades_rocks_tower.xml:43
+#: simulation/templates/structures/xion/palisades_rocks_watchtower.xml:20
+#: simulation/templates/template_structure_defensive_defense_tower.xml:83
+#: simulation/templates/template_structure_defensive_tower_ray.xml:42
+#: simulation/templates/template_structure_defensive_wall_tower.xml:77
+msgid "Tower"
+msgstr "楼"
+
+#: simulation/templates/structures/huns/palisades_rocks_watchtower.xml:18
+#: simulation/templates/structures/scyth/palisades_rocks_watchtower.xml:18
+#: simulation/templates/structures/xion/palisades_rocks_watchtower.xml:18
+msgid "Watchtower"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/huns/palisades_small_spikes.xml:19
+#: simulation/templates/structures/scyth/palisades_small_spikes.xml:19
+#: simulation/templates/structures/xion/palisades_small_spikes.xml:19
+msgid "Spikes Small"
+msgstr "小型尖刺"
+
+#: simulation/templates/structures/huns/palisades_small_spikes.xml:20
+#: simulation/templates/structures/scyth/palisades_small_spikes.xml:20
+#: simulation/templates/structures/xion/palisades_small_spikes.xml:20
+msgid "Small Spikes"
+msgstr "短尖桩"
+
+#: simulation/templates/structures/huns/palisades_tall_spikes.xml:19
+#: simulation/templates/structures/scyth/palisades_tall_spikes.xml:19
+#: simulation/templates/structures/xion/palisades_tall_spikes.xml:19
+msgid "Spikes Tall"
+msgstr "高大尖刺"
+
+#: simulation/templates/structures/huns/palisades_tall_spikes.xml:20
+#: simulation/templates/structures/scyth/palisades_tall_spikes.xml:20
+#: simulation/templates/structures/xion/palisades_tall_spikes.xml:20
+msgid "Tall Spikes"
+msgstr "长尖桩"
+
+#: simulation/templates/structures/huns/stable.xml:15
+#: simulation/templates/structures/noba/stable.xml:21
+#: simulation/templates/structures/sueb/farmstead.xml:17
+#: simulation/templates/structures/xion/stable.xml:24
+#: simulation/templates/template_structure_resource_corral.xml:37
+msgid "Corral"
+msgstr "畜栏"
+
+#: simulation/templates/structures/huns/stable.xml:16
+#: simulation/templates/structures/noba/stable.xml:22
+#: simulation/templates/structures/xion/stable.xml:25
+msgid "Train cavalry soldiers. Raise herd animals for food. Research improvements for cavalry and ranching."
+msgstr "训练骑兵士兵。饲养畜群动物获取食物。研发骑兵与畜牧强化科技。"
+
+#: simulation/templates/structures/huns/storehouse.xml:15
+msgid "Dropsite for food, wood, stone, and metal resources. Train Slaves after building a Market."
+msgstr "食物、木材、石料和金属资源的存放点。建造集市后可训练奴隶。"
+
+#: simulation/templates/structures/huns/wonder.xml:12
+msgid "Royal Kurgan"
+msgstr "皇家坟丘"
+
+#: simulation/templates/structures/iber/barracks.xml:9
+msgid "Kaserna"
+msgstr "兵营"
+
+#: simulation/templates/structures/iber/civil_centre.xml:8
+msgid "Oppidum"
+msgstr "城镇阶段"
+
+#: simulation/templates/structures/iber/corral.xml:9
+msgid "Saroe"
+msgstr "畜栏"
+
+#: simulation/templates/structures/iber/defense_tower.xml:11
+#: simulation/templates/structures/iber/wall_tower.xml:9
+msgid "Dorre"
+msgstr "边防箭塔"
+
+#: simulation/templates/structures/iber/dock.xml:12
+msgid "Kai"
+msgstr "码头"
+
+#: simulation/templates/structures/iber/farmstead.xml:5
+#: simulation/templates/structures/iber/granary.xml:5
+msgid "Baserri"
+msgstr "粮仓"
+
+#: simulation/templates/structures/iber/field.xml:5
+msgid "Soro"
+msgstr "农田"
+
+#: simulation/templates/structures/iber/forge.xml:5
+msgid "Harotz"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/iber/fortress.xml:5
+msgid "Castro"
+msgstr "古堡"
+
+#: simulation/templates/structures/iber/house.xml:12
+msgid "Etxe"
+msgstr "住宅"
+
+#: simulation/templates/structures/iber/market.xml:12
+#: simulation/templates/structures/iber/market_stall.xml:5
+msgid "Arruga"
+msgstr "集市"
+
+#: simulation/templates/structures/iber/monument.xml:30
+#: simulation/templates/structures/iber/statue.xml:17
+msgid "Revered Monument"
+msgstr "纪念雕像"
+
+#: simulation/templates/structures/iber/monument.xml:31
+#: simulation/templates/structures/iber/statue.xml:18
+msgid "Gur Oroigarri"
+msgstr "纪念雕像"
+
+#: simulation/templates/structures/iber/monument.xml:35
+msgid "All units within vision of this monument will fight harder. Effective Range: 30 meters."
+msgstr "此纪念碑视野范围内的所有单位都将更加英勇作战。有效范围：30 米。"
+
+#: simulation/templates/structures/iber/outpost.xml:5
+msgid "Iberian Outpost"
+msgstr "伊比利亚瞭望塔"
+
+#: simulation/templates/structures/iber/range.xml:5
+msgid "Iberian Range"
+msgstr "伊比利亚靶场"
+
+#: simulation/templates/structures/iber/stable.xml:5
+msgid "Iberian Stables"
+msgstr "伊比利亚马厩"
+
+#: simulation/templates/structures/iber/storehouse.xml:5
+msgid "Ola"
+msgstr "仓库"
+
+#: simulation/templates/structures/iber/temple.xml:11
+msgid "Loki"
+msgstr "神庙"
+
+#: simulation/templates/structures/iber/wall.xml:9
+#: simulation/templates/structures/iber/wall_long.xml:9
+#: simulation/templates/structures/iber/wall_medium.xml:9
+#: simulation/templates/structures/iber/wall_short.xml:9
+#: simulation/templates/structures/iber/wallset_stone.xml:5
+msgid "Zabal Horma"
+msgstr "城墙"
+
+#: simulation/templates/structures/iber/wall_gate.xml:9
+msgid "Biko Sarbide"
+msgstr "城门"
+
+#: simulation/templates/structures/iber/wonder.xml:9
+msgid "Cancho Roano"
+msgstr "塔拉戈纳"
+
+#: simulation/templates/structures/imp/amphitheater.xml:5
+msgid "Amphitheātrum"
+msgstr "圆形竞技场"
+
+#: simulation/templates/structures/imp/arch.xml:23
+msgid "Triumphal Arch"
+msgstr "凯旋拱门"
+
+#: simulation/templates/structures/imp/arch.xml:24
+msgid "Arcus Triumphālis"
+msgstr "凯旋拱门"
+
+#: simulation/templates/structures/imp/arch.xml:25
+msgid "Arch"
+msgstr "凯旋门"
+
+#: simulation/templates/structures/imp/army_camp.xml:8
+#: simulation/templates/structures/rome/army_camp.xml:9
+#: simulation/templates/template_structure_military_army_camp.xml:61
+#: simulation/templates/template_structure_military_army_camp.xml:62
+msgid "Entrenched Army Camp"
+msgstr "设防野战军营"
+
+#: simulation/templates/structures/imp/army_camp.xml:9
+#: simulation/templates/structures/rome/army_camp.xml:10
+msgid "Castrum Vallum"
+msgstr "营寨壁垒"
+
+#: simulation/templates/structures/imp/army_camp.xml:29
+#: simulation/templates/structures/rome/army_camp.xml:47
+msgid "Colonize conquered territory by granting the Army Camp 'colonia' status."
+msgstr "授予野战军营“殖民地（colonia）”地位，以殖民已征服的领土。"
+
+#: simulation/templates/structures/imp/arsenal.xml:5
+msgid "Obsidionem Officinam"
+msgstr "攻城器械厂"
+
+#: simulation/templates/structures/imp/barracks.xml:12
+msgid "Castra Militum"
+msgstr "军团兵营"
+
+#: simulation/templates/structures/imp/barracks.xml:13
+msgid "Legionary Barracks"
+msgstr "军团兵营"
+
+#: simulation/templates/structures/imp/barracks.xml:14
+msgid "LegionaryBarracks"
+msgstr "军团兵营"
+
+#: simulation/templates/structures/imp/barracks.xml:17
+msgid "Train Legionary citizen soldiers here and research their improvements."
+msgstr "在此训练军团公民士兵并研发相关强化科技。"
+
+#: simulation/templates/structures/imp/barracks_aux.xml:21
+msgid "Castra Auxiliorum"
+msgstr "辅助部队兵营"
+
+#: simulation/templates/structures/imp/barracks_aux.xml:22
+msgid "Auxiliary Barracks"
+msgstr "辅助部队兵营"
+
+#: simulation/templates/structures/imp/barracks_aux.xml:23
+msgid "AuxiliaryBarracks"
+msgstr "辅助部队兵营"
+
+#: simulation/templates/structures/imp/barracks_aux.xml:28
+msgid "Train Auxiliary mercenary soldiers here and research their improvements."
+msgstr "在此训练辅助部队雇佣士兵并研发相关强化科技。"
+
+#: simulation/templates/structures/imp/civil_centre.xml:15
+msgid "Basilica"
+msgstr "巴西利卡"
+
+#: simulation/templates/structures/imp/corral.xml:9
+#: simulation/templates/structures/rome/corral.xml:9
+msgid "Saeptum"
+msgstr "畜栏"
+
+#: simulation/templates/structures/imp/defense_tower.xml:9
+msgid "Turris"
+msgstr "塔楼"
+
+#: simulation/templates/structures/imp/defense_tower_stone.xml:4
+msgid "Turrim Lapis"
+msgstr "石塔"
+
+#: simulation/templates/structures/imp/dock.xml:12
+#: simulation/templates/structures/rome/dock.xml:12
+msgid "Portus"
+msgstr "码头"
+
+#: simulation/templates/structures/imp/farmstead.xml:13
+#: simulation/templates/structures/imp/granary.xml:13
+msgid "Vīlla"
+msgstr "粮仓"
+
+#: simulation/templates/structures/imp/field.xml:5
+#: simulation/templates/structures/rome/field.xml:5
+msgid "Ager"
+msgstr "农田"
+
+#: simulation/templates/structures/imp/forge.xml:5
+msgid "Armamentarium"
+msgstr "军械工坊"
+
+#: simulation/templates/structures/imp/forge.xml:10
+msgid "Foundries give a trickle of 20 metal every 5 seconds, but cannot research technologies while in this state."
+msgstr "铸造厂每 5 秒稳定产出 20 金属，但处于此状态时无法研发科技。"
+
+#: simulation/templates/structures/imp/fortress.xml:5
+#: simulation/templates/structures/rome/fortress.xml:5
+msgid "Castellum"
+msgstr "要塞"
+
+#: simulation/templates/structures/imp/foundry.xml:4
+msgid "Imperialis Forensis"
+msgstr "帝国铸造厂"
+
+#: simulation/templates/structures/imp/foundry.xml:5
+msgid "Imperial Foundry"
+msgstr "帝国铸造厂"
+
+#: simulation/templates/structures/imp/foundry.xml:17
+msgid "Reverting the Foundry back into a Forge allows for researching more Technologies."
+msgstr "将铸造厂改回锻造工坊后，可继续研发更多科技。"
+
+#: simulation/templates/structures/imp/house.xml:5
+#: simulation/templates/structures/rome/house.xml:5
+msgid "Domus"
+msgstr "住宅"
+
+#: simulation/templates/structures/imp/market.xml:12
+#: simulation/templates/structures/rome/market.xml:12
+msgid "Mercātus"
+msgstr "集市"
+
+#: simulation/templates/structures/imp/market_stall.xml:5
+#: simulation/templates/structures/rome/market_stall.xml:5
+msgid "Venditor"
+msgstr "商摊"
+
+#: simulation/templates/structures/imp/outpost.xml:5
+msgid "Vigilarium"
+msgstr "哨所"
+
+#: simulation/templates/structures/imp/outpost_stone.xml:4
+msgid "Vigilarium Lapis"
+msgstr "石制哨所"
+
+#: simulation/templates/structures/imp/outpost_stone.xml:10
+msgid "Upgrade this outpost into a watchtower, with +50% health and capture points, and +5 garrison capacity."
+msgstr "将此瞭望塔升级为哨所，生命值与占领点数 +50%，驻扎容量 +5。"
+
+#: simulation/templates/structures/imp/shipyard.xml:12
+#: simulation/templates/structures/rome/shipyard.xml:12
+msgid "Navalia"
+msgstr "造船厂"
+
+#: simulation/templates/structures/imp/siege_wall_gate.xml:21
+#: simulation/templates/structures/rome/siege_wall_gate.xml:21
+msgid "Siege Wall Gate"
+msgstr "围城木墙门"
+
+#: simulation/templates/structures/imp/siege_wall_gate.xml:22
+#: simulation/templates/structures/rome/siege_wall_gate.xml:22
+msgid "Porta Circummūnītiōnis"
+msgstr "围城木墙门"
+
+#: simulation/templates/structures/imp/siege_wall_long.xml:23
+#: simulation/templates/structures/imp/siege_wall_medium.xml:23
+#: simulation/templates/structures/imp/siege_wall_short.xml:23
+#: simulation/templates/structures/imp/wallset_siege.xml:5
+#: simulation/templates/structures/rome/siege_wall_long.xml:23
+#: simulation/templates/structures/rome/siege_wall_medium.xml:23
+#: simulation/templates/structures/rome/siege_wall_short.xml:23
+#: simulation/templates/structures/rome/wallset_siege.xml:5
+msgid "Siege Wall"
+msgstr "围城木墙"
+
+#: simulation/templates/structures/imp/siege_wall_long.xml:24
+#: simulation/templates/structures/imp/siege_wall_medium.xml:24
+#: simulation/templates/structures/imp/siege_wall_short.xml:24
+#: simulation/templates/structures/rome/siege_wall_long.xml:24
+#: simulation/templates/structures/rome/siege_wall_medium.xml:24
+#: simulation/templates/structures/rome/siege_wall_short.xml:24
+#: simulation/templates/structures/rome/wallset_siege.xml:6
+msgid "Mūrus Circummūnītiōnis"
+msgstr "围城木墙"
+
+#: simulation/templates/structures/imp/siege_wall_long.xml:27
+#: simulation/templates/structures/imp/siege_wall_medium.xml:27
+#: simulation/templates/structures/imp/siege_wall_short.xml:27
+#: simulation/templates/structures/imp/wallset_siege.xml:11
+#: simulation/templates/structures/rome/siege_wall_long.xml:27
+#: simulation/templates/structures/rome/siege_wall_medium.xml:27
+#: simulation/templates/structures/rome/siege_wall_short.xml:27
+#: simulation/templates/structures/rome/wallset_siege.xml:11
+msgid "A wooden and turf palisade buildable in enemy and neutral territories."
+msgstr "可建在敌方和中立领土内的木质草皮栅栏。"
+
+#: simulation/templates/structures/imp/siege_wall_tower.xml:22
+#: simulation/templates/structures/rome/siege_wall_tower.xml:38
+msgid "Siege Wall Tower"
+msgstr "围城木墙塔"
+
+#: simulation/templates/structures/imp/siege_wall_tower.xml:23
+#: simulation/templates/structures/rome/siege_wall_tower.xml:39
+msgid "Turris Circummūnītiōnis"
+msgstr "围城木墙塔"
+
+#: simulation/templates/structures/imp/storehouse.xml:5
+msgid "Receptaculum"
+msgstr "蓄藏所"
+
+#: simulation/templates/structures/imp/temple.xml:17
+msgid "Aedes"
+msgstr "神殿"
+
+#: simulation/templates/structures/imp/temple_vesta.xml:35
+#: simulation/templates/structures/rome/temple_vesta.xml:35
+msgid "Temple of Vesta"
+msgstr "灶神殿"
+
+#: simulation/templates/structures/imp/temple_vesta.xml:36
+msgid "Aedes Vestae"
+msgstr "维斯塔神庙"
+
+#: simulation/templates/structures/imp/temple_vesta.xml:37
+msgid "TempleofVesta"
+msgstr "维斯塔神庙"
+
+#: simulation/templates/structures/imp/temple_vesta.xml:42
+msgid "Build this temple to greatly increase the loyalty of nearby structures and health of nearby units."
+msgstr "建造此神庙以大幅提升附近建筑的忠诚度与附近单位的生命值。"
+
+#: simulation/templates/structures/imp/tenement.xml:25
+msgid "Insula"
+msgstr "公寓楼"
+
+#: simulation/templates/structures/imp/tenement.xml:26
+msgid "Tenement Building"
+msgstr "多层公寓楼"
+
+#: simulation/templates/structures/imp/wall.xml:9
+#: simulation/templates/structures/imp/wall_long.xml:10
+#: simulation/templates/structures/imp/wall_medium.xml:10
+#: simulation/templates/structures/imp/wall_short.xml:10
+#: simulation/templates/structures/imp/wallset_stone.xml:5
+#: simulation/templates/structures/rome/wall_long.xml:9
+#: simulation/templates/structures/rome/wall_medium.xml:9
+#: simulation/templates/structures/rome/wall_short.xml:9
+#: simulation/templates/structures/rome/wallset_stone.xml:5
+msgid "Moenia"
+msgstr "城墙"
+
+#: simulation/templates/structures/imp/wall_gate.xml:9
+#: simulation/templates/structures/rome/wall_gate.xml:9
+msgid "Porta"
+msgstr "城门"
+
+#: simulation/templates/structures/imp/wall_tower.xml:9
+#: simulation/templates/structures/rome/wall_tower.xml:9
+msgid "Turris Lapidea"
+msgstr "城垣塔"
+
+#: simulation/templates/structures/imp/wallset_siege.xml:6
+msgid "Murus Latericius"
+msgstr "砖石城墙"
+
+#: simulation/templates/structures/imp/watchtower.xml:18
+msgid "Vigilarium Limites"
+msgstr "边防哨所"
+
+#: simulation/templates/structures/imp/watchtower.xml:19
+msgid "Frontier Watchtower"
+msgstr "边防哨所"
+
+#: simulation/templates/structures/imp/wonder.xml:15
+msgid "Amphitheatrum Flavium"
+msgstr "弗拉维圆形剧场（斗兽场）"
+
+#: simulation/templates/structures/kush/arsenal.xml:5
+msgid "Pr-ỉwn n ms"
+msgstr "攻城军械库"
+
+#: simulation/templates/structures/kush/barracks.xml:9
+msgid "pr-ms’yw"
+msgstr "兵营"
+
+#: simulation/templates/structures/kush/civil_centre.xml:9
+#: simulation/templates/structures/noba/civil_centre.xml:20
+msgid "Pr-nsw"
+msgstr "市政中心"
+
+#: simulation/templates/structures/kush/corral.xml:9
+msgid "ihy"
+msgstr "马厩"
+
+#: simulation/templates/structures/kush/defense_tower.xml:9
+msgid "tsmt ‘3"
+msgstr "堡垒"
+
+#: simulation/templates/structures/kush/dock.xml:9
+msgid "Mryt"
+msgstr "码头"
+
+#: simulation/templates/structures/kush/elephant_stable.xml:9
+msgid "Ỉḥ Abore"
+msgstr "阿博尔神庙"
+
+#: simulation/templates/structures/kush/field.xml:5
+#: simulation/templates/structures/noba/field.xml:11
+msgid "sht"
+msgstr "农田"
+
+#: simulation/templates/structures/kush/forge.xml:5
+msgid "hmw h’y n r3-‘"
+msgstr "工坊"
+
+#: simulation/templates/structures/kush/fortress.xml:9
+msgid "Htm"
+msgstr "堡垒"
+
+#: simulation/templates/structures/kush/house.xml:5
+#: simulation/templates/structures/noba/house.xml:9
+msgid "Pr"
+msgstr "住宅"
+
+#: simulation/templates/structures/kush/market.xml:9
+#: simulation/templates/structures/kush/market_stall.xml:5
+msgid "Pr-sbt"
+msgstr "集市"
+
+#: simulation/templates/structures/kush/outpost.xml:5
+msgid "trtr"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/kush/pyramid_1.xml:30
+#: simulation/templates/structures/pyramid_meroitic_1.xml:34
+msgid "Small Pyramid"
+msgstr "金字塔"
+
+#: simulation/templates/structures/kush/pyramid_1.xml:31
+#: simulation/templates/structures/pyramid_meroitic_1.xml:35
+msgid "mr"
+msgstr "金字塔"
+
+#: simulation/templates/structures/kush/pyramid_1.xml:37
+#: simulation/templates/structures/kush/pyramid_2.xml:37
+#: simulation/templates/structures/pyramid_meroitic_1.xml:41
+#: simulation/templates/structures/pyramid_meroitic_2.xml:41
+msgid "Pyramid"
+msgstr "金字塔"
+
+#: simulation/templates/structures/kush/pyramid_1.xml:42
+msgid "Build 2 to automatically research Town Phase. Increase territory radius of Civic Centers for each one built."
+msgstr "建造 2 座以自动研发城镇阶段。每建造一座都会扩大市政中心的领土半径。"
+
+#: simulation/templates/structures/kush/pyramid_2.xml:30
+#: simulation/templates/structures/pyramid_meroitic_2.xml:34
+msgid "Large Pyramid"
+msgstr "巨型金字塔"
+
+#: simulation/templates/structures/kush/pyramid_2.xml:31
+#: simulation/templates/structures/pyramid_meroitic_2.xml:35
+msgid "mr ‘3"
+msgstr "大金字塔"
+
+#: simulation/templates/structures/kush/pyramid_2.xml:42
+msgid "Build 2 to automatically research City Phase. Increase territory radius of Civic Centers for each one built."
+msgstr "建造 2 座以自动研发城市阶段。每建造一座都会扩大市政中心的领土半径。"
+
+#: simulation/templates/structures/kush/range.xml:9
+msgid "Pr-Pdt"
+msgstr "靶场"
+
+#: simulation/templates/structures/kush/shrine.xml:15
+#: simulation/templates/structures/shrine_zapotec.xml:9
+msgid "Shrine"
+msgstr "神庙"
+
+#: simulation/templates/structures/kush/shrine.xml:16
+#: simulation/templates/structures/ptol/kiosk.xml:16
+msgid "ḥwt-nṯr"
+msgstr "神庙"
+
+#: simulation/templates/structures/kush/stable.xml:9
+msgid "Ỉḥ Ssmt"
+msgstr "马厩"
+
+#: simulation/templates/structures/kush/storehouse.xml:5
+msgid "wd3t"
+msgstr "神像"
+
+#: simulation/templates/structures/kush/temple.xml:11
+#: simulation/templates/structures/kush/temple_2.xml:7
+msgid "Temple of Apedemak"
+msgstr "阿佩德马克神庙"
+
+#: simulation/templates/structures/kush/temple.xml:12
+#: simulation/templates/structures/kush/temple_2.xml:8
+#: simulation/templates/structures/noba/temple.xml:14
+msgid "Pr-‘Iprmk"
+msgstr "阿佩德马克神庙"
+
+#: simulation/templates/structures/kush/temple_3.xml:11
+msgid "Temple of Amun"
+msgstr "阿蒙神庙"
+
+#: simulation/templates/structures/kush/temple_3.xml:12
+#: simulation/templates/structures/kush/temple_amun.xml:28
+msgid "Pr-‘Imn"
+msgstr "阿蒙神庙"
+
+#: simulation/templates/structures/kush/temple_amun.xml:27
+msgid "Grand Temple of Amun"
+msgstr "纳帕塔神庙"
+
+#: simulation/templates/structures/kush/wall_gate.xml:9
+msgid "ʿryt"
+msgstr "城门"
+
+#: simulation/templates/structures/kush/wall_long.xml:9
+#: simulation/templates/structures/kush/wall_medium.xml:9
+#: simulation/templates/structures/kush/wall_short.xml:9
+#: simulation/templates/structures/kush/wallset_stone.xml:5
+msgid "sbty"
+msgstr "城墙"
+
+#: simulation/templates/structures/kush/wall_tower.xml:9
+msgid "sȝwt"
+msgstr "城门"
+
+#: simulation/templates/structures/kush/wonder.xml:9
+msgid "Mnw nht"
+msgstr "阿努比斯神殿"
+
+#: simulation/templates/structures/mace/academy.xml:14
+msgid "Royal Barracks"
+msgstr "皇家兵营"
+
+#: simulation/templates/structures/mace/academy.xml:15
+msgid "Stratopedon Basileios"
+msgstr "皇家兵营"
+
+#: simulation/templates/structures/mace/barracks.xml:27
+msgid "The Royal Barracks trains Elite Pezhetairoi pikemen, Shield Bearer champion hoplites, and Thorakites champion swordsmen. The Royal Barracks also has more technologies, and greater health and territory influence than a standard barracks."
+msgstr "皇家兵营可训练精锐步兵伙伴（Pezhetairoi）长枪兵、持盾卫队（Hypaspists）冠勇重装步兵以及胸甲剑士（Thorakites）冠勇。相比标准兵营，皇家兵营还拥有更多科技、更高生命值与更大领土影响力。"
+
+#: simulation/templates/structures/mace/fortress.xml:10
+msgid "Train Champions. Garrison up to 20 soldiers inside for stout defense."
+msgstr "训练冠勇。内部最多可驻扎 20 名士兵以提供坚固防御。"
+
+#: simulation/templates/structures/mace/stable.xml:10
+msgid "The Royal Stable trains Elite Thessalian spear cavalry and Hetairoi champion cavalry. The Royal Stable also has more technologies, and greater health and territory influence than a standard stable."
+msgstr "皇家马厩可训练精锐色萨利矛骑兵与伙伴骑兵（Hetairoi）冠勇。相比标准马厩，皇家马厩还拥有更多科技、更高生命值与更大领土影响力。"
+
+#: simulation/templates/structures/mace/stable_royal.xml:14
+msgid "Royal Stable"
+msgstr "皇家马厩"
+
+#: simulation/templates/structures/mace/stable_royal.xml:15
+msgid "Hippōn Basileios"
+msgstr "皇家马厩"
+
+#: simulation/templates/structures/mace/statue.xml:5
+msgid "Statue of Apollo"
+msgstr "阿波罗雕像"
+
+#: simulation/templates/structures/mace/temple.xml:8
+#: simulation/templates/structures/shrine_greek_01.xml:9
+msgid "Asclepeion"
+msgstr "阿斯克勒庇俄斯神庙"
+
+#: simulation/templates/structures/mace/wonder.xml:9
+msgid "Palace at Aigai"
+msgstr "艾盖王宫"
+
+#: simulation/templates/structures/maur/barracks.xml:9
+msgid "Sainyavasa"
+msgstr "兵营"
+
+#: simulation/templates/structures/maur/civil_centre.xml:12
+msgid "Rajadhanika"
+msgstr "市政中心"
+
+#: simulation/templates/structures/maur/corral.xml:9
+msgid "Gotra"
+msgstr "畜栏"
+
+#: simulation/templates/structures/maur/defense_tower.xml:5
+msgid "Udarka"
+msgstr "边防箭塔"
+
+#: simulation/templates/structures/maur/dock.xml:9
+msgid "Naukasthanaka"
+msgstr "码头"
+
+#: simulation/templates/structures/maur/elephant_stable.xml:8
+msgid "Vāraṇaśālā"
+msgstr "象厩司"
+
+#: simulation/templates/structures/maur/field.xml:5
+msgid "Kshetra"
+msgstr "农田"
+
+#: simulation/templates/structures/maur/field_cash_crops.xml:18
+msgid "Vrīhí"
+msgstr "稻田"
+
+#: simulation/templates/structures/maur/field_cash_crops.xml:20
+msgid "Build in neutral or own territory to harvest cash crops for coin. Build around a Farmstead to gain a +100% farming boost. There is a diminishing return effect where it is more efficient to use fewer gatherers per field. Max gatherers: 3."
+msgstr "可建在中立或己方领土内种植经济作物以获取钱币。建在粮仓周围可获得 +100% 耕作加成。存在收益递减机制，每块田地分配较少的采集者效率更高。最多采集者：3。"
+
+#: simulation/templates/structures/maur/forge.xml:5
+msgid "Lohakāra"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/maur/fortress.xml:5
+msgid "Durg"
+msgstr "城堡"
+
+#: simulation/templates/structures/maur/fortress.xml:6
+msgid "Train Champions. Garrison up to 20 Soldiers for a stout defense of Indian territory."
+msgstr "训练冠勇。最多可驻扎 20 名士兵以坚固守卫印度领土。"
+
+#: simulation/templates/structures/maur/house.xml:9
+msgid "Griham"
+msgstr "住宅"
+
+#: simulation/templates/structures/maur/market.xml:12
+#: simulation/templates/structures/maur/market_stall.xml:5
+msgid "Vipana"
+msgstr "集市"
+
+#: simulation/templates/structures/maur/outpost.xml:5
+msgid "Uparaksana"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/maur/outpost_stone.xml:4
+msgid "Tārāṅgaṇa"
+msgstr "庭院"
+
+#: simulation/templates/structures/maur/palace.xml:26
+#: simulation/templates/structures/maur/palace.xml:29
+#: simulation/templates/structures/maur/palace_small.xml:25
+#: simulation/templates/structures/maur/palace_small.xml:28
+#: simulation/templates/structures/pers/tachara.xml:29
+msgid "Palace"
+msgstr "王宫"
+
+#: simulation/templates/structures/maur/palace.xml:27
+#: simulation/templates/structures/maur/palace_small.xml:24
+msgid "Harmya"
+msgstr "王宫"
+
+#: simulation/templates/structures/maur/palace.xml:33
+#: simulation/templates/structures/maur/palace_small.xml:30
+msgid "Train your Hero and his Poison Maiden guards."
+msgstr "训练你的英雄及其毒女卫队。"
+
+#: simulation/templates/structures/maur/pillar_ashoka.xml:31
+msgid "Edict Pillar of Ashoka"
+msgstr "阿育王诏令石柱"
+
+#: simulation/templates/structures/maur/pillar_ashoka.xml:32
+msgid "Śāsana Stambha Aśokā"
+msgstr "阿育王诏令石柱"
+
+#: simulation/templates/structures/maur/shipyard.xml:9
+msgid "Yuddhanaukaa"
+msgstr "船厂"
+
+#: simulation/templates/structures/maur/stable.xml:9
+msgid "Ghudashaal"
+msgstr "马厩"
+
+#: simulation/templates/structures/maur/storehouse.xml:5
+msgid "Khalla"
+msgstr "仓库"
+
+#: simulation/templates/structures/maur/temple.xml:8
+msgid "Devalaya"
+msgstr "神庙"
+
+#: simulation/templates/structures/maur/wall_gate.xml:14
+msgid "Dwara"
+msgstr "城门"
+
+#: simulation/templates/structures/maur/wall_long.xml:15
+#: simulation/templates/structures/maur/wall_medium.xml:15
+#: simulation/templates/structures/maur/wall_short.xml:15
+#: simulation/templates/structures/maur/wallset_stone.xml:5
+msgid "Shilabanda"
+msgstr "城墙"
+
+#: simulation/templates/structures/maur/wall_tower.xml:18
+msgid "Puratta"
+msgstr "城垣塔"
+
+#: simulation/templates/structures/maur/wonder.xml:9
+msgid "Great Stupa of Sanchi"
+msgstr "桑奇大塔"
+
+#: simulation/templates/structures/mausoleum.xml:8
+#: simulation/templates/structures/wonders/mausoleum.xml:8
+msgid "Mausoleum at Halicarnassus"
+msgstr "陵墓"
+
+#: simulation/templates/structures/mausoleum.xml:9
+msgid "Mausōleion"
+msgstr "哈利卡纳苏斯陵墓"
+
+#: simulation/templates/structures/merc/camp_balkan.xml:4
+msgid "Balkan Mercenary Camp"
+msgstr "巴尔干雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_balkan.xml:5
+msgid "Balkan"
+msgstr "巴尔干"
+
+#: simulation/templates/structures/merc/camp_blemmye.xml:4
+msgid "Blemmye Encampment"
+msgstr "布莱米耶营地"
+
+#: simulation/templates/structures/merc/camp_blemmye.xml:5
+msgid "Blemmye"
+msgstr "布莱米耶"
+
+#: simulation/templates/structures/merc/camp_brythonic.xml:7
+msgid "Brythonic Tavern"
+msgstr "不列颠酒馆"
+
+#: simulation/templates/structures/merc/camp_brythonic.xml:8
+msgid "Brythonic"
+msgstr "不列颠"
+
+#: simulation/templates/structures/merc/camp_china.xml:4
+msgid "Chinese Mercenary Camp"
+msgstr "中原雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_china.xml:5
+msgid "Chinese"
+msgstr "简体中文"
+
+#: simulation/templates/structures/merc/camp_desert.xml:4
+msgid "Bedouin Encampment"
+msgstr "贝都因营地"
+
+#: simulation/templates/structures/merc/camp_desert.xml:5
+msgid "Bedouin"
+msgstr "贝都因"
+
+#: simulation/templates/structures/merc/camp_eastern.xml:4
+msgid "Eastern Mercenary Encampment"
+msgstr "东方雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_eastern.xml:5
+msgid "Eastern"
+msgstr "东方"
+
+#: simulation/templates/structures/merc/camp_egyptian.xml:4
+msgid "Egyptian Encampment"
+msgstr "埃及营地"
+
+#: simulation/templates/structures/merc/camp_egyptian.xml:5
+msgid "Egyptian"
+msgstr "埃及"
+
+#: simulation/templates/structures/merc/camp_gaul.xml:7
+msgid "Gallic Tavern"
+msgstr "高卢酒馆"
+
+#: simulation/templates/structures/merc/camp_gaul.xml:8
+msgid "Gallic"
+msgstr "高卢"
+
+#: simulation/templates/structures/merc/camp_german.xml:4
+msgid "Germanic Mercenary Camp"
+msgstr "日耳曼雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_german.xml:5
+msgid "German"
+msgstr "德语"
+
+#: simulation/templates/structures/merc/camp_greek.xml:4
+msgid "Greek Mercenary Camp"
+msgstr "希腊雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_greek.xml:5
+msgid "Greek"
+msgstr "希腊语"
+
+#: simulation/templates/structures/merc/camp_indian.xml:4
+msgid "Indian Mercenary Camp"
+msgstr "印度雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_indian.xml:5
+msgid "Indian"
+msgstr "印度"
+
+#: simulation/templates/structures/merc/camp_italy.xml:4
+msgid "Italian Mercenary Encampment"
+msgstr "意大利雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_jomon.xml:7
+msgid "Jomon Village"
+msgstr "绳文村落"
+
+#: simulation/templates/structures/merc/camp_jomon.xml:8
+msgid "Jomon"
+msgstr "绳文"
+
+#: simulation/templates/structures/merc/camp_jomon.xml:8
+msgid "Japanese"
+msgstr "日语"
+
+#: simulation/templates/structures/merc/camp_noba.xml:7
+msgid "Noba African Village"
+msgstr "诺巴非洲村落"
+
+#: simulation/templates/structures/merc/camp_noba.xml:8
+msgid "Noba"
+msgstr "诺巴"
+
+#: simulation/templates/structures/merc/camp_player.xml:4
+#: simulation/templates/structures/merc/camp_player.xml:5
+msgid "Faction Mercenary Camp"
+msgstr "派系雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_player.xml:6
+msgid "Player"
+msgstr "玩家"
+
+#: simulation/templates/structures/merc/camp_player.xml:7
+msgid "Capture this structure to train up to 30 mercenaries specific to your civilization, who train very fast and cost no population room."
+msgstr "占领此建筑可训练最多 30 名本文明专属雇佣兵，训练极快且不占用人口空间。"
+
+#: simulation/templates/structures/merc/camp_punic.xml:4
+msgid "North African Mercenary Camp"
+msgstr "北非雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_punic.xml:5
+msgid "Punic"
+msgstr "布匿"
+
+#: simulation/templates/structures/merc/camp_steppes.xml:8
+msgid "Nomad Encampment"
+msgstr "游牧民营地"
+
+#: simulation/templates/structures/merc/camp_steppes.xml:9
+msgid "Nomads"
+msgstr "游牧民"
+
+#: simulation/templates/structures/merc/camp_successor.xml:4
+msgid "Hellenistic Mercenary Camp"
+msgstr "希腊化雇佣兵营地"
+
+#: simulation/templates/structures/merc/camp_successor.xml:5
+msgid "Successor"
+msgstr "继业者"
+
+#: simulation/templates/structures/noba/granary.xml:15
+#: simulation/templates/structures/scyth/granary.xml:20
+#: simulation/templates/template_structure_economic_farmstead.xml:44
+#: simulation/templates/template_structure_economic_farmstead.xml:45
+#: simulation/templates/template_structure_economic_farmstead.xml:48
+#: simulation/templates/template_structure_economic_granary.xml:44
+#: simulation/templates/template_structure_economic_granary.xml:45
+#: simulation/templates/template_structure_economic_granary.xml:48
+msgid "Granary"
+msgstr "谷仓"
+
+#: simulation/templates/structures/noba/granary.xml:21
+#: simulation/templates/template_structure_economic_storehouse.xml:36
+#: simulation/templates/template_structure_economic_storehouse.xml:37
+#: simulation/templates/template_structure_economic_storehouse.xml:44
+msgid "Storehouse"
+msgstr "仓库"
+
+#: simulation/templates/structures/noba/granary.xml:24
+msgid "Dropsite for food, wood, stone, and metal resources. Research gathering improvements. Buildable in neutral and own territory."
+msgstr "食物、木材、石料和金属资源的存放点。研发采集强化科技。可建在中立和己方领土内。"
+
+#: simulation/templates/structures/noba/temple.xml:13
+msgid "Noba Shrine"
+msgstr "诺巴圣祠"
+
+#: simulation/templates/structures/palisades_gate.xml:24
+msgid "Allow units access through a palisade wall. Can be locked to prevent access."
+msgstr "允许单位穿过木墙。可锁定以阻止通行。"
+
+#: simulation/templates/structures/palisades_long.xml:35
+msgid "This will allow you to let units circulate through your fortifications."
+msgstr "允许你的单位在防御工事之间自由通行。"
+
+#: simulation/templates/structures/pers/arsenal.xml:5
+msgid "Persian Siege Workshop"
+msgstr "波斯攻城器械厂"
+
+#: simulation/templates/structures/pers/barracks.xml:5
+msgid "Padgan"
+msgstr "兵营"
+
+#: simulation/templates/structures/pers/civil_centre.xml:12
+msgid "Provincial Governor"
+msgstr "市政中心"
+
+#: simulation/templates/structures/pers/civil_centre.xml:13
+msgid "Xšaçapāvan"
+msgstr "市政中心"
+
+#: simulation/templates/structures/pers/corral.xml:12
+msgid "Gaiāšta"
+msgstr "畜栏"
+
+#: simulation/templates/structures/pers/defense_tower.xml:5
+#: simulation/templates/structures/pers/wall_tower.xml:9
+msgid "Pāyaud"
+msgstr "边防箭塔"
+
+#: simulation/templates/structures/pers/dock.xml:12
+#: simulation/templates/structures/pers/shipyard.xml:12
+msgid "Nāvašta"
+msgstr "码头"
+
+#: simulation/templates/structures/pers/elephant_stable.xml:5
+msgid "Fīl-ḵẖāna"
+msgstr "象厩"
+
+#: simulation/templates/structures/pers/field.xml:5
+msgid "Kaštrya"
+msgstr "农田"
+
+#: simulation/templates/structures/pers/field_cash_crops.xml:5
+msgid "Takestan"
+msgstr "葡萄园"
+
+#: simulation/templates/structures/pers/forge.xml:5
+msgid "Arštišta"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/pers/fortress.xml:9
+msgid "Didā"
+msgstr "堡垒"
+
+#: simulation/templates/structures/pers/fortress.xml:10
+msgid "Train Champion Cavalry and Chariots."
+msgstr "训练冠勇骑兵与战车。"
+
+#: simulation/templates/structures/pers/house.xml:9
+msgid "Huvādā"
+msgstr "住宅"
+
+#: simulation/templates/structures/pers/ice_house.xml:29
+msgid "Ice House"
+msgstr "冰窖"
+
+#: simulation/templates/structures/pers/ice_house.xml:30
+msgid "Yakhchāl"
+msgstr "冰窖"
+
+#: simulation/templates/structures/pers/ice_house.xml:31
+msgid "IceHouse"
+msgstr "冰窖"
+
+#: simulation/templates/structures/pers/ice_house.xml:42
+msgid "Increase the health of all Persian units and gain a trickle of Food resource for each Ice House built."
+msgstr "提高所有波斯单位的生命值，且每建造一座冰窖便持续产出少量食物。"
+
+#: simulation/templates/structures/pers/ishtar_gate.xml:15
+#: simulation/templates/structures/wonders/ishtar_gate.xml:8
+msgid "Ishtar Gate of Babylon"
+msgstr "巴比伦伊什塔尔城门"
+
+#: simulation/templates/structures/pers/ishtar_gate.xml:16
+msgid "A monumental gate from the walls of Babylon, a famous city conquered by the Persians."
+msgstr "波斯征服的名城巴比伦城墙上的宏伟城门。"
+
+#: simulation/templates/structures/pers/market.xml:12
+#: simulation/templates/structures/pers/market_stall.xml:5
+msgid "Ardatašta"
+msgstr "集市"
+
+#: simulation/templates/structures/pers/outpost.xml:5
+msgid "Didebani"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/pers/range.xml:12
+msgid "Persian Archery Range"
+msgstr "波斯靶场"
+
+#: simulation/templates/structures/pers/sb2.xml:22
+msgid "Persian Special Building"
+msgstr "波斯特殊建筑"
+
+#: simulation/templates/structures/pers/sb2.xml:23
+msgid "Parihuvādā"
+msgstr "哨所"
+
+#: simulation/templates/structures/pers/sb2.xml:25
+msgid "Train Kardakes mercenaries."
+msgstr "训练卡达克斯（Kardakes）雇佣兵。"
+
+#: simulation/templates/structures/pers/stable.xml:9
+msgid "Marābit̤"
+msgstr "边防堡垒"
+
+#: simulation/templates/structures/pers/statue.xml:12
+msgid "Lamassu"
+msgstr "拉马苏神像"
+
+#: simulation/templates/structures/pers/storehouse.xml:5
+msgid "Asiyah"
+msgstr "仓库"
+
+#: simulation/templates/structures/pers/tachara.xml:27
+msgid "Winter Palace"
+msgstr "冬宫"
+
+#: simulation/templates/structures/pers/tachara.xml:28
+msgid "Taçara"
+msgstr "冬宫"
+
+#: simulation/templates/structures/pers/tachara.xml:29
+msgid "Tachara"
+msgstr "塔查拉冬宫"
+
+#: simulation/templates/structures/pers/tachara.xml:38
+msgid "Train Persian Heroes and their “Immortals” bodyguards. Research “Satrapy Tribute,” which gives you a trickle of free resources for as long as the Tachara stands."
+msgstr "训练波斯英雄及其“不死军”卫队。研发“行省贡赋”后，只要塔查拉冬宫屹立，便会持续免费产出资源。"
+
+#: simulation/templates/structures/pers/tachara.xml:93
+msgid "Receive free Food tribute to your treasury from your subject peoples."
+msgstr "您的臣民向您提供食物做为朝贡，会持续存入您的国库。"
+
+#: simulation/templates/structures/pers/tachara.xml:101
+msgid "Receive free Wood tribute to your treasury from your subject peoples."
+msgstr "您的臣民向您提供木材做为朝贡，会持续存入您的国库。"
+
+#: simulation/templates/structures/pers/tachara.xml:109
+msgid "Receive free Stone tribute to your treasury from your subject peoples."
+msgstr "您的臣民向您提供石料做为朝贡，会持续存入您的国库。"
+
+#: simulation/templates/structures/pers/tachara.xml:117
+msgid "Receive free Metal tribute to your treasury from your subject peoples."
+msgstr "您的臣民向您提供金属做为朝贡，会持续存入您的国库。"
+
+#: simulation/templates/structures/pers/tachara.xml:125
+msgid "Receive free Coin tribute to your treasury from your subject peoples."
+msgstr "从臣属民族获得源源不断的免费钱币贡赋充实国库。"
+
+#: simulation/templates/structures/pers/temple.xml:11
+msgid "Ayadana"
+msgstr "火神庙"
+
+#: simulation/templates/structures/pers/wall.xml:9
+#: simulation/templates/structures/pers/wall_long.xml:9
+#: simulation/templates/structures/pers/wall_medium.xml:9
+#: simulation/templates/structures/pers/wall_short.xml:9
+#: simulation/templates/structures/pers/wallset_stone.xml:5
+msgid "Para"
+msgstr "城墙"
+
+#: simulation/templates/structures/pers/wall_gate.xml:9
+msgid "Duvarθiš"
+msgstr "墙"
+
+#: simulation/templates/structures/pers/watchtower.xml:22
+msgid "Desert Watchtower"
+msgstr "沙漠瞭望塔"
+
+#: simulation/templates/structures/pers/wonder.xml:9
+msgid "Apadana of Darius"
+msgstr "大流士阿帕达纳宫"
+
+#: simulation/templates/structures/pirates/dock.xml:8
+msgid "Pirate Port"
+msgstr "海盗港"
+
+#: simulation/templates/structures/ptol/dock.xml:9
+#: simulation/templates/structures/sele/dock.xml:9
+#: simulation/templates/structures/spart/dock.xml:12
+#: simulation/templates/structures/theb/dock.xml:12
+msgid "Limēn"
+msgstr "码头"
+
+#: simulation/templates/structures/ptol/kiosk.xml:15
+#: simulation/templates/structures/shrine_egyptian.xml:5
+#: simulation/templates/structures/shrine_kushite.xml:5
+msgid "Sanctuary Kiosk"
+msgstr "圣亭"
+
+#: simulation/templates/structures/ptol/lighthouse.xml:30
+#: simulation/templates/structures/ptol/lighthouse.xml:33
+msgid "Lighthouse"
+msgstr "亚历山大灯塔"
+
+#: simulation/templates/structures/ptol/lighthouse.xml:31
+msgid "Pharos"
+msgstr "亚历山大灯塔"
+
+#: simulation/templates/structures/ptol/lighthouse.xml:34
+msgid "Build upon the shoreline to see a vast area of the map. Vision range: 200 meters."
+msgstr "建于海岸线上以俯瞰地图上的广阔区域。视野范围：200 米。"
+
+#: simulation/templates/structures/ptol/military_colony.xml:9
+#: simulation/templates/structures/sele/military_colony.xml:9
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:24
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:25
+msgid "Military Colony"
+msgstr "军政殖民中心"
+
+#: simulation/templates/structures/ptol/military_colony.xml:10
+#: simulation/templates/structures/sele/military_colony.xml:10
+msgid "Klērouchia"
+msgstr "军政殖民中心"
+
+#: simulation/templates/structures/ptol/military_colony.xml:11
+msgid "This is the Ptolemaic expansion building, similar to Civic Centers for other factions. It is weaker, more prone to capture, and has a smaller territory influence, but is cheaper and builds a lot faster."
+msgstr "这是托勒密的扩张建筑，类似其他派系的市政中心。它更脆弱、更容易被占领且领土影响力较小，但造价更低且建造速度快得多。"
+
+#: simulation/templates/structures/ptol/range.xml:9
+msgid "Stratopedon tōn﻿ Psilōn"
+msgstr "轻步兵营"
+
+#: simulation/templates/structures/ptol/statue.xml:9
+msgid "Isis Cult Image"
+msgstr "伊西斯礼拜图"
+
+#: simulation/templates/structures/ptol/wonder.xml:9
+msgid "Hieron tou Hōrou"
+msgstr "宙斯神殿"
+
+#: simulation/templates/structures/pyramid_meroitic_1.xml:42
+#: simulation/templates/structures/pyramid_meroitic_2.xml:42
+msgid "Increase territory radius of Civic Centers for each Meroitic Pyramid captured."
+msgstr "每占领一座麦罗埃金字塔，扩大市政中心的领土半径。"
+
+#: simulation/templates/structures/rome/arsenal.xml:5
+msgid "Ballistārium"
+msgstr "攻城军械库"
+
+#: simulation/templates/structures/rome/barracks.xml:12
+msgid "Castrum"
+msgstr "兵营"
+
+#: simulation/templates/structures/rome/civil_centre.xml:17
+msgid "Forum"
+msgstr "市政中心"
+
+#: simulation/templates/structures/rome/defense_tower.xml:9
+msgid "Turrim Ligneam"
+msgstr "木塔"
+
+#: simulation/templates/structures/rome/farmstead.xml:13
+#: simulation/templates/structures/rome/granary.xml:13
+msgid "Granarium"
+msgstr "粮仓"
+
+#: simulation/templates/structures/rome/forge.xml:5
+msgid "Armāmentārium"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/rome/outpost.xml:5
+msgid "Vigilārium"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/rome/outpost_stone.xml:4
+msgid "Vigilārium Laterīcia"
+msgstr "砖石哨所"
+
+#: simulation/templates/structures/rome/range.xml:9
+msgid "Sagittae Intra Castra"
+msgstr "营内弓手阵"
+
+#: simulation/templates/structures/rome/stable.xml:12
+msgid "Equīle"
+msgstr "马厩"
+
+#: simulation/templates/structures/rome/statue.xml:12
+msgid "Capitoline Wolf"
+msgstr "卡比托利欧狼像"
+
+#: simulation/templates/structures/rome/storehouse.xml:5
+msgid "Receptāculum"
+msgstr "仓库"
+
+#: simulation/templates/structures/rome/temple.xml:8
+msgid "Aedēs"
+msgstr "神庙"
+
+#: simulation/templates/structures/rome/temple_mars.xml:24
+msgid "Temple of Mars"
+msgstr "战神殿"
+
+#: simulation/templates/structures/rome/temple_mars.xml:25
+msgid "Aedēs Mārtiālis"
+msgstr "马尔斯神殿"
+
+#: simulation/templates/structures/rome/temple_mars.xml:26
+msgid "Mars"
+msgstr "马尔斯神庙"
+
+#: simulation/templates/structures/rome/temple_mars.xml:29
+msgid "Build 1 to auto-research City Phase. Train Healers. Garrison up to 20 units to heal them at a quick rate (3 health per second). Research healing and religious improvements."
+msgstr "建造 1 座即可自动研发城市阶段。训练医师。最多可驻扎 20 个单位进行快速治疗（每秒 3 生命值）。研发治疗与宗教强化科技。"
+
+#: simulation/templates/structures/rome/temple_vesta.xml:36
+msgid "Aedēs Vestālis"
+msgstr "维斯塔神殿"
+
+#: simulation/templates/structures/rome/temple_vesta.xml:37
+msgid "Vesta"
+msgstr "维斯塔神庙"
+
+#: simulation/templates/structures/rome/temple_vesta.xml:42
+msgid "Build 1 to auto-research Town Phase, and also greatly increase the loyalty of nearby structures and health of nearby units."
+msgstr "建造 1 座即可自动研发城镇阶段，并大幅提升附近建筑的忠诚度与附近单位的生命值。"
+
+#: simulation/templates/structures/rome/wonder.xml:9
+msgid "Temple of Jupiter Capitolinus"
+msgstr "朱庇特·卡匹托利努斯神庙"
+
+#: simulation/templates/structures/scyth/barracks.xml:15
+#: simulation/templates/structures/scyth/barracks_empty.xml:21
+msgid "Kazarmætæ"
+msgstr "兵营"
+
+#: simulation/templates/structures/scyth/barracks.xml:19
+msgid "Train melee and ranged infantry. Research training improvements for infantry."
+msgstr "训练近战和远程步兵。研发步兵训练强化科技。"
+
+#: simulation/templates/structures/scyth/civil_centre.xml:26
+#: simulation/templates/structures/scyth/civil_centre_packed.xml:26
+msgid "Myggadžy Catyr"
+msgstr "堡垒"
+
+#: simulation/templates/structures/scyth/civil_centre_packed.xml:27
+msgid "Packed Civic Center"
+msgstr "打包的市政中心"
+
+#: simulation/templates/structures/scyth/corral.xml:19
+msgid "Cærægojty Khæbic"
+msgstr "工坊"
+
+#: simulation/templates/structures/scyth/dock.xml:12
+msgid "Nauty Aerlæuuæn"
+msgstr "靶场"
+
+#: simulation/templates/structures/scyth/field.xml:13
+msgid "Mænæuy Bydyr"
+msgstr "粮仓"
+
+#: simulation/templates/structures/scyth/field_cash_crops.xml:5
+msgid "Sænæfsirdon"
+msgstr "畜栏"
+
+#: simulation/templates/structures/scyth/forge.xml:12
+msgid "Æfsænvændag"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/scyth/fortress.xml:10
+msgid "Fidar"
+msgstr "马厩"
+
+#: simulation/templates/structures/scyth/fortress.xml:14
+msgid "Train Champion Cavalry units and construct Siege Rams."
+msgstr "训练冠勇骑兵单位并制造攻城车。"
+
+#: simulation/templates/structures/scyth/granary.xml:21
+msgid "Maenaeu"
+msgstr "集市"
+
+#: simulation/templates/structures/scyth/granary.xml:22
+#: simulation/templates/structures/scyth/storehouse.xml:24
+#: simulation/templates/structures/xion/granary.xml:20
+#: simulation/templates/structures/xion/storehouse.xml:20
+msgid "Dropsite for all resources. Train Slaves. Upgrade to a Resource Wagon to move this Storehouse across the map."
+msgstr "所有资源的存放点。训练奴隶。可升级为资源蓬车，将此仓库在地图上移动。"
+
+#: simulation/templates/structures/scyth/house.xml:17
+msgid "Ûrt"
+msgstr "穹庐"
+
+#: simulation/templates/structures/scyth/market.xml:16
+msgid "Dukani"
+msgstr "贸易站"
+
+#: simulation/templates/structures/scyth/market_stall.xml:8
+msgid "Bazaradon Lægæt"
+msgstr "集市"
+
+#: simulation/templates/structures/scyth/outpost.xml:9
+msgid "Qaqqaenaen Maesyg"
+msgstr "市政中心"
+
+#: simulation/templates/structures/scyth/palisades_rocks_long.xml:41
+#: simulation/templates/structures/scyth/palisades_rocks_medium.xml:41
+#: simulation/templates/structures/scyth/palisades_rocks_short.xml:40
+#: simulation/templates/structures/scyth/palisades_rocks_straight.xml:18
+#: simulation/templates/structures/scyth/palisades_rocks_tower.xml:41
+#: simulation/templates/structures/scyth/wallset_palisade.xml:11
+msgid "Qædyn Khul"
+msgstr "奇观"
+
+#: simulation/templates/structures/scyth/royal_yurt.xml:5
+#: simulation/templates/structures/xion/royal_yurt.xml:5
+#: simulation/templates/template_structure_civic_civil_centre.xml:11
+#: simulation/templates/template_structure_defensive_defense_tower.xml:5
+#: simulation/templates/template_structure_defensive_outpost.xml:5
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:5
+#: simulation/templates/template_structure_defensive_wall_tower.xml:5
+#: simulation/templates/template_structure_military_army_camp.xml:5
+#: simulation/templates/template_structure_military_fortress.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Arrow"
+msgstr "箭"
+
+#: simulation/templates/structures/scyth/royal_yurt.xml:71
+#: simulation/templates/structures/xion/royal_yurt.xml:71
+msgid "Royal Yurt"
+msgstr "皇家穹庐"
+
+#: simulation/templates/structures/scyth/royal_yurt.xml:72
+msgid "Paddzahadon Ûrtæ"
+msgstr "皇家穹庐"
+
+#: simulation/templates/structures/scyth/royal_yurt.xml:73
+msgid "Train Heroes, Battering Rams, and Champions. Research Special Technologies. Must be built within 60 meters of a Civic Center."
+msgstr "训练英雄、攻城车和冠勇。研发特殊科技。必须建在市政中心 60 米范围内。"
+
+#: simulation/templates/structures/scyth/royal_yurt.xml:74
+#: simulation/templates/structures/xion/royal_yurt.xml:74
+msgid "Royal_Yurt"
+msgstr "皇家穹庐"
+
+#: simulation/templates/structures/scyth/stable.xml:15
+msgid "Bæhty Khæbic"
+msgstr "圣地"
+
+#: simulation/templates/structures/scyth/statue.xml:26
+msgid "Ovu"
+msgstr "敖包"
+
+#: simulation/templates/structures/scyth/storehouse.xml:20
+msgid "Kéš"
+msgstr "神像"
+
+#: simulation/templates/structures/scyth/temple.xml:15
+msgid "Shaman's Tent"
+msgstr "萨满帐篷"
+
+#: simulation/templates/structures/scyth/temple.xml:16
+msgid "Šamany Cærænbynat"
+msgstr "萨满帐篷"
+
+#: simulation/templates/structures/scyth/wonder.xml:12
+msgid "Royal Burial Mound"
+msgstr "皇家墓冢"
+
+#: simulation/templates/structures/sele/fortress.xml:10
+msgid "Build siege engines and train Champions. Garrison up to 20 soldiers inside for stout defense."
+msgstr "制造攻城器械并训练冠勇。内部最多可驻扎 20 名士兵以提供坚固防御。"
+
+#: simulation/templates/structures/sele/military_colony.xml:11
+msgid "This is the Seleucid expansion building, similar to Civic Centers for other factions. It is weaker, more prone to capture, and has a smaller territory influence, but is cheaper and builds a lot faster."
+msgstr "这是塞琉古的扩张建筑，类似其他派系的市政中心。它更脆弱、更容易被占领且领土影响力较小，但造价更低且建造速度快得多。"
+
+#: simulation/templates/structures/sele/statue.xml:5
+msgid "Stuaue of Apollo"
+msgstr "阿波罗雕像"
+
+#: simulation/templates/structures/sele/wallset_stone.xml:5
+msgid "Teichos﻿"
+msgstr "城墙"
+
+#: simulation/templates/structures/sele/wonder.xml:9
+msgid "Temple of Pythian Apollo"
+msgstr "皮提亚阿波罗神庙"
+
+#: simulation/templates/structures/shrine_celtic.xml:9
+msgid "Henge"
+msgstr "环石坛"
+
+#: simulation/templates/structures/shrine_chinese.xml:9
+msgid "Bǎotǎ"
+msgstr "宝塔"
+
+#: simulation/templates/structures/shrine_japanese.xml:9
+#: simulation/templates/structures/yayo/shrine_statue.xml:25
+msgid "Yasirö"
+msgstr "社"
+
+#: simulation/templates/structures/shrine_persian.xml:9
+msgid "Fire Temple"
+msgstr "火之寺庙"
+
+#: simulation/templates/structures/shrine_zapotec_small.xml:9
+msgid "Small Shrine"
+msgstr "小圣祠"
+
+#: simulation/templates/structures/spart/barracks.xml:27
+msgid "Military Mess Hall"
+msgstr "军事共餐堂"
+
+#: simulation/templates/structures/spart/barracks.xml:28
+#: simulation/templates/structures/spart/barracks.xml:29
+msgid "Syssition"
+msgstr "共餐会"
+
+#: simulation/templates/structures/spart/barracks.xml:34
+msgid "Train hoplite units such as Perioikoi Hoplites and Spartiate champion infantry, and Spartan heroes."
+msgstr "训练边民重装步兵、斯巴达精锐冠勇步兵等重装步兵单位，以及斯巴达英雄。"
+
+#: simulation/templates/structures/spart/forge.xml:5
+#: simulation/templates/structures/theb/forge.xml:5
+msgid "Chalkéōn"
+msgstr "铜匠坊"
+
+#: simulation/templates/structures/spart/fortress.xml:14
+msgid "Phrôrion"
+msgstr "要塞"
+
+#: simulation/templates/structures/spart/fortress.xml:15
+msgid "Train Skiritai Commandos. Garrison up to 20 soldiers inside for stout defense."
+msgstr "训练斯奇里泰突击队（Skiritai）。内部最多可驻扎 20 名士兵以提供坚固防御。"
+
+#: simulation/templates/structures/spart/gerousia.xml:21
+msgid "Spartan Senate"
+msgstr "元老议厅"
+
+#: simulation/templates/structures/spart/gerousia.xml:22
+msgid "Gerousia"
+msgstr "元老议厅"
+
+#: simulation/templates/structures/spart/gerousia.xml:23
+msgid "Train Heroes."
+msgstr "训练英雄。"
+
+#: simulation/templates/structures/spart/range.xml:9
+msgid "Helot Practice Range"
+msgstr "黑劳士演武场"
+
+#: simulation/templates/structures/spart/statue.xml:5
+#: simulation/templates/structures/theb/statue.xml:5
+msgid "Discobolus"
+msgstr "掷铁饼者"
+
+#: simulation/templates/structures/spart/stoa_buildable.xml:8
+msgid "\\\"Persian\\\" Stoa"
+msgstr "“波斯”拱廊"
+
+#: simulation/templates/structures/spart/stoa_buildable.xml:9
+msgid "Stoa Persikē"
+msgstr "波斯拱廊"
+
+#: simulation/templates/structures/spart/wonder.xml:9
+msgid "Sanctuary of Artemis Orthias"
+msgstr "阿尔忒弥斯·奥尔提亚圣殿"
+
+#: simulation/templates/structures/syrac/library.xml:9
+#: simulation/templates/template_structure_special_library.xml:33
+#: simulation/templates/template_structure_special_library.xml:34
+#: simulation/templates/template_structure_special_library.xml:40
+msgid "Library"
+msgstr "图书馆"
+
+#: simulation/templates/structures/syrac/library.xml:10
+msgid "Archimedean Academy"
+msgstr "阿基米德学院"
+
+#: simulation/templates/structures/syrac/outpost.xml:5
+msgid "Prophylagma"
+msgstr "瞭望塔"
+
+#: simulation/templates/structures/syrac/outpost_stone.xml:4
+#: simulation/templates/structures/theb/outpost_stone.xml:4
+msgid "Lithoprophýlagma"
+msgstr "石制瞭望塔"
+
+#: simulation/templates/structures/syrac/ray_tower.xml:5
+msgid "Solar Death Ray"
+msgstr "聚光死线"
+
+#: simulation/templates/structures/syrac/statue.xml:5
+msgid "Ágalma Aréthousas"
+msgstr "阿瑞图萨神像"
+
+#: simulation/templates/structures/syrac/theater.xml:5
+#: simulation/templates/template_structure_special_theater.xml:38
+msgid "Theatron"
+msgstr "剧场"
+
+#: simulation/templates/structures/syrac/wonder.xml:9
+msgid "Euryalus Fortress"
+msgstr "欧律阿洛斯堡垒"
+
+#: simulation/templates/structures/theb/field.xml:5
+msgid "Agrοs"
+msgstr "农田"
+
+#: simulation/templates/structures/theb/wonder.xml:9
+msgid "Cadmeian Citadel"
+msgstr "卡德墨亚卫城"
+
+#: simulation/templates/structures/trading_post_steppe.xml:9
+msgid "Nomadic Trading Post"
+msgstr "游牧贸易站"
+
+#: simulation/templates/structures/wonders/athena_parthenos_base_huge.xml:8
+#: simulation/templates/structures/wonders/athena_parthenos_base_large.xml:8
+#: simulation/templates/structures/wonders/athena_parthenos_statue_huge.xml:8
+#: simulation/templates/structures/wonders/athena_parthenos_statue_large.xml:8
+msgid "Athena Parthenos"
+msgstr "雅典娜·帕提农神像"
+
+#: simulation/templates/structures/wonders/colossus_of_rhodes.xml:8
+#: simulation/templates/structures/wonders/colossus_of_rhodes_covered.xml:8
+msgid "Colossus of Rhodes"
+msgstr "罗德岛太阳神巨像"
+
+#: simulation/templates/structures/wonders/colossus_of_rhodes.xml:9
+#: simulation/templates/structures/wonders/colossus_of_rhodes_covered.xml:9
+msgid ""
+"“To you, O Sun, the people of Dorian Rhodes set up this bronze statue reaching to Olympus, when they had pacified the waves of war and crowned their city with the spoils taken from the enemy. Not only over the seas but also on land did they kindle the lovely torch of freedom and independence. For to the descendants of Herakles belongs dominion over sea and land.”\n"
+"\n"
+"Thus was the dedication text for the great colossal bronze statue situated near the mouth of the harbor of Rhodes. Constructed between 292 BC and 280 BC by the famed sculptor Chares of Lindos, the statue was a depiction of the god Helios, the patron deity of Rhodes.\n"
+"\n"
+"The statue stood for 54 years until a 226 BC earthquake caused significant damage to large portions of Rhodes, including the harbor and commercial buildings. The statue snapped at the knees and fell over onto land. Ptolemy III offered to pay for the reconstruction of the statue, but the Oracle of Delphi made the Rhodians fear that they had offended Helios, and they declined to rebuild it."
+msgstr ""
+"“太阳神啊，当多利安的罗得斯人民平息战火波涛、以敌军战利品为城市加冕之时，他们为你竖起这座直抵奥林匹斯的青铜巨像。无论在海上还是陆地，他们都点燃了自由与独立的美好火炬；因为赫拉克勒斯的后裔理应统御海陆。”\n"
+"\n"
+"这便是矗立于罗得斯港口入口处的宏伟青铜巨像上的献词。该像由著名雕塑家林多斯的查尔斯于公元前 292 年至前 280 年间铸造，描绘的是罗得斯的守护神太阳神赫利俄斯。\n"
+"\n"
+"巨像矗立了 54 年，直至公元前 226 年一场大地震重创罗得斯大片城区（包括港口与商业建筑），巨像自膝部折断倒伏在陆地上。托勒密三世曾愿出资重修巨像，但德尔斐神谕使罗得斯人担心冒犯赫利俄斯，遂婉拒了重建。"
+
+#: simulation/templates/structures/wonders/hanging_gardens.xml:8
+msgid "Hanging Gardens of Babylon"
+msgstr "巴比伦空中花园"
+
+#: simulation/templates/structures/wonders/lighthouse_of_alexandria.xml:8
+msgid "Lighthouse of Alexandria"
+msgstr "亚历山大灯塔"
+
+#: simulation/templates/structures/wonders/pyramid_of_khafre.xml:8
+msgid "Great Pyramid of Khafre"
+msgstr "哈夫拉大金字塔"
+
+#: simulation/templates/structures/wonders/temple_of_zeus.xml:8
+msgid "Temple of Zeus at Olympia"
+msgstr "奥林匹亚宙斯神庙"
+
+#: simulation/templates/structures/xion/fortress.xml:17
+msgid "Captured Chinese Fortress"
+msgstr "被占领的中原堡垒"
+
+#: simulation/templates/structures/xion/market.xml:17
+msgid "Market Depot"
+msgstr "集市货栈"
+
+#: simulation/templates/structures/xion/royal_yurt.xml:73
+msgid "Train Heroes, Champions and research Special Technologies. Must be built within 60 meters of a Civic Center."
+msgstr "训练英雄、冠勇并研发特殊科技。必须建在市政中心 60 米范围内。"
+
+#: simulation/templates/structures/xion/statue.xml:23
+msgid "Ovoo"
+msgstr "敖包"
+
+#: simulation/templates/structures/xion/wonder.xml:12
+msgid "Cosmic Horse"
+msgstr "天马神像"
+
+#: simulation/templates/structures/yayo/arsenal.xml:13
+msgid "Takumiya"
+msgstr "匠屋"
+
+#: simulation/templates/structures/yayo/barracks.xml:12
+msgid "Tamuro"
+msgstr "屯营"
+
+#: simulation/templates/structures/yayo/civil_centre.xml:5
+msgid "Nezirö"
+msgstr "根城"
+
+#: simulation/templates/structures/yayo/corral.xml:12
+msgid "Koya"
+msgstr "小屋"
+
+#: simulation/templates/structures/yayo/defense_tower.xml:9
+#: simulation/templates/structures/yayo/defense_tower_stone.xml:13
+#: simulation/templates/structures/yayo/sentry_tower.xml:9
+msgid "Yagura"
+msgstr "矢仓"
+
+#: simulation/templates/structures/yayo/defense_tower.xml:16
+msgid "Fortified Towers have +50% health, +50% territory influence, +25% vision, +25% attack range, and additional technologies."
+msgstr "加固塔楼生命值 +50%、领土影响力 +50%、视野 +25%、攻击射程 +25%，并拥有额外科技。"
+
+#: simulation/templates/structures/yayo/defense_tower_stone.xml:14
+msgid "Fortified Defense Tower"
+msgstr "加固防御塔"
+
+#: simulation/templates/structures/yayo/dock.xml:9
+msgid "Minato"
+msgstr "港"
+
+#: simulation/templates/structures/yayo/field.xml:9
+msgid "Ta"
+msgstr "田"
+
+#: simulation/templates/structures/yayo/field_cash_crops.xml:5
+msgid "Patake"
+msgstr "旱田"
+
+#: simulation/templates/structures/yayo/forge.xml:5
+msgid "Kanutiya"
+msgstr "锻冶屋"
+
+#: simulation/templates/structures/yayo/fortress.xml:12
+msgid "Kï"
+msgstr "木栅"
+
+#: simulation/templates/structures/yayo/house.xml:9
+msgid "Ipe"
+msgstr "家"
+
+#: simulation/templates/structures/yayo/market.xml:9
+msgid "Iti"
+msgstr "市"
+
+#: simulation/templates/structures/yayo/market_stall.xml:5
+msgid "Misedana"
+msgstr "店棚"
+
+#: simulation/templates/structures/yayo/outpost.xml:5
+msgid "Mipari"
+msgstr "御梁"
+
+#: simulation/templates/structures/yayo/range.xml:12
+msgid "Yanipa"
+msgstr "大屋"
+
+#: simulation/templates/structures/yayo/shrine_statue.xml:28
+msgid "Send units to praise this Shrine to receive Glory."
+msgstr "派遣单位向此圣祠祈祷以获取荣耀。"
+
+#: simulation/templates/structures/yayo/temple.xml:12
+msgid "Miya"
+msgstr "宫"
+
+#: simulation/templates/structures/yayo/wall_gate.xml:15
+msgid "Kado"
+msgstr "门"
+
+#: simulation/templates/structures/yayo/wall_long.xml:15
+#: simulation/templates/structures/yayo/wall_medium.xml:15
+#: simulation/templates/structures/yayo/wall_short.xml:15
+#: simulation/templates/structures/yayo/wallset_stone.xml:5
+msgid "Kaki"
+msgstr "垣"
+
+#: simulation/templates/structures/yayo/wall_tower.xml:15
+msgid "Sumi"
+msgstr "隅"
+
+#: simulation/templates/structures/yayo/wonder.xml:9
+msgid "Ituki nö Miya"
+msgstr "斋宫"
+
+#: simulation/templates/structures/yayo/wonder.xml:10
+msgid "Ise Grand Shrine"
+msgstr "伊势神宫"
+
+#: simulation/templates/structures/zapo/ball_court.xml:22
+msgid "Ball Court"
+msgstr "球场"
+
+#: simulation/templates/structures/zapo/barracks.xml:12
+msgid "Naj Ba’ate’il"
+msgstr "兵营"
+
+#: simulation/templates/structures/zapo/civil_centre.xml:5
+msgid "Luhui Guidxi"
+msgstr "市政中心"
+
+#: simulation/templates/structures/zapo/corral.xml:12
+msgid "Kúuchil"
+msgstr "马厩"
+
+#: simulation/templates/structures/zapo/defense_tower.xml:9
+msgid "Áantaj kiaqte’"
+msgstr "锻造工坊"
+
+#: simulation/templates/structures/zapo/dock.xml:9
+#: simulation/templates/template_structure_economic_dock.xml:37
+msgid "Dock"
+msgstr "码头"
+
+#: simulation/templates/structures/zapo/farmstead.xml:9
+#: simulation/templates/structures/zapo/granary.xml:9
+#: simulation/templates/template_structure_special_farmstead.xml:42
+#: simulation/templates/template_structure_special_farmstead.xml:44
+#: simulation/templates/template_structure_special_rotarymill.xml:41
+#: simulation/templates/template_structure_special_rotarymill.xml:43
+msgid "Farmstead"
+msgstr "粮仓"
+
+#: simulation/templates/structures/zapo/field.xml:5
+msgid "Corn Field"
+msgstr "玉米田"
+
+#: simulation/templates/structures/zapo/field.xml:6
+msgid "Rudxiiba Binii Xuba"
+msgstr "粮仓"
+
+#: simulation/templates/structures/zapo/field_cash_crops.xml:5
+msgid "Kakau"
+msgstr "可可田"
+
+#: simulation/templates/structures/zapo/forge.xml:5
+msgid "ch’ayal ch’ich’"
+msgstr "黑曜石工坊"
+
+#: simulation/templates/structures/zapo/fortress.xml:9
+msgid "Nukuch naj"
+msgstr "堡垒"
+
+#: simulation/templates/structures/zapo/house.xml:14
+msgid "Lidxi"
+msgstr "住宅"
+
+#: simulation/templates/structures/zapo/market.xml:9
+#: simulation/templates/structures/zapo/market_stall.xml:5
+msgid "K’íiwik"
+msgstr "集市"
+
+#: simulation/templates/structures/zapo/outpost.xml:5
+msgid "Zapotec Outpost"
+msgstr "萨波特克瞭望塔"
+
+#: simulation/templates/structures/zapo/range.xml:9
+msgid "Zapotec Archery Range"
+msgstr "萨波特克靶场"
+
+#: simulation/templates/structures/zapo/storehouse.xml:9
+msgid "Ta’ak"
+msgstr "木墙"
+
+#: simulation/templates/structures/zapo/temple.xml:12
+msgid "Yudau"
+msgstr "神像"
+
+#: simulation/templates/structures/zapo/wall_gate.xml:9
+msgid "Joonaj"
+msgstr "神庙"
+
+#: simulation/templates/structures/zapo/wall_long.xml:10
+#: simulation/templates/structures/zapo/wall_medium.xml:10
+#: simulation/templates/structures/zapo/wall_short.xml:10
+msgid "Pak’"
+msgstr "城墙"
+
+#: simulation/templates/structures/zapo/wonder.xml:17
+msgid "Yoo Danibaan"
+msgstr "阿尔班山神庙"
+
+#: simulation/templates/template_structure_civic.xml:9
+msgid "Civic Structure"
+msgstr "民政类型建筑"
+
+#: simulation/templates/template_structure_civic.xml:10
+msgid "Civic"
+msgstr "民政"
+
+#: simulation/templates/template_structure_civic.xml:10
+#: simulation/templates/template_structure_defensive_outpost.xml:83
+#: simulation/templates/template_structure_economic_dock.xml:37
+#: simulation/templates/template_structure_economic_market_stall.xml:44
+#: simulation/templates/template_structure_special_amphitheater.xml:43
+#: simulation/templates/template_structure_special_farmstead.xml:44
+#: simulation/templates/template_structure_special_library.xml:40
+#: simulation/templates/template_structure_special_merc_camp.xml:39
+#: simulation/templates/template_structure_special_rotarymill.xml:43
+#: simulation/templates/template_structure_special_slave_market.xml:39
+#: simulation/templates/template_structure_special_theater.xml:44
+#: simulation/templates/template_structure_wonder.xml:36
+msgid "Capturable"
+msgstr "可占领"
+
+#: simulation/templates/template_structure_civic_civil_centre.xml:87
+#: simulation/templates/template_structure_civic_civil_centre.xml:88
+msgid "Civic Center"
+msgstr "市政中心"
+
+#: simulation/templates/template_structure_civic_civil_centre.xml:89
+msgid "Build to found new settlements. Train citizens. Garrison: 20."
+msgstr "建造以建立新聚落。训练居民。驻扎上限：20。"
+
+#: simulation/templates/template_structure_civic_civil_centre.xml:90
+msgid "The center of a settlement is the population's social and civic hub of daily life, around which the entire settlement is built."
+msgstr "定居点的核心是民众日常社会与市政生活的枢纽，整座定居点皆围绕它而建。"
+
+#: simulation/templates/template_structure_civic_civil_centre.xml:98
+#: simulation/templates/template_structure_economic_dock.xml:37
+#: simulation/templates/template_structure_economic_farmstead.xml:48
+#: simulation/templates/template_structure_economic_granary.xml:48
+#: simulation/templates/template_structure_economic_storehouse.xml:44
+msgid "Dropsite"
+msgstr "篷车"
+
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:26
+msgid "MilitaryColony"
+msgstr "军事殖民地"
+
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:28
+msgid "This is the Seleucid expansion building, similar to Civic Centers for other factions. It is weaker and carries a smaller territory influence, but is cheaper and built faster."
+msgstr "这是塞琉古的扩张建筑，类似其他派系的市政中心。它更脆弱且领土影响力较小，但造价更低且建造更快。"
+
+#: simulation/templates/template_structure_civic_civil_centre_military_colony.xml:29
+msgid "A Military Colony is founded to supply its home city (or kingdom) with a military advantage by projecting power into new territories. Colonists still have allegiance to their home city and are required to supply their hegemon with soldiers and supplies when called to arms."
+msgstr "建立军事殖民地旨在将力量投射至新领土，从而为母邦（或王国）提供军事优势。殖民者仍效忠于母邦，并在战事征召时有义务向宗主国提供兵员与物资。"
+
+#: simulation/templates/template_structure_civic_house.xml:34
+msgid "Increase the population limit."
+msgstr "提升人口上限。"
+
+#: simulation/templates/template_structure_civic_house.xml:35
+msgid "Housing has been an important element for human survival for tens of thousands of years. Little is known about the earliest origin of the house and its interior, however it can be traced back to the simplest form of shelters. An exceptionally well-preserved house dating to the fifth millennium BC and with its contents still preserved was for example excavated at Tell Madhur in Iraq. Roman architect Vitruvius' theories have claimed the first form of architecture as a frame of timber branches finished in mud, also known as the primitive hut. In Ancient Rome, the domus (plural domūs, genitive domūs or domī) was the type of town house occupied by the upper classes and some wealthy freedmen during the Republican and Imperial eras."
+msgstr "数万年来，住宅一直是人类生存的重要依托。尽管最早的住宅及其内部构造的起源已难以详考，但可追溯至最简陋的庇护所。例如在伊拉克泰勒马杜尔曾发掘出一座公元前 5 千纪的住宅，连同室内器物都保存得异常完好。罗马建筑师维特鲁威认为，最早的建筑形式是用泥土涂抹木枝骨架而成的“原始棚屋”。而在古罗马共和国与帝国时期，多穆斯（domus）则是上层阶级与部分富裕获释奴隶居住的城内宅邸。"
+
+#: simulation/templates/template_structure_civic_royal_stoa.xml:35
+msgid "Add +10 to Population Cap. Recruit special units."
+msgstr "人口上限 +10。招募特殊单位。"
+
+#: simulation/templates/template_structure_civic_royal_stoa.xml:36
+#: simulation/templates/template_structure_special_stoa.xml:43
+msgid "A stoa is a covered walkway or portico, commonly for public use. Early stoas were open at the entrance with columns, usually of the Doric order, lining the side of the building; they created a safe, enveloping, protective atmosphere."
+msgstr "柱廊（Stoa）是一种常用于公共用途的有顶走廊或门廊。早期柱廊入口敞开，建筑一侧列有多立克柱式的立柱，营造出安全、环抱且遮风挡雨的公共空间。"
+
+#: simulation/templates/template_structure_civic_temple.xml:33
+#: simulation/templates/template_structure_civic_temple.xml:34
+#: simulation/templates/template_structure_civic_temple.xml:35
+msgid "Temple"
+msgstr "神庙"
+
+#: simulation/templates/template_structure_civic_temple.xml:39
+msgid "A temple (from the Latin templum) is a building reserved for spiritual rituals and activities such as prayer and sacrifice."
+msgstr "神庙（Temple，源自拉丁语 templum）是专门用于祈祷、献祭等宗教仪式的神圣建筑。"
+
+#: simulation/templates/template_structure_civic_temple.xml:40
+msgid "Train Healers. Garrison up to 20 units to heal them at a quick rate (3 health per second). Research healing and religious improvements."
+msgstr "训练医师。最多可驻扎 20 个单位进行快速治疗（每秒 3 生命值）。研发治疗与宗教强化科技。"
+
+#: simulation/templates/template_structure_defensive.xml:4
+msgid "Defensive Structure"
+msgstr "城防建筑"
+
+#: simulation/templates/template_structure_defensive_defense_tower.xml:80
+msgid "Defense Tower"
+msgstr "防御塔"
+
+#: simulation/templates/template_structure_defensive_defense_tower.xml:81
+msgid "Wooden Defense Tower"
+msgstr "木制防御塔"
+
+#: simulation/templates/template_structure_defensive_defense_tower.xml:83
+#: simulation/templates/template_structure_defensive_outpost.xml:83
+msgid "Wood"
+msgstr "木材"
+
+#: simulation/templates/template_structure_defensive_defense_tower.xml:83
+#: simulation/templates/template_structure_defensive_wall_tower.xml:77
+#: simulation/templates/template_structure_military_fortress.xml:80
+msgid "Ranged"
+msgstr "远程"
+
+#: simulation/templates/template_structure_defensive_defense_tower.xml:84
+msgid "Shoots arrows. Garrison to provide extra defense. Can be built in allied territory for mutual defense. Upgrade to a Stone Defense Tower for 100 stone."
+msgstr "发射箭矢。驻扎单位可提供额外防御。可建在盟友领土内进行协同防御。可花费 100 石料升级为石制防御塔。"
+
+#: simulation/templates/template_structure_defensive_defense_tower.xml:130
+msgid "Stone Towers have +100% health, +20% territory influence, +20% vision, +20% attack range, and additional technologies."
+msgstr "石塔生命值 +100%、领土影响力 +20%、视野 +20%、攻击射程 +20%，并拥有额外科技。"
+
+#: simulation/templates/template_structure_defensive_outpost.xml:81
+msgid "Build in neutral and own territories to scout areas of the map. Loyalty slowly decays while in neutral territory unless garrisoned with a soldier."
+msgstr "建在中立和己方领土内以侦察地图区域。除非驻扎士兵，否则在中立领土内忠诚度会缓慢衰减。"
+
+#: simulation/templates/template_structure_defensive_outpost.xml:133
+msgid "Stone Outposts have double health and no loyalty drain."
+msgstr "石制瞭望塔拥有双倍生命值且不会流失忠诚度。"
+
+#: simulation/templates/template_structure_defensive_palisade.xml:23
+msgid "A wooden palisade, little better than a fence."
+msgstr "一道木墙，比篱笆略胜一筹。"
+
+#: simulation/templates/template_structure_defensive_tower_ray.xml:5
+msgctxt "Name of an attack, usually the weapon."
+msgid "Photon"
+msgstr "光子"
+
+#: simulation/templates/template_structure_defensive_tower_ray.xml:58
+msgid "Death Ray"
+msgstr "死线"
+
+#: simulation/templates/template_structure_defensive_tower_ray.xml:60
+msgid "Shoots a beam of focused sunlight at enemy ships and siege, burning them"
+msgstr "向敌方船只和攻城器械发射聚焦太阳光束将其焚毁"
+
+#: simulation/templates/template_structure_defensive_tower_ray.xml:61
+#: simulation/templates/template_structure_defensive_tower_stone.xml:33
+msgid "StoneTower"
+msgstr "边防箭塔"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:38
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:39
+msgid "Sentry Tower"
+msgstr "哨塔"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:42
+msgid "SentryTower"
+msgstr "哨塔"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:43
+msgid "Shoots arrows. Garrison to provide extra defence. Needs the murder holes tech to protect its foot. Upgradeable to stone tower."
+msgstr "发射箭矢。驻扎单位可提供额外防御。需要“杀戮孔”科技以保护塔脚。可升级为石塔。"
+
+#: simulation/templates/template_structure_defensive_tower_sentry.xml:61
+msgid "Reinforce with stone and upgrade to a defense tower."
+msgstr "将防御塔“哨塔”升级为“边防箭塔”。"
+
+#: simulation/templates/template_structure_defensive_tower_stone.xml:30
+msgid "Stone Tower"
+msgstr "边防箭塔"
+
+#: simulation/templates/template_structure_defensive_tower_stone.xml:32
+msgid "Garrison Infantry for additional arrows. Needs the “Murder Holes” technology to protect its foot."
+msgstr "步兵驻军可增加箭矢攻击，需解锁‘悬眼’科技以保护塔基。"
+
+#: simulation/templates/template_structure_defensive_wall.xml:30
+#: simulation/templates/template_structure_defensive_wall_gate.xml:32
+msgid "Wall"
+msgstr "城墙"
+
+#: simulation/templates/template_structure_defensive_wall.xml:30
+#: simulation/templates/template_structure_defensive_wall_gate.xml:32
+#: simulation/templates/template_structure_defensive_wall_tower.xml:77
+msgid "StoneWall"
+msgstr "石墙"
+
+#: simulation/templates/template_structure_defensive_wall.xml:35
+msgid "Wall off your town for a stout defense."
+msgstr "用城墙围起你的城镇，构筑坚固防御。"
+
+#: simulation/templates/template_structure_defensive_wall_gate.xml:28
+#: simulation/templates/template_structure_defensive_wall_gate.xml:29
+msgid "City Gate"
+msgstr "城门"
+
+#: simulation/templates/template_structure_defensive_wall_gate.xml:30
+msgid "Allow units access through a wall. Can be locked to prevent access."
+msgstr "允许单位穿过城墙。可锁定以阻止通行。"
+
+#: simulation/templates/template_structure_defensive_wall_gate.xml:32
+msgid "Gate"
+msgstr "城门"
+
+#: simulation/templates/template_structure_defensive_wall_long.xml:14
+msgid "Convert to a Gate."
+msgstr "改造为城门。"
+
+#: simulation/templates/template_structure_defensive_wall_long.xml:19
+msgid "Upgrade this long wall section to a passable gate."
+msgstr "将此长段城墙升级为可通行的城门。"
+
+#: simulation/templates/template_structure_defensive_wall_tower.xml:74
+#: simulation/templates/template_structure_defensive_wall_tower.xml:75
+msgid "Wall Turret"
+msgstr "城垣塔"
+
+#: simulation/templates/template_structure_defensive_wall_tower.xml:76
+msgid "Garrison ranged infantry safely inside to fire arrows at nearby enemies."
+msgstr "将远程步兵安全驻扎在内部，向附近敌人射箭。"
+
+#: simulation/templates/template_structure_defensive_wall_tower.xml:77
+msgid "WallTower"
+msgstr "城墙塔"
+
+#: simulation/templates/template_structure_economic.xml:4
+msgid "Economic Structure"
+msgstr "经济建筑"
+
+#: simulation/templates/template_structure_economic.xml:5
+#: simulation/templates/template_structure_economic_dock.xml:37
+msgid "Economic"
+msgstr "经济"
+
+#: simulation/templates/template_structure_economic_dock.xml:28
+#: simulation/templates/template_structure_economic_dock.xml:29
+msgid "Commercial Dock"
+msgstr "商业码头"
+
+#: simulation/templates/template_structure_economic_dock.xml:30
+msgid "Build upon a shoreline to construct Fishing Boats and to open sea trade with Merchant Ships."
+msgstr "建于海岸线上以建造渔船，并通过商船开启海上贸易。"
+
+#: simulation/templates/template_structure_economic_dock.xml:37
+msgid "SeaTrade"
+msgstr "海路贸易"
+
+#: simulation/templates/template_structure_economic_farmstead.xml:46
+#: simulation/templates/template_structure_economic_granary.xml:46
+msgid "Dropsite for the Food resource. Research Food gathering improvements. Buildable in neutral and own territory."
+msgstr "食物资源的存放点。研发食物采集强化科技。可建在中立和己方领土内。"
+
+#: simulation/templates/template_structure_economic_market.xml:41
+#: simulation/templates/template_structure_economic_market.xml:42
+#: simulation/templates/template_structure_economic_market.xml:51
+#: simulation/templates/template_structure_economic_market_stall.xml:12
+msgid "Market"
+msgstr "集市"
+
+#: simulation/templates/template_structure_economic_market.xml:43
+msgid "Unlock training slaves. Create trade units to trade between other markets. Barter resources. Research trading, bartering, and slavery improvements."
+msgstr "解锁训练奴隶。制造贸易单位在其他集市之间贸易。以物易物。研发贸易、易货与奴隶制强化科技。"
+
+#: simulation/templates/template_structure_economic_market.xml:51
+msgid "LandTrade"
+msgstr "陆路贸易"
+
+#: simulation/templates/template_structure_economic_market_stall.xml:37
+#: simulation/templates/template_structure_economic_market_stall.xml:38
+msgid "Market Vendor"
+msgstr "集市摊贩"
+
+#: simulation/templates/template_structure_economic_market_stall.xml:39
+msgid "Economic activity brings a trickle of Coin resource through taxes."
+msgstr "商业活动通过税收持续带来少量钱币资源。"
+
+#: simulation/templates/template_structure_economic_market_stall.xml:44
+msgid "Vendor"
+msgstr "摊贩"
+
+#: simulation/templates/template_structure_economic_market_stall.xml:44
+msgid "TaxPayer"
+msgstr "纳税人"
+
+#: simulation/templates/template_structure_economic_storehouse.xml:45
+msgid "Dropsite for wood, stone, and metal resources. Research gathering improvements for these resources."
+msgstr "木材、石料和金属资源的存放点。研发这些资源的采集强化科技。"
+
+#: simulation/templates/template_structure_gaia_settlement.xml:10
+#: simulation/templates/template_structure_gaia_settlement.xml:11
+msgid "Settlement"
+msgstr "殖民地"
+
+#: simulation/templates/template_structure_gaia_settlement.xml:12
+msgid "Build a Civic Center at this location to expand your territory."
+msgstr "在此位置建造市政中心以扩张你的领土。"
+
+#: simulation/templates/template_structure_military.xml:4
+msgid "Military Structure"
+msgstr "军事建筑"
+
+#: simulation/templates/template_structure_military_academy.xml:34
+#: simulation/templates/template_structure_military_academy.xml:35
+msgid "Champion Academy"
+msgstr "冠勇学院"
+
+#: simulation/templates/template_structure_military_academy.xml:36
+msgid "Train Champions and research their technologies."
+msgstr "训练冠勇并研发相关科技。"
+
+#: simulation/templates/template_structure_military_academy.xml:37
+msgid "Academy"
+msgstr "学院"
+
+#: simulation/templates/template_structure_military_army_camp.xml:63
+msgid "ArmyCamp"
+msgstr "塞外营垒"
+
+#: simulation/templates/template_structure_military_army_camp.xml:73
+msgid "Build anywhere on the map, even in enemy territory. Construct siege weapons and train citizen-soldiers. Heal garrisoned units slowly."
+msgstr "可建在地图任意位置，甚至敌方领土内。制造攻城武器并训练公民士兵。缓慢治疗驻扎单位。"
+
+#: simulation/templates/template_structure_military_arsenal.xml:37
+#: simulation/templates/template_structure_military_arsenal.xml:38
+msgid "Siege Arsenal"
+msgstr "攻城器械厂"
+
+#: simulation/templates/template_structure_military_arsenal.xml:40
+msgid "Unlock Catapults for most factions. Construct Siege Weapons. Research siege improvements."
+msgstr "为大多数派系解锁投石车。制造攻城武器。研发攻城强化科技。"
+
+#: simulation/templates/template_structure_military_arsenal.xml:43
+msgid "Arsenal"
+msgstr "攻城军械库"
+
+#: simulation/templates/template_structure_military_barracks.xml:33
+#: simulation/templates/template_structure_military_barracks.xml:34
+msgid "Infantry Barracks"
+msgstr "步兵兵营"
+
+#: simulation/templates/template_structure_military_barracks.xml:35
+msgid "Train Melee Citizen-infantry. Research training improvements for melee infantry."
+msgstr "训练近战公民步兵。研发近战步兵训练强化科技。"
+
+#: simulation/templates/template_structure_military_barracks.xml:36
+msgid "Barracks"
+msgstr "兵营"
+
+#: simulation/templates/template_structure_military_forge.xml:29
+#: simulation/templates/template_structure_military_forge.xml:30
+#: simulation/templates/template_structure_military_forge.xml:36
+msgid "Forge"
+msgstr "锻造工坊"
+
+#: simulation/templates/template_structure_military_forge.xml:31
+msgid "Research Weapon and Armor improvements."
+msgstr "研发武器与护甲强化科技。"
+
+#: simulation/templates/template_structure_military_fortress.xml:42
+#: simulation/templates/template_structure_military_fortress.xml:76
+#: simulation/templates/template_structure_military_fortress.xml:77
+#: simulation/templates/template_structure_military_fortress.xml:80
+msgid "Fortress"
+msgstr "堡垒"
+
+#: simulation/templates/template_structure_military_fortress.xml:78
+msgid "Train Heroes and Champions. Garrison up to 20 Soldiers for a stout defense of your territory."
+msgstr "训练英雄和冠勇。最多可驻扎 20 名士兵以坚固守卫你的领土。"
+
+#: simulation/templates/template_structure_military_kennel.xml:25
+#: simulation/templates/template_structure_military_kennel.xml:26
+#: simulation/templates/template_structure_military_kennel.xml:27
+msgid "Kennel"
+msgstr "军犬营"
+
+#: simulation/templates/template_structure_military_kennel.xml:35
+msgid "Train War Dogs."
+msgstr "训练战犬。"
+
+#: simulation/templates/template_structure_military_range.xml:34
+#: simulation/templates/template_structure_military_range.xml:35
+msgid "Archery Range"
+msgstr "靶场"
+
+#: simulation/templates/template_structure_military_range.xml:36
+msgid "Train Ranged Citizen-Infantry. Research training improvements for ranged infantry."
+msgstr "训练远程公民步兵。研发远程步兵训练强化科技。"
+
+#: simulation/templates/template_structure_military_shipyard.xml:31
+#: simulation/templates/template_structure_military_shipyard.xml:32
+msgid "Naval Shipyard"
+msgstr "造船厂"
+
+#: simulation/templates/template_structure_military_shipyard.xml:33
+msgid "Build upon a shoreline to construct Warships and research naval improvements."
+msgstr "建于海岸线上以建造战舰并研发海军强化科技。"
+
+#: simulation/templates/template_structure_military_stable.xml:36
+#: simulation/templates/template_structure_military_stable.xml:37
+msgid "Cavalry Stable"
+msgstr "骑兵马厩"
+
+#: simulation/templates/template_structure_military_stable.xml:40
+msgid "Train Citizen Cavalry. Research Cavalry technologies."
+msgstr "训练公民骑兵。研发骑兵科技。"
+
+#: simulation/templates/template_structure_military_stable_elephant.xml:36
+#: simulation/templates/template_structure_military_stable_elephant.xml:37
+msgid "Elephant Stable"
+msgstr "象厩"
+
+#: simulation/templates/template_structure_military_stable_elephant.xml:46
+msgid "Train Elephants. Research Elephant technologies."
+msgstr "训练战象。研发战象科技。"
+
+#: simulation/templates/template_structure_resource.xml:7
+msgid "Resource Structure"
+msgstr "资源建筑"
+
+#: simulation/templates/template_structure_resource.xml:9
+msgid "Resource"
+msgstr "资源"
+
+#: simulation/templates/template_structure_resource_corral.xml:34
+#: simulation/templates/template_structure_resource_corral.xml:35
+msgid "Animal Corral"
+msgstr "畜栏"
+
+#: simulation/templates/template_structure_resource_corral.xml:36
+msgid "Raise Domestic Animals for immediate slaughter, or garrison them instead to gain a free trickle of food."
+msgstr "饲养家畜以供随时宰杀，或将其驻扎在内以缓慢持续产出食物。"
+
+#: simulation/templates/template_structure_resource_field.xml:25
+#: simulation/templates/template_structure_resource_field.xml:26
+msgid "Grain Field"
+msgstr "谷物农田"
+
+#: simulation/templates/template_structure_resource_field.xml:27
+msgid "Grain"
+msgstr "谷物"
+
+#: simulation/templates/template_structure_resource_field.xml:27
+msgid "Field"
+msgstr "农田"
+
+#: simulation/templates/template_structure_resource_field.xml:27
+msgid "DiminishingReturns"
+msgstr "收益递减"
+
+#: simulation/templates/template_structure_resource_field.xml:30
+msgid "Build in neutral or own territory to harvest grain for food. Sow near a captured Farmstead to gain a +100% farming boost (“Farmland” aura) and +50% health (“Fertile Soil”). Fields planted around Civic Centers are −50% less efficient (“Civic Spaces”). There is a diminishing return effect where it is more efficient to use fewer gatherers per field if space permits."
+msgstr "建在中立或己方领土内收割谷物获取食物。播种在被占领的粮仓附近可获得 +100% 耕作加成（“沃土农田”光环）和 +50% 生命值（“肥沃土壤”）。建在市政中心周围效率降低 50%（“市政空间”）。存在收益递减机制，若空间允许，每块田地分配较少的采集者效率更高。"
+
+#: simulation/templates/template_structure_resource_field_cash.xml:4
+msgid "Cash Crop Field"
+msgstr "经济作物田"
+
+#: simulation/templates/template_structure_resource_field_cash.xml:5
+msgid "Cash_Crop"
+msgstr "经济作物"
+
+#: simulation/templates/template_structure_resource_field_cash.xml:5
+msgid "-Grain"
+msgstr "-谷物"
+
+#: simulation/templates/template_structure_resource_field_cash.xml:7
+msgid "Build in neutral or own territory to harvest cash crops for coin. Build around a Farmstead to gain a +100% farming boost. There is a diminishing return effect where it is more efficient to use fewer gatherers per field. Max gatherers: 5."
+msgstr "建在中立或己方领土内种植经济作物以获取钱币。建在粮仓周围可获得 +100% 耕作加成。存在收益递减机制，每块田地分配较少的采集者效率更高。最多采集者：5。"
+
+#: simulation/templates/template_structure_resource_statue.xml:32
+#: simulation/templates/template_structure_resource_statue.xml:33
+msgid "Cult Statue"
+msgstr "神像"
+
+#: simulation/templates/template_structure_resource_statue.xml:35
+msgid "Build these to generate the Glory resource over time. Task units to pray at the statue to generate Glory even faster. Can only build 1 at a time, one after another."
+msgstr "建造此建筑以随时间持续产生荣耀资源。指派单位向神像祈祷可更快产生荣耀。同一时间只能建造 1 座，需依次建造。"
+
+#: simulation/templates/template_structure_special.xml:30
+msgid "Special Building"
+msgstr "特殊建筑"
+
+#: simulation/templates/template_structure_special.xml:31
+msgid "This is a special building unique to a particular civilization."
+msgstr "这是特定文明独有的特殊建筑。"
+
+#: simulation/templates/template_structure_special_amphitheater.xml:36
+#: simulation/templates/template_structure_special_amphitheater.xml:43
+msgid "Amphitheater"
+msgstr "圆形竞技场"
+
+#: simulation/templates/template_structure_special_amphitheater.xml:47
+msgid "Build an Amphitheater to increase the territory influence of your Buildings."
+msgstr "建造圆形剧场以扩大你建筑的领土影响力。"
+
+#: simulation/templates/template_structure_special_farmstead.xml:43
+#: simulation/templates/template_structure_special_rotarymill.xml:42
+msgid "Rotary Mill"
+msgstr "转磨"
+
+#: simulation/templates/template_structure_special_farmstead.xml:44
+#: simulation/templates/template_structure_special_merc_camp.xml:39
+#: simulation/templates/template_structure_special_slave_market.xml:39
+msgid "Permanent"
+msgstr "永久"
+
+#: simulation/templates/template_structure_special_farmstead.xml:55
+#: simulation/templates/template_structure_special_rotarymill.xml:52
+msgid "Dropsite for harvested Food and Coin. Capture one of these to increase nearby food production."
+msgstr "收获食物与钱币的存放点。占领一座可提升附近的食物产出。"
+
+#: simulation/templates/template_structure_special_merc_camp.xml:37
+msgid "Native Mercenary Camp"
+msgstr "本地雇佣兵营地"
+
+#: simulation/templates/template_structure_special_merc_camp.xml:38
+msgid "Needs Specific Name"
+msgstr "待命名"
+
+#: simulation/templates/template_structure_special_merc_camp.xml:39
+msgid "MercenaryCamp"
+msgstr "雇佣兵营"
+
+#: simulation/templates/template_structure_special_merc_camp.xml:44
+msgid "Capture this structure to train up to 30 mercenaries native to the map, who train very fast and cost no population room."
+msgstr "占领此建筑可训练最多 30 名当地原生雇佣兵，训练极快且不占用人口空间。"
+
+#: simulation/templates/template_structure_special_slave_market.xml:37
+#: simulation/templates/template_structure_special_slave_market.xml:38
+msgid "Slave Market"
+msgstr "奴隶市场"
+
+#: simulation/templates/template_structure_special_slave_market.xml:39
+msgid "SlaveMarket"
+msgstr "奴隶市场"
+
+#: simulation/templates/template_structure_special_slave_market.xml:44
+msgid "Capture this structure to buy Slaves, who are fast workers, but prone to capture."
+msgstr "占领此建筑可购买奴隶，他们是高效的工人，但容易被占领。"
+
+#: simulation/templates/template_structure_special_stoa.xml:32
+msgid "Greek Stoa"
+msgstr "希腊柱廊"
+
+#: simulation/templates/template_structure_special_stoa.xml:33
+msgid "Stoa Hellenikon"
+msgstr "希腊柱廊"
+
+#: simulation/templates/template_structure_special_stoa.xml:34
+msgid "CivBonus"
+msgstr "文明加成"
+
+#: simulation/templates/template_structure_special_stoa.xml:42
+msgid "The Stoa represents civic virtue and civic pride."
+msgstr "柱廊象征着公民美德与城邦荣耀。"
+
+#: simulation/templates/template_structure_special_theater.xml:37
+msgid "Greek Theater"
+msgstr "希腊剧场"
+
+#: simulation/templates/template_structure_special_theater.xml:44
+msgid "Theater"
+msgstr "剧场"
+
+#: simulation/templates/template_structure_special_theater.xml:48
+msgid "Build a Theater to increase the territory influence of your Buildings."
+msgstr "建造剧场以扩大你建筑的领土影响力。"
+
+#: simulation/templates/template_structure_wonder.xml:31
+#: simulation/templates/template_structure_wonder.xml:32
+#: simulation/templates/template_structure_wonder.xml:36
+msgid "Wonder"
+msgstr "奇观"
+
+#: simulation/templates/template_structure_wonder.xml:41
+msgid "Bring glory to your civilization and unlock Empire Phase."
+msgstr "为你的文明带来荣耀并解锁帝国阶段。"
+
+#: simulation/templates/template_structure_wonder_capture.xml:12
+msgid "Wonder of the World"
+msgstr "世界奇观"
+
+#: simulation/templates/template_structure_wonder_capture.xml:13
+msgid "Capture this Wonder of the World to win a Wonder Victory or to auto-research Empire Phase."
+msgstr "占领这座世界奇观以赢得奇观胜利或自动研发帝国阶段。"

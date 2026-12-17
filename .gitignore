@@ -1,0 +1,5 @@
+dist/
+MODIO_DESCRIPTION.md
+*.cached.xmb
+Thumbs.db
+.DS_Store

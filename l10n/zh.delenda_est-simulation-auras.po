@@ -1,0 +1,1767 @@
+# Translation template for 0 A.D. Delenda Est (delenda_est-simulation-auras).
+# Copyright (C) 2026 Wildfire Games & Delenda Est Contributors
+# This file is distributed under the same license as the Delenda Est mod.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. Delenda Est 0.28.0\n"
+"POT-Creation-Date: 2026-12-16 19:12+0000\n"
+"PO-Revision-Date: 2026-12-16 19:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: simulation/data/auras/cavalry_trample_10.json
+#: simulation/data/auras/cavalry_trample_5.json
+#: simulation/data/auras/units/cavalry_trample_10.json
+#: simulation/data/auras/units/cavalry_trample_5.json
+#: simulation/data/auras/units/elephant_trample.json
+#: simulation/data/auras/units/elephant_trample_berserk.json
+msgid "Trample"
+msgstr "践踏"
+
+#: simulation/data/auras/cavalry_trample_10.json
+#: simulation/data/auras/units/cavalry_trample_10.json
+#: simulation/data/auras/units/chariot_trample_e.json
+msgid "Nearby enemy units −10 health/second."
+msgstr "附近敌方单位每秒 -10 生命值。"
+
+#: simulation/data/auras/cavalry_trample_5.json
+#: simulation/data/auras/units/cavalry_trample_5.json
+#: simulation/data/auras/units/chariot_trample.json
+#: simulation/data/auras/units/chariot_trample_b.json
+#: simulation/data/auras/units/elephant_trample.json
+msgid "Nearby enemy units −5 health/second."
+msgstr "附近敌方单位每秒 -5 生命值。"
+
+#: simulation/data/auras/environment/guerilla_warfare.json
+msgid "Guerilla Warfare"
+msgstr "游击战"
+
+#: simulation/data/auras/environment/guerilla_warfare.json
+msgid "Some Celtic, German, Iberian, and Indian soldiers +20% attack within groves of trees. Affects soldiers with “Guerilla” class."
+msgstr "部分凯尔特、日耳曼、伊比利亚和印度士兵在树林内攻击力 +20%。影响带有“游击”类别的士兵。"
+
+#: simulation/data/auras/environment/sandstorm.json
+msgid "Sandstorm"
+msgstr "沙尘暴"
+
+#: simulation/data/auras/environment/sandstorm.json
+msgid "Moves slowly and damages units caught within. Vision is heavily reduced for anything caught within."
+msgstr "移动缓慢并对卷入其中的单位造成伤害。被卷入单位的视野大幅降低。"
+
+#: simulation/data/auras/environment/underbrush.json
+#: simulation/data/auras/environment/underbrush_strangler.json
+msgid "Underbrush"
+msgstr "林下灌丛"
+
+#: simulation/data/auras/environment/underbrush.json
+msgid "Thick forest undergrowth reduces the speed, range, and vision of units traversing a Forest Grove by −33%."
+msgstr "茂密的林下灌丛使穿过林地的单位速度、射程和视野降低 33%。"
+
+#: simulation/data/auras/environment/underbrush_strangler.json
+msgid "Thick forest undergrowth reduces the speed, range, and vision of units traversing a forest by −33%."
+msgstr "茂密的林下灌丛使穿过森林的单位速度、射程和视野降低 33%。"
+
+#: simulation/data/auras/fauna_donkey_captured.json
+msgid "Donkey Roundup"
+msgstr "野驴驯捕"
+
+#: simulation/data/auras/fauna_donkey_captured.json
+msgid "All Gatherers +5% gathering rate for each wild donkey captured."
+msgstr "每捕获一头野驴，所有采集者的采集速率 +5%。"
+
+#: simulation/data/auras/fauna_horse_captured.json
+msgid "Horse Roundup"
+msgstr "野马驯捕"
+
+#: simulation/data/auras/fauna_horse_captured.json
+msgid "All Cavalry units −5% train time and +10 health for each wild horse captured."
+msgstr "每捕获一匹野马，所有骑兵单位训练时间 -5% 且生命值 +10。"
+
+#: simulation/data/auras/spart_krypteia.json
+msgid "Lacedaemonian Domination"
+msgstr "拉科尼亚统治"
+
+#: simulation/data/auras/spart_krypteia.json
+msgid "Nearby Helots gather +25% faster. (Requires “Secret Police” at the Syssition)"
+msgstr "附近的黑劳士采集速度 +25%。（需在共餐会研发“秘密警察”）"
+
+#: simulation/data/auras/structures/arch_triumphant.json
+msgid "Roma Victor"
+msgstr "凯旋罗马"
+
+#: simulation/data/auras/structures/arch_triumphant.json
+msgid "Soldiers +5% attack for as long as a Triumphal Arch stands."
+msgstr "只要凯旋门屹立，士兵攻击力 +5%。"
+
+#: simulation/data/auras/structures/artifact_culture.json
+msgid "Culture"
+msgstr "文化"
+
+#: simulation/data/auras/structures/artifact_culture.json
+msgid "Capturable Units and Structures +5% capture points for each Cultural Artifact under the player's control."
+msgstr "玩家每控制一件文化遗物，可占领单位与建筑的占领点数 +5%。"
+
+#: simulation/data/auras/structures/athen_delian_league.json
+#: simulation/data/auras/teambonuses/athen_player_teambonus.json
+msgid "Delian League"
+msgstr "提洛同盟"
+
+#: simulation/data/auras/structures/athen_delian_league.json
+#: simulation/data/auras/teambonuses/athen_player_teambonus.json
+msgid "Allied Warships −20% build time and −10% cost for as long as the Athenian player has a Shipyard."
+msgstr "只要雅典玩家拥有造船厂，盟友战舰的建造时间 −20%、造价 −10%。"
+
+#: simulation/data/auras/structures/athen_democracy.json
+msgid "Democracy"
+msgstr "民主制度"
+
+#: simulation/data/auras/structures/athen_democracy.json
+msgid "Civic Center technologies −40% research time and −20% cost, but 5% greater Public Order Penalty."
+msgstr "市政中心科技研发时间 -40%、花费 -20%，但公共秩序惩罚增加 5%。"
+
+#: simulation/data/auras/structures/civic_spaces.json
+msgid "Civic Spaces"
+msgstr "市政空间"
+
+#: simulation/data/auras/structures/civic_spaces.json
+msgid "Walls cannnot be built around Civic Centers and Farmers −50% gathering effeciency."
+msgstr "市政中心周围无法建造城墙，且农夫采集效率 -50%。"
+
+#: simulation/data/auras/structures/corral_garrison.json
+msgid "Garrison domesticated Animals within the Corral to enable a slow trickle of food per animal."
+msgstr "将驯养动物驻扎在畜栏内，每头动物可缓慢持续产出食物。"
+
+#: simulation/data/auras/structures/corral_garrison.json
+msgid "Ranching and Corralling"
+msgstr "牧场经营"
+
+#: simulation/data/auras/structures/eternal_fire.json
+msgid "Eternal Fire"
+msgstr "永恒之火"
+
+#: simulation/data/auras/structures/eternal_fire.json
+msgid "All capturable Structures and Units +25% capture points. Requires “The College of Vestal Virgins.”"
+msgstr "所有可占领建筑与单位的占领点数 +25%。需要前置科技“维斯塔贞女团”。"
+
+#: simulation/data/auras/structures/farmstead_60_1.json
+msgid "Farmland"
+msgstr "农田"
+
+#: simulation/data/auras/structures/farmstead_60_1.json
+msgid "Gatherers +50% farming rate around a captured Farmstead."
+msgstr "被占领的粮仓周围采集者的耕作速率 +50%。"
+
+#: simulation/data/auras/structures/farmstead_60_2.json
+msgid "Fertile Soil"
+msgstr "肥沃土壤"
+
+#: simulation/data/auras/structures/farmstead_60_2.json
+msgid "Fields +50% health around a captured Farmstead."
+msgstr "被占领的粮仓周围农田生命值 +50%。"
+
+#: simulation/data/auras/structures/greek_architecture.json
+msgid "Greek Architecture"
+msgstr "希腊建筑"
+
+#: simulation/data/auras/structures/greek_architecture.json
+msgid "All Structures +20% health as long as the Stoa stands."
+msgstr "只要柱廊屹立，所有建筑生命值 +20%。"
+
+#: simulation/data/auras/structures/hellenization.json
+msgid "Hellenization"
+msgstr "希腊化"
+
+#: simulation/data/auras/structures/hellenization.json
+msgid "Buildings +20% territory influence for every Theater under the player's control."
+msgstr "玩家每控制一座剧场，建筑的领土影响力 +20%。"
+
+#: simulation/data/auras/structures/iber_monument.json
+msgid "Homeland Defense"
+msgstr "保卫家园"
+
+#: simulation/data/auras/structures/iber_monument.json
+msgid "Nearby units +20% attack."
+msgstr "附近单位攻击力 +20%。"
+
+#: simulation/data/auras/structures/imp_eternal_city.json
+msgid "The Eternal City"
+msgstr "永恒之城"
+
+#: simulation/data/auras/structures/imp_eternal_city.json
+msgid "“While the Colosseum stands, Rome shall stand. When the Colosseum falls, Rome shall fall.” Civic Centers +20% territory influence while the Amphitheatrum Flavium stands."
+msgstr "“只要斗兽场屹立，罗马便屹立；斗兽场倾颓，罗马亦随之倾颓。”只要弗拉维圆形剧场屹立，市政中心领土影响力 +20%。"
+
+#: simulation/data/auras/structures/kush_pyramids_territory.json
+msgid "Necropolis"
+msgstr "墓群"
+
+#: simulation/data/auras/structures/kush_pyramids_territory.json
+msgid "Civic Centers +10% territory influence for each Pyramid that stands built."
+msgstr "每建造一座金字塔，市政中心的领土影响力 +10%。"
+
+#: simulation/data/auras/structures/kush_temple_amun.json
+msgid "Powerful Priesthood"
+msgstr "神职阶层"
+
+#: simulation/data/auras/structures/kush_temple_amun.json
+msgid ""
+"Strengthen the Priesthood of Amun and undermine your monarch's influence.\n"
+"−5% health for Heroes per temple built."
+msgstr ""
+"强化阿蒙祭司团并削弱君主影响力。\n"
+"每建造一座神庙，英雄生命值 -5%。"
+
+#: simulation/data/auras/structures/library.json
+msgid "All Technologies −25% research time for every Library owned."
+msgstr "每拥有一座图书馆，所有科技研发时间 -25%。"
+
+#: simulation/data/auras/structures/library.json
+msgid "Scholarship"
+msgstr "学术研究"
+
+#: simulation/data/auras/structures/mace_arsenal_bonus.json
+msgid "Mechanical Innovations"
+msgstr "机械革新"
+
+#: simulation/data/auras/structures/mace_arsenal_bonus.json
+msgid "Siege Technologies −100% research time."
+msgstr "攻城科技研发时间 -100%。"
+
+#: simulation/data/auras/structures/marketplace.json
+msgid "Marketplace"
+msgstr "集市交易"
+
+#: simulation/data/auras/structures/marketplace.json
+msgid "Construct Market Stalls within range of a Market in order to bring in tax money (Coin)."
+msgstr "在集市范围内建造集市摊位以通过税收获取钱币。"
+
+#: simulation/data/auras/structures/maur_pillar.json
+msgid "Peace and Prosperity"
+msgstr "和平与繁荣"
+
+#: simulation/data/auras/structures/maur_pillar.json
+msgid "Artisan and Laborer caste Civilian Citizens +15% gather rate and build rate and +10% health."
+msgstr "工匠与劳工阶层的平民居民采集速率与建造速率 +15%，生命值 +10%。"
+
+#: simulation/data/auras/structures/oovo_health.json
+msgid "Animism"
+msgstr "万物有灵"
+
+#: simulation/data/auras/structures/oovo_health.json
+msgid "Nearby Structures +50% health."
+msgstr "附近建筑生命值 +50%。"
+
+#: simulation/data/auras/structures/palisade_spikes_28m.json
+msgid "Palisade Spikes"
+msgstr "栅栏尖刺"
+
+#: simulation/data/auras/structures/palisade_spikes_28m.json
+msgid "Nearby enemy Units −1 health/second."
+msgstr "附近敌方单位每秒 -1 生命值。"
+
+#: simulation/data/auras/structures/pers_ice_house_1.json
+msgid "Food Preservation"
+msgstr "食物保存"
+
+#: simulation/data/auras/structures/pers_ice_house_1.json
+msgid "All Units +5% health for each Yakhchal Ice House constructed."
+msgstr "每建造一座亚赫恰尔冰窖，所有单位生命值 +5%。"
+
+#: simulation/data/auras/structures/pers_range_bonus.json
+msgid "Persian Bowmanship"
+msgstr "波斯弓术"
+
+#: simulation/data/auras/structures/pers_range_bonus.json
+msgid "Archery Range technologies −100% research time, but Barracks technologies +50% research time."
+msgstr "靶场科技研发时间 −100%，但兵营科技研发时间 +50%。"
+
+#: simulation/data/auras/structures/public_disorder.json
+msgid "Public Order Penalty"
+msgstr "公共秩序惩罚"
+
+#: simulation/data/auras/structures/public_disorder.json
+msgid "Civic Centers −20% capture points for each additional Civic Center under the player's control. This can be  counteracted by constructing Temples nearby and by capturing Cultural Artifacts on the map."
+msgstr "玩家每多控制一座市政中心，所有市政中心的占领点数 -20%。可通过在附近建造神庙及占领地图上的文化遗物来抵消。"
+
+#: simulation/data/auras/structures/pyramid_costs.json
+msgid "Cost +50% and build time +25% for each new Pyramid built."
+msgstr "每多建造一座金字塔，造价 +50% 且建造时间 +25%。"
+
+#: simulation/data/auras/structures/pyramid_costs.json
+#: simulation/data/auras/structures/statue_costs.json
+#: simulation/data/auras/units/heroes/han_minister_cost.json
+msgid "The Cost of Splendor"
+msgstr "辉煌的代价"
+
+#: simulation/data/auras/structures/romanization.json
+msgid "Romanization"
+msgstr "罗马化"
+
+#: simulation/data/auras/structures/romanization.json
+msgid "Buildings +20% territory influence for every Amphitheater under the player's control."
+msgstr "玩家每控制一座圆形剧场，建筑的领土影响力 +20%。"
+
+#: simulation/data/auras/structures/rome_citizenship.json
+msgid "Roman Citizenship"
+msgstr "罗马公民权"
+
+#: simulation/data/auras/structures/rome_citizenship.json
+msgid "Roman Citizens +30% health when near a Roman Civic Center."
+msgstr "靠近罗马市政中心时，罗马居民生命值 +30%。"
+
+#: simulation/data/auras/structures/rome_heal_logistics.json
+msgid "Logistics"
+msgstr "后勤保障"
+
+#: simulation/data/auras/structures/rome_heal_logistics.json
+msgid "Heal nearby Soldiers."
+msgstr "治疗附近的士兵。"
+
+#: simulation/data/auras/structures/rome_roads.json
+msgid "Roman Roads"
+msgstr "罗马大道"
+
+#: simulation/data/auras/structures/rome_roads.json
+msgid "Building roads gives Land Units +5% movement speed. Requires “Roman Roads” at the Market."
+msgstr "修建道路可使陆地单位移动速度 +5%。需在集市研发“罗马大道”。"
+
+#: simulation/data/auras/structures/rotary_mill.json
+msgid "Nearby Gatherers +20% farming rate of grain."
+msgstr "附近采集者的谷物耕作速率 +20%。"
+
+#: simulation/data/auras/structures/rotary_mill.json
+msgid "Ardiosmanae"
+msgstr "阿尔迪奥斯马奈"
+
+#: simulation/data/auras/structures/slaughterhouse.json
+msgid "Slaughterhouse"
+msgstr "屠宰场"
+
+#: simulation/data/auras/structures/slaughterhouse.json
+msgid "Player's and mutual allies' gatherers +100% meat gathering rate when near a Corral."
+msgstr "玩家及共同盟友的采集者在畜栏附近采集肉类的速率 +100%。"
+
+#: simulation/data/auras/structures/spart_barracks_bonus.json
+msgid "Laws of Lycurgus"
+msgstr "莱克格斯的律法"
+
+#: simulation/data/auras/structures/spart_barracks_bonus.json
+msgid "Barracks technologies −100% research time, but Market technologies +50% research time."
+msgstr "兵营科技研发时间 −100%，但集市科技研发时间 +50%。"
+
+#: simulation/data/auras/structures/statue_costs.json
+msgid "Cost +50% and build time +25% for each new Cult Statue built."
+msgstr "每多建造一座神像，造价 +50% 且建造时间 +25%。"
+
+#: simulation/data/auras/structures/temple_heal.json
+msgid "Faith Healing"
+msgstr "信仰治疗"
+
+#: simulation/data/auras/structures/temple_heal.json
+msgid "Heal nearby Units and Structures."
+msgstr "治疗附近的单位与建筑。"
+
+#: simulation/data/auras/structures/temple_public_order.json
+msgid "Public Order"
+msgstr "公共秩序"
+
+#: simulation/data/auras/structures/temple_public_order.json
+msgid "Capturable Buildings +10% capture points for each Temple or Shrine built or captured."
+msgstr "每建造或占领一座神庙或圣祠，可占领建筑的占领点数 +10%。"
+
+#: simulation/data/auras/structures/wall_battlements.json
+msgid "Wall Battlements"
+msgstr "城墙垛口"
+
+#: simulation/data/auras/structures/wall_battlements.json
+msgid "Units atop Walls +5 extra resistance for all armor types, +10 meters attack range, and +10 meters vision range."
+msgstr "城墙上的单位所有护甲类型额外 +5 抗性，攻击射程 +10 米，视野范围 +10 米。"
+
+#: simulation/data/auras/structures/wonder_pop_1.json
+msgid "A Wonder for the Ages"
+msgstr "千古奇观"
+
+#: simulation/data/auras/structures/wonder_pop_1.json
+msgid "Population cap +10% to maximum as long as the Wonder exists, and for every Wonder under the player's control."
+msgstr "只要奇观存在，以及玩家每控制一座奇观，人口上限最高额外 +10%。"
+
+#: simulation/data/auras/structures/workshop_repair.json
+msgid "Workshop Repairs"
+msgstr "工坊维修"
+
+#: simulation/data/auras/structures/workshop_repair.json
+msgid "Garrisoned Siege Weapons +5 health/sec repair rate."
+msgstr "驻扎的攻城武器每秒恢复 +5 生命值。"
+
+#: simulation/data/auras/teambonuses/brit_player_teambonus.json
+msgid "Druids"
+msgstr "德鲁伊"
+
+#: simulation/data/auras/teambonuses/brit_player_teambonus.json
+msgid "Healers −25% resource cost and +25% health."
+msgstr "医师资源花费 -25% 且生命值 +25%。"
+
+#: simulation/data/auras/teambonuses/cart_player_teambonus.json
+msgid "Trademasters"
+msgstr "商行四海"
+
+#: simulation/data/auras/teambonuses/cart_player_teambonus.json
+msgid "Merchant Ships +30% trade income when on “International” trade routes."
+msgstr "商船在“国际”贸易航线上获得的贸易收益 +30%。"
+
+#: simulation/data/auras/teambonuses/cimb_player_teambonus.json
+msgid "Stolen Arms"
+msgstr "缴获武器"
+
+#: simulation/data/auras/teambonuses/cimb_player_teambonus.json
+msgid "Swordsmen and Axemen of all kinds −20% metal or coin cost."
+msgstr "所有类型的刀剑步兵和斧兵金属或钱币花费 -20%。"
+
+#: simulation/data/auras/teambonuses/epir_player_teambonus.json
+msgid "Energized Monarchy"
+msgstr "王权振奋"
+
+#: simulation/data/auras/teambonuses/epir_player_teambonus.json
+msgid "Heroes +50% health."
+msgstr "英雄生命值 +50%。"
+
+#: simulation/data/auras/teambonuses/gaul_player_teambonus.json
+msgid "Druidic Wisdom"
+msgstr "德鲁伊智慧"
+
+#: simulation/data/auras/teambonuses/gaul_player_teambonus.json
+msgid "All Technologies −10% research time."
+msgstr "所有科技研发时间 -10%。"
+
+#: simulation/data/auras/teambonuses/han_player_teambonus.json
+msgid "The Silk Road"
+msgstr "丝绸之路"
+
+#: simulation/data/auras/teambonuses/han_player_teambonus.json
+msgid "Traders −50% cost."
+msgstr "贸易商人造价 -50%。"
+
+#: simulation/data/auras/teambonuses/huns_player_teambonus.json
+#: simulation/data/auras/units/heroes/scyth_ateas_1.json
+msgid "Winds of the Steppe"
+msgstr "草原之风"
+
+#: simulation/data/auras/teambonuses/huns_player_teambonus.json
+msgid "Cavalry +10% speed and +1 pierce armor."
+msgstr "骑兵移动速度 +10% 且穿刺护甲 +1。"
+
+#: simulation/data/auras/teambonuses/iber_player_teambonus.json
+msgid "Saripeko"
+msgstr "佣兵贸易"
+
+#: simulation/data/auras/teambonuses/iber_player_teambonus.json
+msgid "Javelin Soldiers −20% cost."
+msgstr "标枪士兵造价 -20%。"
+
+#: simulation/data/auras/teambonuses/imp_player_teambonus.json
+msgid "Client-States"
+msgstr "附庸邦国"
+
+#: simulation/data/auras/teambonuses/imp_player_teambonus.json
+msgid "Allied Civic Centers +25% health, but −10% capture points."
+msgstr "盟友市政中心生命值 +25%，但占领点数 -10%。"
+
+#: simulation/data/auras/teambonuses/kush_player_teambonus.json
+msgid "Iron Exports"
+msgstr "铁矿出口"
+
+#: simulation/data/auras/teambonuses/kush_player_teambonus.json
+msgid "Players allied with Kush gain a slow free trickle of the metal resource."
+msgstr "与库施结盟的玩家可获得缓慢的免费金属资源持续收益。"
+
+#: simulation/data/auras/teambonuses/mace_player_teambonus.json
+msgid "Mechanical Innovation"
+msgstr "技术革新"
+
+#: simulation/data/auras/teambonuses/mace_player_teambonus.json
+msgid "Siege Weapons and Arsenals −25% resource costs and build time."
+msgstr "攻城单位和攻城军械库所需资源 -25%，建造时间 -25%。"
+
+#: simulation/data/auras/teambonuses/maur_player_teambonus.json
+msgid "Hinduism"
+msgstr "印度教"
+
+#: simulation/data/auras/teambonuses/maur_player_teambonus.json
+msgid "Temples −50% cost, +50% health, and +50% capture resistance."
+msgstr "神庙造价 -50%，生命值 +50%，抗占领能力 +50%。"
+
+#: simulation/data/auras/teambonuses/pers_player_teambonus.json
+msgid "The Royal Road"
+msgstr "皇家大道"
+
+#: simulation/data/auras/teambonuses/pers_player_teambonus.json
+msgid "Higher income (+20%) from land trade routes."
+msgstr "陆路贸易航线收益提高 (+20%)。"
+
+#: simulation/data/auras/teambonuses/ptol_player_teambonus.json
+msgid "Breadbasket of the Mediterranean"
+msgstr "丰饶之地"
+
+#: simulation/data/auras/teambonuses/ptol_player_teambonus.json
+msgid "Players allied with Egypt gain a slow free trickle of the food resource."
+msgstr "与埃及结盟的玩家可获得缓慢的免费食物资源持续收益。"
+
+#: simulation/data/auras/teambonuses/rome_player_teambonus.json
+msgid "Conscription"
+msgstr "募兵"
+
+#: simulation/data/auras/teambonuses/rome_player_teambonus.json
+msgid "Infantry −10% training time."
+msgstr "步兵训练时间 -10%。"
+
+#: simulation/data/auras/teambonuses/rome_player_teambonus_2.json
+msgid "Socii Allies"
+msgstr "罗马同盟"
+
+#: simulation/data/auras/teambonuses/rome_player_teambonus_2.json
+msgid "Allied Soldiers +10% attack within range of a Roman Civic Center or Army Camp."
+msgstr "在罗马市政中心或野战军营范围内的盟友士兵攻击力 +10%。"
+
+#: simulation/data/auras/teambonuses/scyth_player_teambonus.json
+msgid "Slave Traders"
+msgstr "奴隶贸易商"
+
+#: simulation/data/auras/teambonuses/scyth_player_teambonus.json
+msgid "Slaves −33% train time and cost."
+msgstr "奴隶训练时间与造价 -33%。"
+
+#: simulation/data/auras/teambonuses/sele_player_teambonus.json
+msgid "Power of the Cities"
+msgstr "城邦之力"
+
+#: simulation/data/auras/teambonuses/sele_player_teambonus.json
+msgid "Civic Centers −25% cost and build time."
+msgstr "市政中心造价与建造时间 -25%。"
+
+#: simulation/data/auras/teambonuses/spart_player_teambonus.json
+msgid "Peloponnesian League"
+msgstr "伯罗奔尼撒同盟"
+
+#: simulation/data/auras/teambonuses/spart_player_teambonus.json
+msgid "Melee Infantry +10% health."
+msgstr "近战步兵生命值 +10%。"
+
+#: simulation/data/auras/teambonuses/theb_player_teambonus.json
+msgid "Boeotian Confederacy"
+msgstr "维奥蒂亚同盟"
+
+#: simulation/data/auras/teambonuses/theb_player_teambonus.json
+msgid "All Buildings −10% build time."
+msgstr "所有建筑建造时间 -10%。"
+
+#: simulation/data/auras/teambonuses/xion_player_teambonus.json
+msgid "Horse Breeding"
+msgstr "养马育种"
+
+#: simulation/data/auras/teambonuses/xion_player_teambonus.json
+msgid "Cavalry −15% raw resource cost."
+msgstr "骑兵基础资源花费 -15%。"
+
+#: simulation/data/auras/teambonuses/yayo_player_teambonus.json
+msgid "Rice food export (temp. bonus)"
+msgstr "稻米粮食出口（临时加成）"
+
+#: simulation/data/auras/teambonuses/yayo_player_teambonus.json
+msgid "+1.0 food trickle rate."
+msgstr "持续获取食物 +1/s"
+
+#: simulation/data/auras/units/camel_stench.json
+msgid "Stench"
+msgstr "恶臭"
+
+#: simulation/data/auras/units/camel_stench.json
+msgid "Horse Cavalry −20% attack when near enemy Camel units."
+msgstr "靠近敌方骆驼单位时，战马骑兵攻击力 -20%。"
+
+#: simulation/data/auras/units/carnyx_encouragement.json
+msgid "Encouragement"
+msgstr "鼓舞士气"
+
+#: simulation/data/auras/units/carnyx_encouragement.json
+msgid "Nearby Soldiers +10% capture attack and −20% promotion XP required."
+msgstr "附近士兵占领攻击 +10%，晋升所需经验 -20%。"
+
+#: simulation/data/auras/units/carnyx_fear.json
+msgid "Intimidation"
+msgstr "威慑"
+
+#: simulation/data/auras/units/carnyx_fear.json
+msgid "The Carnyx Player reduces the enemy's attack and capture rates and movement speed −10%."
+msgstr "卡尔尼克斯号手使敌方攻击速度、占领速度及移动速度降低 10%。"
+
+#: simulation/data/auras/units/catafalques/athen_catafalque_2.json
+msgid "Economic Fortune"
+msgstr "经济繁荣"
+
+#: simulation/data/auras/units/catafalques/athen_catafalque_2.json
+msgid ""
+"Solon brought in a new system of weights and measures, fathers were encouraged to find trades for their sons.\n"
+"Economic technologies −10% resource costs."
+msgstr ""
+"梭伦推行了新的度量衡制度，并鼓励父亲为儿子们寻找职业。\n"
+"经济技术：所需资源 -10%"
+
+#: simulation/data/auras/units/catafalques/cimb_1.json
+msgid "Sacred Groves"
+msgstr "神圣树林"
+
+#: simulation/data/auras/units/catafalques/cimb_1.json
+msgid ""
+"Germanic peoples held groves to be sacred and mysterious, often performing religious rites within their shaded confines.\n"
+"Workers +20% wood gathering rate and +10 wood carrying capacity."
+msgstr ""
+"日耳曼人将树林视为神圣而神秘的场所，常在树荫遮蔽的范围内举行宗教仪式。\n"
+"居民单位：木材采集速度 +20%，木材携带容量 +10。"
+
+#: simulation/data/auras/units/catafalques/cimb_2.json
+msgid "Entrenched Priesthood"
+msgstr "祭司阶层"
+
+#: simulation/data/auras/units/catafalques/cimb_2.json
+msgid ""
+"Ganna was of the the priestly caste of Germanic society, which held great power and esteem.\n"
+"Healers +50% health."
+msgstr ""
+"甘娜属于日耳曼社会中的祭司种姓，这一阶层拥有巨大的权力与崇高的地位。\n"
+"医师单位生命值 +50%"
+
+#: simulation/data/auras/units/catafalques/mace_catafalque_2.json
+msgid "Financial Reorganization"
+msgstr "财政革新"
+
+#: simulation/data/auras/units/catafalques/mace_catafalque_2.json
+msgid ""
+"Allied with Rome, Philip V reorganized the country's internal affairs and finances, leaving as a legacy reopened mines and a new currency.\n"
+"Gain a slow trickle of Coin."
+msgstr ""
+"在与罗马结盟期间，腓力五世整顿了国内事务与财政，重开矿山并推行新货币。\n"
+"获得缓慢的钱币持续收益。"
+
+#: simulation/data/auras/units/catafalques/scyth_catafalque_1.json
+msgid "Scythian Discourse"
+msgstr "斯基泰思辨"
+
+#: simulation/data/auras/units/catafalques/scyth_catafalque_1.json
+msgid "Temple Technologies −50% research time."
+msgstr "神庙科技研发时间 -50%。"
+
+#: simulation/data/auras/units/catafalques/sueb_1.json
+msgid "Germanic Seeress"
+msgstr "日耳曼女先知"
+
+#: simulation/data/auras/units/catafalques/sueb_1.json
+msgid "All Units +10% vision range."
+msgstr "所有单位视野范围 +10%。"
+
+#: simulation/data/auras/units/catafalques/sueb_2.json
+msgid "Grove of Fetters"
+msgstr "桎梏之林"
+
+#: simulation/data/auras/units/catafalques/sueb_2.json
+msgid "Temple Technologies −50% cost and research time."
+msgstr "神庙科技花费与研发时间 -50%。"
+
+#: simulation/data/auras/units/catafalques/syrac_1.json
+msgid "Corinthian Colony"
+msgstr "科林斯殖民地"
+
+#: simulation/data/auras/units/catafalques/syrac_1.json
+msgid ""
+"Archias of Corinth was the founder, or oikistes, of Syracuse.\n"
+"Civic Centers −50% build time."
+msgstr ""
+"科林斯的阿耳喀阿斯是叙拉古的建城者（Oikistes）。\n"
+"市政中心建造时间 -50%。"
+
+#: simulation/data/auras/units/celt_healer_1.json
+msgid "Deas Celtica"
+msgstr "南境凯尔特"
+
+#: simulation/data/auras/units/celt_healer_1.json
+msgid "Druids inspire Celtic units with +10% attack."
+msgstr "德鲁伊鼓舞凯尔特单位，使其攻击力 +10%。"
+
+#: simulation/data/auras/units/chariot_trample.json
+#: simulation/data/auras/units/chariot_trample_a.json
+#: simulation/data/auras/units/chariot_trample_b.json
+#: simulation/data/auras/units/chariot_trample_e.json
+msgid "Scythes"
+msgstr "战车镰刀"
+
+#: simulation/data/auras/units/chariot_trample_a.json
+msgid "Nearby enemy units −7 health/second."
+msgstr "附近敌方单位每秒 -7 生命值。"
+
+#: simulation/data/auras/units/elephant_fear.json
+msgid "Terror"
+msgstr "惊惧"
+
+#: simulation/data/auras/units/elephant_fear.json
+msgid "Elephants reduce nearby enemy units' attack rate and movement speeds by −25%."
+msgstr "战象使附近敌方单位的攻击速度和移动速度降低 25%。"
+
+#: simulation/data/auras/units/elephant_trample_berserk.json
+msgid "Nearby enemy units take 20 damage per second regardless of armor."
+msgstr "附近敌方单位无视护甲每秒受到 20 点伤害。"
+
+#: simulation/data/auras/units/epir_war_dog.json
+msgid "Domestic Security"
+msgstr "家园护卫"
+
+#: simulation/data/auras/units/epir_war_dog.json
+msgid "Molossus Hounds give nearby Support Units +25% health."
+msgstr "摩洛索斯猎犬使附近支援单位生命值 +25%。"
+
+#: simulation/data/auras/units/female_inspiration.json
+msgid "Inspiration"
+msgstr "激励"
+
+#: simulation/data/auras/units/female_inspiration.json
+msgid "Nearby male workers +10% faster gathering and building."
+msgstr "附近男性工人采集与建造速度 +10%。"
+
+#: simulation/data/auras/units/flaming_pigs.json
+msgid "Flaming Pig"
+msgstr "燃烧的猪"
+
+#: simulation/data/auras/units/flaming_pigs.json
+msgid "Nearby enemy elephant units −25% attack and −25% max health."
+msgstr "附近敌方战象单位攻击力 -25% 且最大生命值 -25%。"
+
+#: simulation/data/auras/units/germ_seer_1.json
+msgid "Prophecy of Death"
+msgstr "死亡预言"
+
+#: simulation/data/auras/units/germ_seer_1.json
+msgid "Humans -1 health regeneration rate."
+msgstr "人类单位生命回复速率 -1。"
+
+#: simulation/data/auras/units/germ_seer_1_buff.json
+#: simulation/data/auras/units/human_sacrifice.json
+msgid "Human Sacrifice"
+msgstr "献祭生灵"
+
+#: simulation/data/auras/units/germ_seer_1_buff.json
+msgid "[color=\"red\"]Requires Grove of Fetters. [/color]Humans -1 health regeneration rate."
+msgstr "[color=\"red\"]需要桎梏之林，[/color] 生物单位生命值恢复效率 -1"
+
+#: simulation/data/auras/units/germ_seer_2.json
+msgid "Sacrificial Rites"
+msgstr "献祭仪式"
+
+#: simulation/data/auras/units/germ_seer_2.json
+msgid "Soldiers and Healers −20% experience required to rank up."
+msgstr "士兵与医师晋级所需的经验值 -20%"
+
+#: simulation/data/auras/units/heroes/athen_hero_aristides_1.json
+#: simulation/data/auras/units/heroes/athen_hero_aristides_2.json
+msgid "Aristocracy"
+msgstr "贵族政治"
+
+#: simulation/data/auras/units/heroes/athen_hero_aristides_1.json
+msgid "Warships +20% build time."
+msgstr "战舰建造时间 +20%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_aristides_2.json
+msgid "Cavalry and Hoplites +20% health."
+msgstr "骑兵与重装步兵生命值 +20%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_1.json
+msgid "Innovative Tactics"
+msgstr "革新战术"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_1.json
+msgid "Ranged Infantry and Ranged Cavalry +25% health."
+msgstr "远程步兵与远程骑兵生命值 +25%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_2.json
+msgid "Drill and Discpline"
+msgstr "操练与纪律"
+
+#: simulation/data/auras/units/heroes/athen_hero_iphicrates_2.json
+msgid "All Citizen Soldiers (except Hoplites) −25% experience required to gain higher rank while Iphicrates lives."
+msgstr "伊菲克拉底存活期间，所有公民士兵（重装步兵除外）晋升所需经验 -25%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_miltiades_1.json
+msgid "Marathon Tactics"
+msgstr "马拉松战术"
+
+#: simulation/data/auras/units/heroes/athen_hero_miltiades_1.json
+msgid "Hoplites +20% attack and +20% movement speed."
+msgstr "重装步兵攻击力 +20% 且移动速度 +20%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_miltiades_2.json
+msgid "Thracian Colonies"
+msgstr "色雷斯殖民地"
+
+#: simulation/data/auras/units/heroes/athen_hero_miltiades_2.json
+msgid "Civic Centers −50% build time while Miltiades lives."
+msgstr "米太亚得存活期间，市政中心建造时间 -50%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_1.json
+#: simulation/data/auras/units/heroes/han_minister_building.json
+msgid "Building Programs"
+msgstr "建筑规划"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_1.json
+msgid "Builders construct Buildings +50% faster."
+msgstr "建造者建造建筑速度 +50%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_2.json
+msgid "Patron of the Arts"
+msgstr "艺术庇护者"
+
+#: simulation/data/auras/units/heroes/athen_hero_pericles_2.json
+msgid "Theaters, Cult Statues, and Stoas −50% cost and +50% health while Pericles lives."
+msgstr "伯里克利存活期间，剧场、神像与柱廊造价 -50% 且生命值 +50%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_1.json
+msgid "Navarchos"
+msgstr "海军统帅"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_1.json
+msgid "When garrisoned inside a ship, his ship has +200% health."
+msgstr "驻扎在船只内时，该船只生命值 +200%。"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_2.json
+msgid "Naval Architect"
+msgstr "造船大师"
+
+#: simulation/data/auras/units/heroes/athen_hero_themistocles_2.json
+msgid "Warships −25% cost during his lifetime."
+msgstr "在其存活期间，战舰造价 -25%。"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca.json
+#: simulation/data/auras/units/heroes/brit_hero_boudicca_1.json
+msgid "Rebellious Rage"
+msgstr "反叛之怒"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca.json
+msgid "Champions +20% attack, +20% capture, and +20% speed."
+msgstr "冠勇攻击力 +20%、占领力 +20% 且移动速度 +20%。"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca_1.json
+msgid "Champions +20% attack, +20% capture and +20% speed."
+msgstr "冠勇攻击力 +20%、占领力 +20% 且移动速度 +20%。"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca_2.json
+msgid "Brythonic Alliance"
+msgstr "不列颠联盟"
+
+#: simulation/data/auras/units/heroes/brit_hero_boudicca_2.json
+msgid "All allied Structures +10% health."
+msgstr "所有盟友建筑生命值 +10%。"
+
+#: simulation/data/auras/units/heroes/brit_hero_caratacos_1.json
+msgid "Expansionism"
+msgstr "扩张主义"
+
+#: simulation/data/auras/units/heroes/brit_hero_caratacos_1.json
+msgid "All Soldiers +10% capture attack while Caratacos lives."
+msgstr "卡拉塔库斯存活期间，所有士兵占领攻击 +10%。"
+
+#: simulation/data/auras/units/heroes/brit_hero_caratacos_2.json
+msgid "Guerilla Tactics"
+msgstr "游击战术"
+
+#: simulation/data/auras/units/heroes/brit_hero_caratacos_2.json
+msgid "Ranged Soldiers +10% attack and +20% firing rate."
+msgstr "远程士兵攻击力 +10% 且射击速率 +20%。"
+
+#: simulation/data/auras/units/heroes/brit_hero_cunobelin.json
+msgid "Britannorum Rex"
+msgstr "布立吞国王"
+
+#: simulation/data/auras/units/heroes/brit_hero_cunobelin.json
+msgid "Heal Human Units +1 health per second."
+msgstr "每秒治疗人类单位 +1 生命值。"
+
+#: simulation/data/auras/units/heroes/cart_hero_hamilcar.json
+msgid "Lightning General"
+msgstr "急行军"
+
+#: simulation/data/auras/units/heroes/cart_hero_hamilcar.json
+msgid "All Units +15% speed during his lifetime."
+msgstr "在其存活期间，所有单位移动速度 +15%。"
+
+#: simulation/data/auras/units/heroes/cart_hero_hannibal.json
+msgid "Tactician"
+msgstr "战略家"
+
+#: simulation/data/auras/units/heroes/cart_hero_hannibal.json
+msgid "All player and allied units +10% attack and +10% capture."
+msgstr "所有玩家与盟友单位攻击力 +10% 且占领力 +10%。"
+
+#: simulation/data/auras/units/heroes/cart_hero_maharbal.json
+#: simulation/data/auras/units/heroes/syrac_hero_gelon_aura_3.json
+msgid "Cavalry Commander"
+msgstr "骑兵指挥官"
+
+#: simulation/data/auras/units/heroes/cart_hero_maharbal.json
+msgid "Melee cavalry +30% attack within a small range of him (will change to a CHARGE bonus when charging is implemented)."
+msgstr "在其小范围内的近战骑兵攻击力 +30%（待冲锋机制实装后将改为冲锋加成）。"
+
+#: simulation/data/auras/units/heroes/cart_shipyard_repair.json
+msgid "Naval Workshop"
+msgstr "海军工坊"
+
+#: simulation/data/auras/units/heroes/cart_shipyard_repair.json
+msgid "Heal garrisoned Ships at 3 health per second."
+msgstr "以每秒 3 生命值的速度治疗驻扎的船只。"
+
+#: simulation/data/auras/units/heroes/epir_hero_alexander_I.json
+msgid "Foreign Savior"
+msgstr "异邦救星"
+
+#: simulation/data/auras/units/heroes/epir_hero_alexander_I.json
+msgid "Allied Buildings +10% health and +1 default arrow during his lifetime."
+msgstr "在其存活期间，盟友建筑生命值 +10% 且默认箭矢 +1。"
+
+#: simulation/data/auras/units/heroes/epir_hero_alexander_II.json
+msgid "Loyalty"
+msgstr "誓死效忠"
+
+#: simulation/data/auras/units/heroes/epir_hero_alexander_II.json
+msgid "All capturable buildings and units +50% capture resistance during his lifetime."
+msgstr "在其存活期间，所有可占领建筑与单位的抗占领能力 +50%。"
+
+#: simulation/data/auras/units/heroes/epir_hero_pyrrhos.json
+msgid "Pyrrhic Victory"
+msgstr "自杀式冲锋"
+
+#: simulation/data/auras/units/heroes/epir_hero_pyrrhos.json
+msgid "All Soldiers +20% attack during his lifetime, but also −10% health."
+msgstr "在其存活期间，所有士兵攻击力 +20%，但生命值 -10%。"
+
+#: simulation/data/auras/units/heroes/gaul_hero_brennus.json
+msgid "Sacker of Rome"
+msgstr "罗马掠夺者"
+
+#: simulation/data/auras/units/heroes/gaul_hero_brennus.json
+msgid "Units gain +10 coin loot for every enemy unit killed or building destroyed during his lifetime."
+msgstr "在其存活期间，单位每击杀一名敌方单位或摧毁一座敌方建筑可额外掠夺 +10 钱币。"
+
+#: simulation/data/auras/units/heroes/gaul_hero_vercingetorix_1.json
+msgid "Courage"
+msgstr "勇气"
+
+#: simulation/data/auras/units/heroes/gaul_hero_vercingetorix_1.json
+msgid "Soldiers +15% attack and +15% capture."
+msgstr "士兵攻击力 +15% 且占领力 +15%。"
+
+#: simulation/data/auras/units/heroes/gaul_hero_vercingetorix_2.json
+msgid "Gallic Alliance"
+msgstr "高卢联盟"
+
+#: simulation/data/auras/units/heroes/gaul_hero_vercingetorix_2.json
+msgid "Allied Units and Structures +10% health."
+msgstr "盟友单位与建筑生命值 +10%。"
+
+#: simulation/data/auras/units/heroes/gaul_hero_viridomarus_1.json
+msgid "Single Combat"
+msgstr "单挑决斗"
+
+#: simulation/data/auras/units/heroes/gaul_hero_viridomarus_1.json
+msgid "Viridomarus +33% attack vs. other Heroes."
+msgstr "维里多马鲁斯对其他英雄攻击力 +33%。"
+
+#: simulation/data/auras/units/heroes/gaul_hero_viridomarus_2.json
+msgid "Siege Tactics"
+msgstr "攻城战术"
+
+#: simulation/data/auras/units/heroes/gaul_hero_viridomarus_2.json
+msgid "Battering Rams +50% attack"
+msgstr "攻城车攻击力 +50%"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_1.json
+msgid "High Ground"
+msgstr "高点伏击"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_1.json
+msgid "Ranged units +5 range and melee units +2 range."
+msgstr "远程单位射程 +5，近战单位攻击范围 +2"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_2.json
+msgid "Hero of Arausio"
+msgstr "阿拉乌西奥战役"
+
+#: simulation/data/auras/units/heroes/germ_hero_boiorix_2.json
+msgid "Soldiers +10% attack damage."
+msgstr "士兵攻击伤害 +10%。"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_1.json
+msgid "Plundering Raids"
+msgstr "劫掠突袭"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_1.json
+msgid "Humans, Siege, Ships gain +15 food and wood loot."
+msgstr "所有生物单位战利品：食物和木材 +15"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_2.json
+msgid "Terror Cimbricus"
+msgstr "辛布里恐袭"
+
+#: simulation/data/auras/units/heroes/germ_hero_lugius_2.json
+msgid "Enemy Soldiers, Ships, Siege, and Structures -20 meters vision range."
+msgstr "敌方所有单位和建筑的视野范围 -20"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_1.json
+msgid "Furor Teutonicus"
+msgstr "日耳曼精神"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_1.json
+msgid "Melee Citizen Infantry +25% speed."
+msgstr "近战民兵速度 +25%。"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_2.json
+msgid "Warrior King"
+msgstr "勇武将军"
+
+#: simulation/data/auras/units/heroes/germ_hero_teutobod_2.json
+msgid "Teutobod was a mighty warrior. Teutobod +500 health and +25% movement speed."
+msgstr "条顿博德是一名勇猛的战士。条顿博德生命值 +500 且移动速度 +25%。"
+
+#: simulation/data/auras/units/heroes/han_hero_han_xin.json
+msgid "Cavalry Maneuvers"
+msgstr "骑兵机动"
+
+#: simulation/data/auras/units/heroes/han_hero_han_xin.json
+msgid "Cavalry +20% movement speed, turn rate, and acceleration."
+msgstr "骑兵移动速度、转向速率与加速度 +20%。"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_1.json
+msgid "Unified China"
+msgstr "天下一统"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_1.json
+msgid "Civic Centers +50% health and loyalty."
+msgstr "市政中心生命值与忠诚度 +50%。"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_2.json
+msgid "Peasant Lineage"
+msgstr "布衣出身"
+
+#: simulation/data/auras/units/heroes/han_hero_liu_bang_2.json
+msgid "All Civilians and Fields +25% health during his lifetime."
+msgstr "在其存活期间，所有平民与农田生命值 +25%。"
+
+#: simulation/data/auras/units/heroes/han_hero_wei_qing.json
+msgid "Champion Army"
+msgstr "冠勇军团"
+
+#: simulation/data/auras/units/heroes/han_hero_wei_qing.json
+msgid "Champions +2 capture attack strength, +20% melee and ranged attack damage, +10% movement speed."
+msgstr "冠勇单位占领攻击强度 +2，攻击伤害 +20%，移速 +10%"
+
+#: simulation/data/auras/units/heroes/han_minister_building.json
+msgid "Builders construct buildings +10% faster for every Minister."
+msgstr "每有一名大臣，建造者建造建筑的速度 +10%。"
+
+#: simulation/data/auras/units/heroes/han_minister_cost.json
+msgid "Cost +20% and build time +20% for each new Minister trained."
+msgstr "每多训练一名大臣，造价 +20% 且训练时间 +20%。"
+
+#: simulation/data/auras/units/heroes/han_minister_garrison.json
+msgid "Excellency of Works"
+msgstr "百工咸熙"
+
+#: simulation/data/auras/units/heroes/han_minister_garrison.json
+msgid "Decrease resource costs and research time of technologies in a building by −10% for each Minister garrisoned within."
+msgstr "建筑内每驻扎一名大臣，该建筑内科技的资源花费与研发时间 -10%。"
+
+#: simulation/data/auras/units/heroes/han_minister_gathering.json
+msgid "Minister over the Masses"
+msgstr "官吏督查"
+
+#: simulation/data/auras/units/heroes/han_minister_gathering.json
+msgid "Gatherers +10% gathering rate for every nearby Minister."
+msgstr "附近每有一名大臣，采集者的采集速率 +10%。"
+
+#: simulation/data/auras/units/heroes/hele_hero_hippocrates_1.json
+msgid "Father of Medicine"
+msgstr "医学普及"
+
+#: simulation/data/auras/units/heroes/hele_hero_hippocrates_1.json
+msgid "Humans +0.5 health regeneration rate."
+msgstr "所有生物单位生命值恢复速度 +0.5。"
+
+#: simulation/data/auras/units/heroes/hele_hero_hippocrates_2.json
+msgid "Hippocratic Oath"
+msgstr "希波克拉底誓言"
+
+#: simulation/data/auras/units/heroes/hele_hero_hippocrates_2.json
+msgid "Own and Allied Healers +2 healing effect."
+msgstr "己方与盟友医师治疗效果 +2。"
+
+#: simulation/data/auras/units/heroes/hele_hero_strategos_1.json
+msgid "Battle Cry"
+msgstr "战吼"
+
+#: simulation/data/auras/units/heroes/hele_hero_strategos_1.json
+msgid "Soldiers +10% attack and +10% movement speed."
+msgstr "士兵攻击力 +10% 且移动速度 +10%。"
+
+#: simulation/data/auras/units/heroes/hero_building.json
+msgid "Forced Labor"
+msgstr "强迫劳役"
+
+#: simulation/data/auras/units/heroes/hero_building.json
+msgid "Builders construct buildings +10% faster."
+msgstr "使附近居民单位建造速度 +10%"
+
+#: simulation/data/auras/units/heroes/hero_garrison.json
+msgid "Stalwart Defense"
+msgstr "坚毅守御"
+
+#: simulation/data/auras/units/heroes/hero_garrison.json
+msgid "When garrisoned in a structure or siege weapon, the hero gives it a bonus of +2 capture points recovery rate."
+msgstr "驻扎在建筑或攻城武器内时，该英雄为其提供 +2 占领点恢复速率加成。"
+
+#: simulation/data/auras/units/heroes/hero_gathering.json
+msgid "Supply Lines"
+msgstr "补给线"
+
+#: simulation/data/auras/units/heroes/hero_gathering.json
+msgid "Gatherers +10% gathering rate for all resources."
+msgstr "采集者所有资源的采集速率 +10%。"
+
+#: simulation/data/auras/units/heroes/hero_xp_trickle.json
+msgid "Rigorous Training"
+msgstr "严苛训练"
+
+#: simulation/data/auras/units/heroes/hero_xp_trickle.json
+msgid "Soldiers gain free experience."
+msgstr "士兵可随时间免费获得经验值。"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_1.json
+msgid "+75% more arrows fired per garrisoned soldier for the building while he is garrisoned in it."
+msgstr "其驻扎在建筑内时，该建筑每名驻扎士兵发射的箭矢数量 +75%。"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_1.json
+msgid "Valiant Defender"
+msgstr "勇敢的捍卫者"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_2.json
+msgid "Soldiers +1 all armor types."
+msgstr "士兵全护甲类型 +1。"
+
+#: simulation/data/auras/units/heroes/iber_hero_caros_2.json
+msgid "Battle Fervor"
+msgstr "战斗狂"
+
+#: simulation/data/auras/units/heroes/iber_hero_indibil.json
+msgid "Iberian Mobilization"
+msgstr "伊比利亚动员"
+
+#: simulation/data/auras/units/heroes/iber_hero_indibil.json
+msgid "All Soldiers −10% training time and −10% resources cost while Indibilis lives."
+msgstr "因迪比利斯存活期间，所有士兵训练时间 -10% 且资源花费 -10%。"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_1.json
+msgid "Infantry +20% speed."
+msgstr "步兵移动速度 +20%。"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_1.json
+msgid "Guerrilla Tactics"
+msgstr "游击战术"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_2.json
+msgid "Resilience"
+msgstr "坚韧不拔"
+
+#: simulation/data/auras/units/heroes/iber_hero_viriato_2.json
+msgid "All Soldiers −33% train time while he lives."
+msgstr "在其存活期间，所有士兵训练时间 -33%。"
+
+#: simulation/data/auras/units/heroes/imp_hero_augustus.json
+msgid "Pax Romana"
+msgstr "罗马和平"
+
+#: simulation/data/auras/units/heroes/imp_hero_augustus.json
+msgid "Peace brings profit. Traders and Merchant Ships +100% profit per trip while Augustus lives."
+msgstr "和平带来财富。奥古斯都存活期间，贸易商人及商船每次往返收益 +100%。"
+
+#: simulation/data/auras/units/heroes/imp_hero_titus_1.json
+msgid "Benefaction"
+msgstr "恩泽"
+
+#: simulation/data/auras/units/heroes/imp_hero_titus_1.json
+msgid "All Human Units +5% health while Titus lives."
+msgstr "提图斯存活期间，所有人类单位生命值 +5%。"
+
+#: simulation/data/auras/units/heroes/imp_hero_titus_2.json
+msgid "Flavian Legacy"
+msgstr "弗拉维遗产"
+
+#: simulation/data/auras/units/heroes/imp_hero_titus_2.json
+msgid "The Colosseum Wonder −25% build time while Titus lives."
+msgstr "提图斯存活期间，罗马斗兽场奇观建造时间 -25%。"
+
+#: simulation/data/auras/units/heroes/imp_hero_trajan.json
+msgid "Optimus Princeps"
+msgstr "最佳第一公民"
+
+#: simulation/data/auras/units/heroes/imp_hero_trajan.json
+msgid "All Legionary units +20% attack."
+msgstr "所有军团单位攻击力 +20%。"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_1.json
+msgid "Defier of Tradition"
+msgstr "传统叛逆者"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_1.json
+msgid "Temple of Amun and Amun Temple Guard +20% cost and build time."
+msgstr "阿蒙神庙与阿蒙神庙卫队造价及建造/训练时间 +20%。"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_2.json
+msgid "Follower of Apedemak"
+msgstr "阿佩德马克的信徒"
+
+#: simulation/data/auras/units/heroes/kush_hero_arakamani_2.json
+msgid "Temple of Apedemak and Apedemak Temple Guard −20% costs and build time."
+msgstr "阿佩德马克神庙与阿佩德马克神庙卫队造价及建造/训练时间 -20%。"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_1.json
+msgid "Savior of Kush"
+msgstr "库施救主"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_1.json
+msgid "Soldiers +10% attack damage, +50% looting effect."
+msgstr "士兵攻击伤害 +10%，掠夺效果 +50%。"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_2.json
+msgid "A Gift of Warships"
+msgstr "战舰馈赠"
+
+#: simulation/data/auras/units/heroes/kush_hero_nastasen_2.json
+msgid "Kushite Medium Warships −50 food and wood cost."
+msgstr "库施中型战舰食物与木材花费 -50。"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_1.json
+msgid "Imperialism"
+msgstr "帝国主义"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_1.json
+msgid "Civic Centers +20% territory effect from Town Phase onward."
+msgstr "自城镇阶段起，市政中心领土影响力 +20%。"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_2.json
+#: simulation/data/auras/units/heroes/mace_hero_alexander_3.json
+msgid "Hammer & Anvil"
+msgstr "锤砧战术"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_2.json
+msgid "Champion Cavalry +20% attack and +10% movement speed."
+msgstr "冠勇骑兵攻击力 +20% 且移动速度 +10%。"
+
+#: simulation/data/auras/units/heroes/mace_hero_alexander_3.json
+msgid "Champion Cavalry +20% attack and speed, Phalangites +1 hack armor, from Town Phase onward."
+msgstr "自城镇阶段起，冠勇骑兵攻击力与速度 +20%，方阵枪兵砍杀护甲 +1。"
+
+#: simulation/data/auras/units/heroes/mace_hero_craterus.json
+msgid "Taxiarchès"
+msgstr "塔希亚克斯"
+
+#: simulation/data/auras/units/heroes/mace_hero_craterus.json
+msgid "Pike Infantry +20% attack and +20% capture."
+msgstr "长枪步兵攻击力 +20% 且占领力 +20%。"
+
+#: simulation/data/auras/units/heroes/mace_hero_demetrius.json
+msgid "Poliorkḗtēs The Besieger"
+msgstr "攻城者德米特里"
+
+#: simulation/data/auras/units/heroes/mace_hero_demetrius.json
+msgid "Siege engines +15% range and +10 crush attack during his lifetime."
+msgstr "在其存活期间，攻城器械射程 +15% 且碾压攻击力 +10。"
+
+#: simulation/data/auras/units/heroes/mace_hero_philip_1.json
+msgid "Military Reformer"
+msgstr "军事改革家"
+
+#: simulation/data/auras/units/heroes/mace_hero_philip_1.json
+msgid "Champion Units −50% train time and −25% cost while he lives."
+msgstr "在其存活期间，冠勇单位训练时间 -50% 且造价 -25%。"
+
+#: simulation/data/auras/units/heroes/mace_hero_philip_2.json
+msgid "Capturer of Cities"
+msgstr "夺城者"
+
+#: simulation/data/auras/units/heroes/mace_hero_philip_2.json
+msgid "Philip +300% capture attack more than other heroes."
+msgstr "腓力的占领攻击力比其他英雄高 +300%。"
+
+#: simulation/data/auras/units/heroes/maur_bindusara_1.json
+msgid "Slayer of Enemies"
+msgstr "杀敌者"
+
+#: simulation/data/auras/units/heroes/maur_bindusara_1.json
+msgid "Nearby enemy units −1 health/second."
+msgstr "附近敌方单位每秒 -1 生命值。"
+
+#: simulation/data/auras/units/heroes/maur_hero_ashoka.json
+msgid "Archers and Catapults 100% accuracy."
+msgstr "弓箭手与投石车命中率达到 100%。"
+
+#: simulation/data/auras/units/heroes/maur_hero_ashoka.json
+msgid "Conquest of Kalinga"
+msgstr "征服羯陵伽"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_1.json
+msgid "Empower a building with −50% research time when garrisoned within it."
+msgstr "驻扎在建筑内时，使其研发时间 -50%。"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_1.json
+msgid "Prime Minister"
+msgstr "首席大臣"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_2.json
+msgid "Polymath"
+msgstr "博学者"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_2.json
+msgid "Heal units at a fast rate."
+msgstr "以极快速度治疗单位。"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_3.json
+msgid "Arthashastra"
+msgstr "政事论"
+
+#: simulation/data/auras/units/heroes/maur_hero_chanakya_3.json
+msgid "Research 4 special technologies only available to Chanakya."
+msgstr "可研发仅考底利耶可用的 4 项特殊科技。"
+
+#: simulation/data/auras/units/heroes/pers_hero_cyrus.json
+msgid "Lead from the Front"
+msgstr "身先士卒"
+
+#: simulation/data/auras/units/heroes/pers_hero_cyrus.json
+msgid "Cavalry +20% attack and +20% capture when near him."
+msgstr "在其附近时，骑兵攻击力 +20% 且占领力 +20%。"
+
+#: simulation/data/auras/units/heroes/pers_hero_darius.json
+msgid "Merchant of the Empire"
+msgstr "帝国商贾"
+
+#: simulation/data/auras/units/heroes/pers_hero_darius.json
+msgid "Traders and Merchant Ships +100% profit per trip while Darius lives."
+msgstr "大流士存活期间，贸易商人及商船每次往返收益 +100%。"
+
+#: simulation/data/auras/units/heroes/pers_hero_xerxes.json
+msgid "Administrator"
+msgstr "后勤执行官"
+
+#: simulation/data/auras/units/heroes/pers_hero_xerxes.json
+msgid "Gatherers +50% gather rate, Builders +50% build rate when he is near."
+msgstr "在其附近时，采集者采集速率 +50%，建造者建造速率 +50%。"
+
+#: simulation/data/auras/units/heroes/pers_memnon_1.json
+msgid "Naval Campaigns"
+msgstr "海上远征"
+
+#: simulation/data/auras/units/heroes/pers_memnon_1.json
+msgid "Warships +2.5 health regeneration rate when idle."
+msgstr "战舰闲置时生命回复速率 +2.5。"
+
+#: simulation/data/auras/units/heroes/pers_memnon_2.json
+msgid "Mercenary General"
+msgstr "雇佣兵统帅"
+
+#: simulation/data/auras/units/heroes/pers_memnon_2.json
+msgid "Mercenaries +10% attack and +0.5 health regeneration rate when idle."
+msgstr "雇佣兵攻击力 +10%，闲置时生命回复速率 +0.5。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_1.json
+msgid "Patriotism"
+msgstr "爱国主义"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_1.json
+msgid "Ethnic Egyptian soldiers fight +20% faster within her vision."
+msgstr "在其视野范围内，埃及本土士兵作战速度 +20%。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_2.json
+msgid "Royal Consort"
+msgstr "王室配偶"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_2.json
+msgid "Allied Heroes +50% health when near her."
+msgstr "在她附近时，盟友英雄生命值 +50%。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_3.json
+msgid "Allure"
+msgstr "魅惑"
+
+#: simulation/data/auras/units/heroes/ptol_hero_cleopatra_3.json
+msgid "Enemy Heroes −50% health when near her."
+msgstr "在她附近时，敌方英雄生命值 -50%。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_I.json
+msgid "Mercenary Patronage"
+msgstr "雇佣兵资助"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_I.json
+msgid "Mercenaries −50% all resource costs during his lifetime."
+msgstr "在其存活期间，雇佣兵所有资源花费 -50%。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_III_1.json
+msgid "Soldiers +20% attack bonus vs. Structures."
+msgstr "士兵对建筑攻击加成 +20%。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_III_1.json
+msgid "Conquest of Babylon"
+msgstr "征服巴比伦"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_IV_1.json
+msgid "Raphia Preparations"
+msgstr "拉菲亚战备"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_IV_1.json
+msgid "Egyptian Phalangites +10% health and −25% train time during his lifetime."
+msgstr "在其存活期间，埃及方阵枪兵生命值 +10% 且训练时间 -25%。"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_IV_2.json
+msgid "Elephant Expeditions"
+msgstr "战象远征"
+
+#: simulation/data/auras/units/heroes/ptol_hero_ptolemy_IV_2.json
+msgid "War Elephants −25% train time and Elephant Stables −25% build time."
+msgstr "战象训练时间 -25% 且象厩建造时间 -25%。"
+
+#: simulation/data/auras/units/heroes/rome_hero_marcellus.json
+msgid "Sword of Rome"
+msgstr "罗马利刃"
+
+#: simulation/data/auras/units/heroes/rome_hero_marcellus.json
+msgid "Soldiers +20% attack and +20% capture."
+msgstr "士兵攻击力 +20% 且占领力 +20%。"
+
+#: simulation/data/auras/units/heroes/rome_hero_maximus_1.json
+msgid "Shield of Rome"
+msgstr "罗马之盾"
+
+#: simulation/data/auras/units/heroes/rome_hero_maximus_1.json
+msgid "All Soldiers and Structures +1 all types of armor for as long as he lives."
+msgstr "在其存活期间，所有士兵与建筑全护甲类型 +1。"
+
+#: simulation/data/auras/units/heroes/rome_hero_maximus_2.json
+msgid "Delayer"
+msgstr "拖延者（费边战术）"
+
+#: simulation/data/auras/units/heroes/rome_hero_maximus_2.json
+msgid "Enemy Units −15% speed."
+msgstr "敌方单位移动速度 -15%。"
+
+#: simulation/data/auras/units/heroes/rome_scipio_1.json
+msgid "Rigorous Discipline"
+msgstr "严明纪律"
+
+#: simulation/data/auras/units/heroes/rome_scipio_1.json
+msgid "Soldiers gain free experience over time."
+msgstr "士兵随时间推移免费获得经验值。"
+
+#: simulation/data/auras/units/heroes/rome_scipio_2.json
+msgid "Magnanimity"
+msgstr "宽宏大量"
+
+#: simulation/data/auras/units/heroes/rome_scipio_2.json
+msgid "All Allied Units −5% train time and +5% movement speed as long as Scipio lives."
+msgstr "只要西庇阿存活，所有盟友单位训练时间 -5% 且移动速度 +5%。"
+
+#: simulation/data/auras/units/heroes/scyth_ateas_1.json
+msgid "Cavalry +25% faster speed and turn rate."
+msgstr "骑兵移动速度与转向速率 +25%。"
+
+#: simulation/data/auras/units/heroes/scyth_ateas_2.json
+msgid "Scythian Chauvanism"
+msgstr "斯基泰狂热"
+
+#: simulation/data/auras/units/heroes/scyth_ateas_2.json
+msgid "Scythian Enaree Shamans +20% speed and +20% healing range while Ateas lives."
+msgstr "阿泰阿斯存活期间，斯基泰萨满（Enaree）移动速度 +20% 且治疗范围 +20%。"
+
+#: simulation/data/auras/units/heroes/scyth_skilurus_1.json
+msgid "Civilizing Influence"
+msgstr "文明教化"
+
+#: simulation/data/auras/units/heroes/scyth_skilurus_1.json
+msgid "Structures +25% health for as long as Skilurus lives."
+msgstr "只要斯基鲁罗斯存活，建筑生命值 +25%。"
+
+#: simulation/data/auras/units/heroes/scyth_tomyris_1.json
+msgid "Way of the Bow"
+msgstr "弓道"
+
+#: simulation/data/auras/units/heroes/scyth_tomyris_1.json
+msgid "Infantry and Cavalry Archers +20% faster rate of fire."
+msgstr "弓箭步兵与弓骑兵射击速率 +20%。"
+
+#: simulation/data/auras/units/heroes/scyth_tomyris_2.json
+msgid "Scorched Earth"
+msgstr "焦土战术"
+
+#: simulation/data/auras/units/heroes/scyth_tomyris_2.json
+msgid "Soldiers +2 crush attack while Tomyris lives."
+msgstr "托米丽丝存活期间，士兵碾压攻击力 +2。"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_great.json
+msgid "Ilarchès"
+msgstr "骑兵统领"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_great.json
+msgid "Cavalry +20% health and +10% speed."
+msgstr "骑兵生命值 +20% 且移动速度 +10%。"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_great_2.json
+msgid "Restoring the Empire"
+msgstr "重振帝国"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_great_2.json
+msgid "Civic Centers and Military Colonies +25% loyalty as long as Antiochus lives."
+msgstr "只要安条克存活，市政中心与军事殖民地忠诚度 +25%。"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_righteous.json
+msgid "Bringer of Victory"
+msgstr "胜利之使"
+
+#: simulation/data/auras/units/heroes/sele_hero_antiochus_righteous.json
+msgid "Capturable enemy Buildings and Siege Engines −25% capture points."
+msgstr "可占领的敌方建筑与攻城器械占领点数 -25%。"
+
+#: simulation/data/auras/units/heroes/sele_hero_seleucus_victor.json
+msgid "Zooiarchos"
+msgstr "统御战象"
+
+#: simulation/data/auras/units/heroes/sele_hero_seleucus_victor.json
+msgid "War Elephants +20% attack and speed within range of him."
+msgstr "在其范围内，战象攻击力与移动速度 +20%。"
+
+#: simulation/data/auras/units/heroes/spart_hero_brasidas.json
+msgid "Neodamōdeis Helot Emancipation"
+msgstr "新公民黑劳士解放"
+
+#: simulation/data/auras/units/heroes/spart_hero_brasidas.json
+msgid "Helot Skirmishers and Helot Slingers +20% attack and +1 all armor types."
+msgstr "黑劳士散兵与黑劳士投石兵攻击力 +20% 且全护甲类型 +1。"
+
+#: simulation/data/auras/units/heroes/spart_hero_cleomenes_1.json
+msgid "Laconian Resistance"
+msgstr "拉科尼亚抵抗"
+
+#: simulation/data/auras/units/heroes/spart_hero_cleomenes_1.json
+msgid "Cleomenes III +200% more health than other Heroes."
+msgstr "克莱奥梅尼三世的生命值比其他英雄高 +200%。"
+
+#: simulation/data/auras/units/heroes/spart_hero_cleomenes_2.json
+msgid "Military Reforms"
+msgstr "军事改革"
+
+#: simulation/data/auras/units/heroes/spart_hero_cleomenes_2.json
+msgid "By choosing Cleomenes, Hoplites are replaced by Phalangites."
+msgstr "选择克莱奥梅尼后，重装步兵将被替换为方阵枪兵。"
+
+#: simulation/data/auras/units/heroes/spart_hero_gorgo_1.json
+msgid "Homefront"
+msgstr "本土后方"
+
+#: simulation/data/auras/units/heroes/spart_hero_gorgo_1.json
+msgid "Civic Centers +25% loyalty as long as Gorgo lives."
+msgstr "只要戈尔戈存活，市政中心忠诚度 +25%。"
+
+#: simulation/data/auras/units/heroes/spart_hero_gorgo_2.json
+msgid "Ritualized Exercise"
+msgstr "制度化操练"
+
+#: simulation/data/auras/units/heroes/spart_hero_gorgo_2.json
+msgid "Civilian Citizens +80% health."
+msgstr "平民居民生命值 +80%。"
+
+#: simulation/data/auras/units/heroes/spart_hero_leonidas.json
+msgid "Last Stand"
+msgstr "笑到最后"
+
+#: simulation/data/auras/units/heroes/spart_hero_leonidas.json
+msgid "Hoplites +50% health."
+msgstr "重装步兵生命值 +50%。"
+
+#: simulation/data/auras/units/heroes/spart_lysander_1.json
+msgid "Surprise Attacks"
+msgstr "奇袭"
+
+#: simulation/data/auras/units/heroes/spart_lysander_1.json
+msgid "All nearby Units +10% speed."
+msgstr "附近所有单位移动速度 +10%。"
+
+#: simulation/data/auras/units/heroes/spart_lysander_2.json
+msgid "Navarch"
+msgstr "海军统帅"
+
+#: simulation/data/auras/units/heroes/spart_lysander_2.json
+msgid "Warships +20% attack as long as Lysander lives."
+msgstr "只要吕桑德存活，战舰攻击力 +20%。"
+
+#: simulation/data/auras/units/heroes/syrac_hero_agathocles_aura_1.json
+msgid "Natural Leader"
+msgstr "天生的领袖"
+
+#: simulation/data/auras/units/heroes/syrac_hero_agathocles_aura_1.json
+msgid " Infantry +20% movement speed and −30% experience for a promotion."
+msgstr "步兵移动速度 +20%，晋升所需经验 -30%。"
+
+#: simulation/data/auras/units/heroes/syrac_hero_dionysius_aura_1.json
+msgid "Dionysian Fortifications"
+msgstr "狄奥尼修斯城防"
+
+#: simulation/data/auras/units/heroes/syrac_hero_dionysius_aura_1.json
+msgid "Structures +10% health"
+msgstr "建筑生命值 +10%"
+
+#: simulation/data/auras/units/heroes/syrac_hero_dionysius_aura_2.json
+msgid "Besieger"
+msgstr "围城阵势"
+
+#: simulation/data/auras/units/heroes/syrac_hero_dionysius_aura_2.json
+msgid "Siege Engines +1 crush, hack, pierce resistance, +20% melee and ranged attack damage, +10% ranged attack range, +10% vision range."
+msgstr "攻城器械：所有防御抗性 +1，攻击伤害 +20%，射程和视野 +10%。"
+
+#: simulation/data/auras/units/heroes/syrac_hero_gelon_aura_1.json
+#: simulation/data/auras/units/heroes/syrac_hero_gelon_aura_2.json
+msgid "Deinomenid Elitism"
+msgstr "狄诺墨尼德精英主义"
+
+#: simulation/data/auras/units/heroes/syrac_hero_gelon_aura_1.json
+msgid "Champions and Cavalry −15% training time."
+msgstr "冠勇与骑兵训练时间 -15%。"
+
+#: simulation/data/auras/units/heroes/syrac_hero_gelon_aura_2.json
+msgid "Citizen Infantry +10% training time."
+msgstr "公民步兵训练时间 +10%。"
+
+#: simulation/data/auras/units/heroes/syrac_hero_gelon_aura_3.json
+msgid "Cavalry +3 capture attack strength, +20% health."
+msgstr "骑兵占领攻击力 +3，生命值 +20%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_epaminondas_1.json
+msgid "Oblique Order"
+msgstr "斜行阵"
+
+#: simulation/data/auras/units/heroes/theb_hero_epaminondas_1.json
+msgid "Sacred Band champions and Boeotian Hoplites +25% attack and +25% speed within his formation."
+msgstr "在其阵型内，神圣军团冠勇与维奥蒂亚重装步兵攻击力 +25% 且移动速度 +25%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_epaminondas_2.json
+msgid "Alliance Builder"
+msgstr "同盟建设者"
+
+#: simulation/data/auras/units/heroes/theb_hero_epaminondas_2.json
+msgid "Allied buildings +25% faster construction during his lifetime."
+msgstr "在其存活期间，盟友建筑建造速度 +25%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_gorgidas_1.json
+msgid "Theban Strength"
+msgstr "底比斯之力"
+
+#: simulation/data/auras/units/heroes/theb_hero_gorgidas_1.json
+msgid "All Soldiers and Civilian units +20% health."
+msgstr "所有士兵与平民单位生命值 +20%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_gorgidas_2.json
+msgid "Sacred Band champions −50% train time while he lives."
+msgstr "在其存活期间，神圣军团冠勇训练时间 -50%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_gorgidas_2.json
+msgid "Hieros Lochos"
+msgstr "神圣军团"
+
+#: simulation/data/auras/units/heroes/theb_hero_pagondas_phalanx.json
+msgid "Phalanx Tactics"
+msgstr "方阵战术"
+
+#: simulation/data/auras/units/heroes/theb_hero_pagondas_phalanx.json
+msgid "Hoplites +20% attack."
+msgstr "重装步兵攻击力 +20%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_pagondas_speed.json
+msgid "Rhetorician"
+msgstr "演说家"
+
+#: simulation/data/auras/units/heroes/theb_hero_pagondas_speed.json
+msgid "Soldiers +20% movement speed."
+msgstr "士兵移速 +20%"
+
+#: simulation/data/auras/units/heroes/theb_hero_pelopidas_1.json
+msgid "All Soldiers and Military structures +10% health while he lives."
+msgstr "在其存活期间，所有士兵与军事建筑生命值 +10%。"
+
+#: simulation/data/auras/units/heroes/theb_hero_pelopidas_1.json
+msgid "Generalship"
+msgstr "将略"
+
+#: simulation/data/auras/units/heroes/zapo_hero_jaguar_1.json
+msgid "Monte Albán Expansion"
+msgstr "阿尔班山扩张"
+
+#: simulation/data/auras/units/heroes/zapo_hero_jaguar_1.json
+msgid "All Soldiers +25% capture attack."
+msgstr "所有士兵占领攻击 +25%。"
+
+#: simulation/data/auras/units/heroes/zapo_priest.json
+msgid "Terrifying Presence"
+msgstr "威慑气场"
+
+#: simulation/data/auras/units/heroes/zapo_priest.json
+msgid "Enemy Soldiers −10% attack rate and −10% movement speed."
+msgstr "敌方士兵攻击速率 -10% 且移动速度 -10%。"
+
+#: simulation/data/auras/units/human_sacrifice.json
+msgid "Nearby Enemy Soldiers −5% attack rate and −5% movement speed."
+msgstr "附近敌方士兵攻击速率 -5% 且移动速度 -5%。"
+
+#: simulation/data/auras/units/massed_pikes.json
+msgid "Massed Pikes"
+msgstr "密集长枪"
+
+#: simulation/data/auras/units/massed_pikes.json
+msgid "Player and allied Pike Infantry boost each others' attack by +5% within 3 meters. This effect 'stacks', so that the more Pike Infantry fighting together en mass, the more effective this becomes (+10%, +15%, +20% etc.). Resistance also increased +1 for all types."
+msgstr "玩家及盟友长枪步兵在 3 米范围内相互提供 +5% 攻击力。此效果可“叠加”，集结作战的长枪步兵越多，加成越显著（+10%、+15%、+20% 等）。全护甲抗性亦 +1。"
+
+#: simulation/data/auras/units/ram_garrison.json
+msgid "Battering Team"
+msgstr "攻城车队"
+
+#: simulation/data/auras/units/ram_garrison.json
+msgid "Battering Rams +0.2 speed for each garrisoned soldier."
+msgstr "每驻扎一名士兵，攻城车移动速度 +0.2。"
+
+#: simulation/data/auras/units/shield_wall.json
+msgid "Shield Wall"
+msgstr "盾墙"
+
+#: simulation/data/auras/units/shield_wall.json
+msgid "Hoplite infantry give other Hoplite infantry +2 hack, +2 pierce, and +2 crush resistance within range of each other. This does not stack or multiply."
+msgstr "重装步兵为其范围内的其他重装步兵提供 +2 砍杀、+2 穿刺和 +2 冲锋护甲。此效果不叠加或倍增。"
+
+#: simulation/data/auras/units/slave_ownership.json
+msgid "Slave Ownership"
+msgstr "奴隶所有权"
+
+#: simulation/data/auras/units/slave_ownership.json
+msgid "Nearby Slaves gather +25% faster."
+msgstr "附近奴隶采集速率 +25%。"
+
+#: simulation/data/auras/units/yayo_bell_bearer.json
+msgid "Inspiration Presence"
+msgstr "鼓舞光环"
+
+#: simulation/data/auras/units/yayo_bell_bearer.json
+msgid "Soldiers +1 crush, hack, pierce resistance."
+msgstr "士兵的所有防御抗性 +1"
